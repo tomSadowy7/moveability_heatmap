@@ -1,0 +1,1944 @@
+[
+{
+"name": "abo_B07TZ9BLZL",
+"source": "abo",
+"id": "B07TZ9BLZL",
+"title": "Iris Shelf Unit",
+"product_type": "SHELF",
+"extent": [
+0.20000392198562622,
+0.2900000810623169,
+0.6000000238418579
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.30000001192092896
+],
+"rxy": 0.17501204182710903,
+"volume": 0.015944244635040454,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07TZ9BLZL/vis0.obj",
+"texture": "assets/abo/B07TZ9BLZL/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07TZ9BLZL/col0.obj",
+"assets/abo/B07TZ9BLZL/col1.obj",
+"assets/abo/B07TZ9BLZL/col2.obj",
+"assets/abo/B07TZ9BLZL/col3.obj",
+"assets/abo/B07TZ9BLZL/col4.obj",
+"assets/abo/B07TZ9BLZL/col5.obj",
+"assets/abo/B07TZ9BLZL/col6.obj"
+],
+"mass": 4.650000091467984,
+"mass_source": "measured",
+"density": 291.6412911307658,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "bookcase"
+},
+{
+"name": "abo_B07PSZHDNK",
+"source": "abo",
+"id": "B07PSZHDNK",
+"title": "AmazonBasics Classic 5-Tier Open Bookcase with Solid Rubber Wood - Walnut",
+"product_type": "SHELF",
+"extent": [
+0.6600018750166291,
+0.38170891182783423,
+1.8916914316675992
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9458457158337996
+],
+"rxy": 0.3791459519006492,
+"volume": 0.10913001412044415,
+"n_coll": 25,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07PSZHDNK/vis0.obj",
+"texture": "assets/abo/B07PSZHDNK/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07PSZHDNK/col0.obj",
+"assets/abo/B07PSZHDNK/col1.obj",
+"assets/abo/B07PSZHDNK/col2.obj",
+"assets/abo/B07PSZHDNK/col3.obj",
+"assets/abo/B07PSZHDNK/col4.obj",
+"assets/abo/B07PSZHDNK/col5.obj",
+"assets/abo/B07PSZHDNK/col6.obj",
+"assets/abo/B07PSZHDNK/col7.obj",
+"assets/abo/B07PSZHDNK/col8.obj",
+"assets/abo/B07PSZHDNK/col9.obj",
+"assets/abo/B07PSZHDNK/col10.obj",
+"assets/abo/B07PSZHDNK/col11.obj",
+"assets/abo/B07PSZHDNK/col12.obj",
+"assets/abo/B07PSZHDNK/col13.obj",
+"assets/abo/B07PSZHDNK/col14.obj",
+"assets/abo/B07PSZHDNK/col15.obj",
+"assets/abo/B07PSZHDNK/col16.obj",
+"assets/abo/B07PSZHDNK/col17.obj",
+"assets/abo/B07PSZHDNK/col18.obj",
+"assets/abo/B07PSZHDNK/col19.obj",
+"assets/abo/B07PSZHDNK/col20.obj",
+"assets/abo/B07PSZHDNK/col21.obj",
+"assets/abo/B07PSZHDNK/col22.obj",
+"assets/abo/B07PSZHDNK/col23.obj",
+"assets/abo/B07PSZHDNK/col24.obj"
+],
+"mass": 7.9242587039,
+"mass_source": "measured",
+"density": 72.61300905866453,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "bookcase"
+},
+{
+"name": "abo_B07DMHTGJD",
+"source": "abo",
+"id": "B07DMHTGJD",
+"title": "2L Lifestyle Hyder Wood Shelf Bookcase Tall, Brown",
+"product_type": "SHELF",
+"extent": [
+0.7630224227905273,
+0.4027259349822998,
+1.6000176668167114
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.8000088334083557
+],
+"rxy": 0.4293387064205274,
+"volume": 0.13372742363854462,
+"n_coll": 23,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DMHTGJD/vis0.obj",
+"texture": "assets/abo/B07DMHTGJD/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DMHTGJD/col0.obj",
+"assets/abo/B07DMHTGJD/col1.obj",
+"assets/abo/B07DMHTGJD/col2.obj",
+"assets/abo/B07DMHTGJD/col3.obj",
+"assets/abo/B07DMHTGJD/col4.obj",
+"assets/abo/B07DMHTGJD/col5.obj",
+"assets/abo/B07DMHTGJD/col6.obj",
+"assets/abo/B07DMHTGJD/col7.obj",
+"assets/abo/B07DMHTGJD/col8.obj",
+"assets/abo/B07DMHTGJD/col9.obj",
+"assets/abo/B07DMHTGJD/col10.obj",
+"assets/abo/B07DMHTGJD/col11.obj",
+"assets/abo/B07DMHTGJD/col12.obj",
+"assets/abo/B07DMHTGJD/col13.obj",
+"assets/abo/B07DMHTGJD/col14.obj",
+"assets/abo/B07DMHTGJD/col15.obj",
+"assets/abo/B07DMHTGJD/col16.obj",
+"assets/abo/B07DMHTGJD/col17.obj",
+"assets/abo/B07DMHTGJD/col18.obj",
+"assets/abo/B07DMHTGJD/col19.obj",
+"assets/abo/B07DMHTGJD/col20.obj",
+"assets/abo/B07DMHTGJD/col21.obj",
+"assets/abo/B07DMHTGJD/col22.obj"
+],
+"mass": 14.06136347,
+"mass_source": "measured",
+"density": 105.14943821849758,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "bookcase"
+},
+{
+"name": "abo_B0754KHKCX",
+"source": "abo",
+"id": "B0754KHKCX",
+"title": "Furniture 247 2 Tier (4 Cube) Shelving Unit - White",
+"product_type": "SHELF",
+"extent": [
+0.789940046664477,
+0.3898902382412718,
+0.7858759831712383
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.39293799158561915
+],
+"rxy": 0.4404598946556065,
+"volume": 0.08077035082244527,
+"n_coll": 9,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0754KHKCX/vis0.obj",
+"texture": "assets/abo/B0754KHKCX/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0754KHKCX/col0.obj",
+"assets/abo/B0754KHKCX/col1.obj",
+"assets/abo/B0754KHKCX/col2.obj",
+"assets/abo/B0754KHKCX/col3.obj",
+"assets/abo/B0754KHKCX/col4.obj",
+"assets/abo/B0754KHKCX/col5.obj",
+"assets/abo/B0754KHKCX/col6.obj",
+"assets/abo/B0754KHKCX/col7.obj",
+"assets/abo/B0754KHKCX/col8.obj"
+],
+"mass": 18.499999984486074,
+"mass_source": "measured",
+"density": 229.04444262169912,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "bookcase"
+},
+{
+"name": "abo_B07P7VBMKP",
+"source": "abo",
+"id": "B07P7VBMKP",
+"title": "AmazonBasics Modern 50-Inch Wood TV Console and Cube Organizer - Solid Black",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.2064999341964722,
+0.39870013296604156,
+0.6350000565969656
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3175000282984828
+],
+"rxy": 0.635078491985032,
+"volume": 0.15076656804903035,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07P7VBMKP/vis0.obj",
+"texture": "assets/abo/B07P7VBMKP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07P7VBMKP/col0.obj",
+"assets/abo/B07P7VBMKP/col1.obj",
+"assets/abo/B07P7VBMKP/col2.obj",
+"assets/abo/B07P7VBMKP/col3.obj",
+"assets/abo/B07P7VBMKP/col4.obj",
+"assets/abo/B07P7VBMKP/col5.obj",
+"assets/abo/B07P7VBMKP/col6.obj",
+"assets/abo/B07P7VBMKP/col7.obj",
+"assets/abo/B07P7VBMKP/col8.obj",
+"assets/abo/B07P7VBMKP/col9.obj",
+"assets/abo/B07P7VBMKP/col10.obj",
+"assets/abo/B07P7VBMKP/col11.obj",
+"assets/abo/B07P7VBMKP/col12.obj",
+"assets/abo/B07P7VBMKP/col13.obj",
+"assets/abo/B07P7VBMKP/col14.obj",
+"assets/abo/B07P7VBMKP/col15.obj",
+"assets/abo/B07P7VBMKP/col16.obj",
+"assets/abo/B07P7VBMKP/col17.obj",
+"assets/abo/B07P7VBMKP/col18.obj",
+"assets/abo/B07P7VBMKP/col19.obj",
+"assets/abo/B07P7VBMKP/col20.obj"
+],
+"mass": 32.0009417035,
+"mass_source": "measured",
+"density": 212.25489256406675,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "bookcase"
+},
+{
+"name": "abo_B07MNBYN11",
+"source": "abo",
+"id": "B07MNBYN11",
+"title": "AmazonBasics Classic Solid Rubber Wood Rolling Kitchen Cart with Cabinet - Espresso",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+0.683259083712364,
+0.441960058873121,
+0.8636001185894023
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.43180005929470117
+],
+"rxy": 0.406558803706684,
+"volume": 0.20911349564518572,
+"n_coll": 13,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07MNBYN11/vis0.obj",
+"texture": "assets/abo/B07MNBYN11/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07MNBYN11/col0.obj",
+"assets/abo/B07MNBYN11/col1.obj",
+"assets/abo/B07MNBYN11/col2.obj",
+"assets/abo/B07MNBYN11/col3.obj",
+"assets/abo/B07MNBYN11/col4.obj",
+"assets/abo/B07MNBYN11/col5.obj",
+"assets/abo/B07MNBYN11/col6.obj",
+"assets/abo/B07MNBYN11/col7.obj",
+"assets/abo/B07MNBYN11/col8.obj",
+"assets/abo/B07MNBYN11/col9.obj",
+"assets/abo/B07MNBYN11/col10.obj",
+"assets/abo/B07MNBYN11/col11.obj",
+"assets/abo/B07MNBYN11/col12.obj"
+],
+"mass": 9.071847400000001,
+"mass_source": "measured",
+"density": 43.38240997794183,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "cabinet"
+},
+{
+"name": "abo_B01MG6BPC6",
+"source": "abo",
+"id": "B01MG6BPC6",
+"title": "Vida Designs Corona Chest Of Drawers, 4 Drawer, Rustic, Solid Pine Wood.",
+"product_type": "DRESSER",
+"extent": [
+0.8000001195108404,
+0.41000105284257027,
+0.7299999483886375
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.36499997419431873
+],
+"rxy": 0.4488587268834016,
+"volume": 0.21901144592842747,
+"n_coll": 13,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01MG6BPC6/vis0.obj",
+"texture": "assets/abo/B01MG6BPC6/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01MG6BPC6/col0.obj",
+"assets/abo/B01MG6BPC6/col1.obj",
+"assets/abo/B01MG6BPC6/col2.obj",
+"assets/abo/B01MG6BPC6/col3.obj",
+"assets/abo/B01MG6BPC6/col4.obj",
+"assets/abo/B01MG6BPC6/col5.obj",
+"assets/abo/B01MG6BPC6/col6.obj",
+"assets/abo/B01MG6BPC6/col7.obj",
+"assets/abo/B01MG6BPC6/col8.obj",
+"assets/abo/B01MG6BPC6/col9.obj",
+"assets/abo/B01MG6BPC6/col10.obj",
+"assets/abo/B01MG6BPC6/col11.obj",
+"assets/abo/B01MG6BPC6/col12.obj"
+],
+"mass": 17.499999985324663,
+"mass_source": "measured",
+"density": 79.9044995622906,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "cabinet"
+},
+{
+"name": "abo_B07B7B75GF",
+"source": "abo",
+"id": "B07B7B75GF",
+"title": "Stone & Beam Amber Metal Buffet Table Kitchen Storage Rack, 47.5\"W, White, Carrera Marble, Black Metal",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.1586712002754211,
+0.6134021878242493,
+0.8800228834152222
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.4400114417076111
+],
+"rxy": 0.6542810905417599,
+"volume": 0.059459117994984746,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B7B75GF/vis0.obj",
+"texture": "assets/abo/B07B7B75GF/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B7B75GF/col0.obj",
+"assets/abo/B07B7B75GF/col1.obj",
+"assets/abo/B07B7B75GF/col2.obj",
+"assets/abo/B07B7B75GF/col3.obj",
+"assets/abo/B07B7B75GF/col4.obj",
+"assets/abo/B07B7B75GF/col5.obj",
+"assets/abo/B07B7B75GF/col6.obj",
+"assets/abo/B07B7B75GF/col7.obj",
+"assets/abo/B07B7B75GF/col8.obj",
+"assets/abo/B07B7B75GF/col9.obj",
+"assets/abo/B07B7B75GF/col10.obj",
+"assets/abo/B07B7B75GF/col11.obj",
+"assets/abo/B07B7B75GF/col12.obj",
+"assets/abo/B07B7B75GF/col13.obj"
+],
+"mass": 34.246223935,
+"mass_source": "measured",
+"density": 575.9625283693008,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "cabinet"
+},
+{
+"name": "abo_B07LC5TNFD",
+"source": "abo",
+"id": "B07LC5TNFD",
+"title": "Amazon Brand - Solimo Cygnus Engineered Wood TV Cabinet with Drawers (Espresso Finish)",
+"product_type": "CABINET",
+"extent": [
+1.191685974597931,
+0.4038768708705902,
+0.6144813895225525
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.30724069476127625
+],
+"rxy": 0.6287801430692495,
+"volume": 0.1798530336803776,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07LC5TNFD/vis0.obj",
+"texture": "assets/abo/B07LC5TNFD/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07LC5TNFD/col0.obj",
+"assets/abo/B07LC5TNFD/col1.obj",
+"assets/abo/B07LC5TNFD/col2.obj",
+"assets/abo/B07LC5TNFD/col3.obj",
+"assets/abo/B07LC5TNFD/col4.obj",
+"assets/abo/B07LC5TNFD/col5.obj",
+"assets/abo/B07LC5TNFD/col6.obj",
+"assets/abo/B07LC5TNFD/col7.obj",
+"assets/abo/B07LC5TNFD/col8.obj",
+"assets/abo/B07LC5TNFD/col9.obj",
+"assets/abo/B07LC5TNFD/col10.obj",
+"assets/abo/B07LC5TNFD/col11.obj",
+"assets/abo/B07LC5TNFD/col12.obj",
+"assets/abo/B07LC5TNFD/col13.obj",
+"assets/abo/B07LC5TNFD/col14.obj",
+"assets/abo/B07LC5TNFD/col15.obj",
+"assets/abo/B07LC5TNFD/col16.obj",
+"assets/abo/B07LC5TNFD/col17.obj",
+"assets/abo/B07LC5TNFD/col18.obj",
+"assets/abo/B07LC5TNFD/col19.obj",
+"assets/abo/B07LC5TNFD/col20.obj"
+],
+"mass": 41.9999999647792,
+"mass_source": "measured",
+"density": 233.52400070948315,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "cabinet"
+},
+{
+"name": "abo_B07FM83Z21",
+"source": "abo",
+"id": "B07FM83Z21",
+"title": "Artum Hill BE6-563 Laurel Dresser, 6-Drawer, Modern Gray",
+"product_type": "DRESSER",
+"extent": [
+1.5239998385906255,
+0.45690824973742017,
+0.9144594017001277
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.45722970085006387
+],
+"rxy": 0.7951733560178726,
+"volume": 0.5250519806914201,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07FM83Z21/vis0.obj",
+"texture": "assets/abo/B07FM83Z21/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07FM83Z21/col0.obj",
+"assets/abo/B07FM83Z21/col1.obj",
+"assets/abo/B07FM83Z21/col2.obj",
+"assets/abo/B07FM83Z21/col3.obj",
+"assets/abo/B07FM83Z21/col4.obj",
+"assets/abo/B07FM83Z21/col5.obj",
+"assets/abo/B07FM83Z21/col6.obj",
+"assets/abo/B07FM83Z21/col7.obj",
+"assets/abo/B07FM83Z21/col8.obj",
+"assets/abo/B07FM83Z21/col9.obj",
+"assets/abo/B07FM83Z21/col10.obj"
+],
+"mass": 88.45051215000001,
+"mass_source": "measured",
+"density": 168.46048658558158,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "cabinet"
+},
+{
+"name": "abo_B082VSYX39",
+"source": "abo",
+"id": "B082VSYX39",
+"title": "Amazon Brand - Ravenna Home Archer Outdoor Patio Steel Coffee Table with Panel Top, 38\"W, Gray",
+"product_type": "TABLE",
+"extent": [
+0.965088427066803,
+0.558664083480835,
+0.4597451388835907
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.22987256944179535
+],
+"rxy": 0.5563602319744734,
+"volume": 0.031407353673689485,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B082VSYX39/vis0.obj",
+"texture": "assets/abo/B082VSYX39/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B082VSYX39/col0.obj",
+"assets/abo/B082VSYX39/col1.obj",
+"assets/abo/B082VSYX39/col2.obj",
+"assets/abo/B082VSYX39/col3.obj",
+"assets/abo/B082VSYX39/col4.obj",
+"assets/abo/B082VSYX39/col5.obj"
+],
+"mass": 11.0041508962,
+"mass_source": "measured",
+"density": 350.36861145733457,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "coffee_table"
+},
+{
+"name": "abo_B07K7LVGKG",
+"source": "abo",
+"id": "B07K7LVGKG",
+"title": "Amazon Brand - Alkove - Hayes - Modern Coffee Table with Shelf - Wild Oak",
+"product_type": "TABLE",
+"extent": [
+0.8991600067174356,
+0.899160087108612,
+0.480059982920899
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2400299914604495
+],
+"rxy": 0.6348127787494074,
+"volume": 0.06695515780951478,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07K7LVGKG/vis0.obj",
+"texture": "assets/abo/B07K7LVGKG/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07K7LVGKG/col0.obj",
+"assets/abo/B07K7LVGKG/col1.obj",
+"assets/abo/B07K7LVGKG/col2.obj",
+"assets/abo/B07K7LVGKG/col3.obj",
+"assets/abo/B07K7LVGKG/col4.obj",
+"assets/abo/B07K7LVGKG/col5.obj",
+"assets/abo/B07K7LVGKG/col6.obj",
+"assets/abo/B07K7LVGKG/col7.obj",
+"assets/abo/B07K7LVGKG/col8.obj",
+"assets/abo/B07K7LVGKG/col9.obj",
+"assets/abo/B07K7LVGKG/col10.obj",
+"assets/abo/B07K7LVGKG/col11.obj",
+"assets/abo/B07K7LVGKG/col12.obj",
+"assets/abo/B07K7LVGKG/col13.obj",
+"assets/abo/B07K7LVGKG/col14.obj"
+],
+"mass": 18.99999998406678,
+"mass_source": "measured",
+"density": 283.77201407128564,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "coffee_table"
+},
+{
+"name": "abo_B07SSCJKLN",
+"source": "abo",
+"id": "B07SSCJKLN",
+"title": "Amazon Brand - Solimo Angel Engineered Wood Coffee Table (Espresso Finish)",
+"product_type": "TABLE",
+"extent": [
+0.7620000243186951,
+0.7619999647140503,
+0.39621397852897644
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.19810698926448822
+],
+"rxy": 0.5378256921716554,
+"volume": 0.060885067722895016,
+"n_coll": 13,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07SSCJKLN/vis0.obj",
+"texture": "assets/abo/B07SSCJKLN/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07SSCJKLN/col0.obj",
+"assets/abo/B07SSCJKLN/col1.obj",
+"assets/abo/B07SSCJKLN/col2.obj",
+"assets/abo/B07SSCJKLN/col3.obj",
+"assets/abo/B07SSCJKLN/col4.obj",
+"assets/abo/B07SSCJKLN/col5.obj",
+"assets/abo/B07SSCJKLN/col6.obj",
+"assets/abo/B07SSCJKLN/col7.obj",
+"assets/abo/B07SSCJKLN/col8.obj",
+"assets/abo/B07SSCJKLN/col9.obj",
+"assets/abo/B07SSCJKLN/col10.obj",
+"assets/abo/B07SSCJKLN/col11.obj",
+"assets/abo/B07SSCJKLN/col12.obj"
+],
+"mass": 24.999999979035238,
+"mass_source": "measured",
+"density": 410.6097096387777,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "coffee_table"
+},
+{
+"name": "abo_B07KW7WSJ2",
+"source": "abo",
+"id": "B07KW7WSJ2",
+"title": "Amazon Brand - Alkove - Hayes - Modern Coffee Table with Shelf - Wild Oak Bianco",
+"product_type": "TABLE",
+"extent": [
+1.2455148989575806,
+0.8454446316570953,
+0.43992800790274345
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21996400395137172
+],
+"rxy": 0.6366949578357125,
+"volume": 0.0512088040160459,
+"n_coll": 9,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07KW7WSJ2/vis0.obj",
+"texture": "assets/abo/B07KW7WSJ2/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07KW7WSJ2/col0.obj",
+"assets/abo/B07KW7WSJ2/col1.obj",
+"assets/abo/B07KW7WSJ2/col2.obj",
+"assets/abo/B07KW7WSJ2/col3.obj",
+"assets/abo/B07KW7WSJ2/col4.obj",
+"assets/abo/B07KW7WSJ2/col5.obj",
+"assets/abo/B07KW7WSJ2/col6.obj",
+"assets/abo/B07KW7WSJ2/col7.obj",
+"assets/abo/B07KW7WSJ2/col8.obj"
+],
+"mass": 32.99999997232651,
+"mass_source": "measured",
+"density": 644.4204391492176,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "coffee_table"
+},
+{
+"name": "abo_B074KLN3HW",
+"source": "abo",
+"id": "B074KLN3HW",
+"title": "Stone & Beam Parson Coffee Table, 45\"L, Oak",
+"product_type": "TABLE",
+"extent": [
+1.1497819423675537,
+0.6351092755794525,
+0.48016002774238586
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.24008001387119293
+],
+"rxy": 0.6565303828100085,
+"volume": 0.2105129800368658,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074KLN3HW/vis0.obj",
+"texture": "assets/abo/B074KLN3HW/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074KLN3HW/col0.obj",
+"assets/abo/B074KLN3HW/col1.obj",
+"assets/abo/B074KLN3HW/col2.obj",
+"assets/abo/B074KLN3HW/col3.obj",
+"assets/abo/B074KLN3HW/col4.obj",
+"assets/abo/B074KLN3HW/col5.obj",
+"assets/abo/B074KLN3HW/col6.obj",
+"assets/abo/B074KLN3HW/col7.obj",
+"assets/abo/B074KLN3HW/col8.obj",
+"assets/abo/B074KLN3HW/col9.obj",
+"assets/abo/B074KLN3HW/col10.obj",
+"assets/abo/B074KLN3HW/col11.obj",
+"assets/abo/B074KLN3HW/col12.obj",
+"assets/abo/B074KLN3HW/col13.obj",
+"assets/abo/B074KLN3HW/col14.obj"
+],
+"mass": 51.255937810000006,
+"mass_source": "measured",
+"density": 243.48112786690814,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "coffee_table"
+},
+{
+"name": "abo_B07GZY278M",
+"source": "abo",
+"id": "B07GZY278M",
+"title": "Phoenix Home Pavlo Mission-Style Wooden Console Table with Drawer and Shelf, Amber Oak",
+"product_type": "TABLE",
+"extent": [
+0.7619999420046814,
+0.2539999730984376,
+0.7111999700943623
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.35559998504718116
+],
+"rxy": 0.40153660080438447,
+"volume": 0.030431618184187714,
+"n_coll": 22,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07GZY278M/vis0.obj",
+"texture": "assets/abo/B07GZY278M/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07GZY278M/col0.obj",
+"assets/abo/B07GZY278M/col1.obj",
+"assets/abo/B07GZY278M/col2.obj",
+"assets/abo/B07GZY278M/col3.obj",
+"assets/abo/B07GZY278M/col4.obj",
+"assets/abo/B07GZY278M/col5.obj",
+"assets/abo/B07GZY278M/col6.obj",
+"assets/abo/B07GZY278M/col7.obj",
+"assets/abo/B07GZY278M/col8.obj",
+"assets/abo/B07GZY278M/col9.obj",
+"assets/abo/B07GZY278M/col10.obj",
+"assets/abo/B07GZY278M/col11.obj",
+"assets/abo/B07GZY278M/col12.obj",
+"assets/abo/B07GZY278M/col13.obj",
+"assets/abo/B07GZY278M/col14.obj",
+"assets/abo/B07GZY278M/col15.obj",
+"assets/abo/B07GZY278M/col16.obj",
+"assets/abo/B07GZY278M/col17.obj",
+"assets/abo/B07GZY278M/col18.obj",
+"assets/abo/B07GZY278M/col19.obj",
+"assets/abo/B07GZY278M/col20.obj",
+"assets/abo/B07GZY278M/col21.obj"
+],
+"mass": 10.3282982649,
+"mass_source": "measured",
+"density": 339.39365965976106,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "console_table"
+},
+{
+"name": "abo_B07MM5H3HX",
+"source": "abo",
+"id": "B07MM5H3HX",
+"title": "Ravenna Home Classic Plank-Top Console Table with Large Drawer, 42\"W, Black Wood",
+"product_type": "TABLE",
+"extent": [
+1.062010943889618,
+0.37298136949539185,
+0.7679676413536072
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3839838206768036
+],
+"rxy": 0.559251788814844,
+"volume": 0.08438657040553639,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07MM5H3HX/vis0.obj",
+"texture": "assets/abo/B07MM5H3HX/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07MM5H3HX/col0.obj",
+"assets/abo/B07MM5H3HX/col1.obj",
+"assets/abo/B07MM5H3HX/col2.obj",
+"assets/abo/B07MM5H3HX/col3.obj",
+"assets/abo/B07MM5H3HX/col4.obj",
+"assets/abo/B07MM5H3HX/col5.obj",
+"assets/abo/B07MM5H3HX/col6.obj",
+"assets/abo/B07MM5H3HX/col7.obj",
+"assets/abo/B07MM5H3HX/col8.obj",
+"assets/abo/B07MM5H3HX/col9.obj"
+],
+"mass": 18.143694800000002,
+"mass_source": "measured",
+"density": 215.00689876134177,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "console_table"
+},
+{
+"name": "abo_B07Q1SBY26",
+"source": "abo",
+"id": "B07Q1SBY26",
+"title": "AmazonBasics Wooden, Home Office, Computer Study Desk with Drawer, 39 Inch, Black",
+"product_type": "DESK",
+"extent": [
+0.990599870681762,
+0.49860199080514145,
+0.7620486257416128
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3810243128708064
+],
+"rxy": 0.5542123416192788,
+"volume": 0.057691914809907575,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07Q1SBY26/vis0.obj",
+"texture": "assets/abo/B07Q1SBY26/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07Q1SBY26/col0.obj",
+"assets/abo/B07Q1SBY26/col1.obj",
+"assets/abo/B07Q1SBY26/col2.obj",
+"assets/abo/B07Q1SBY26/col3.obj",
+"assets/abo/B07Q1SBY26/col4.obj",
+"assets/abo/B07Q1SBY26/col5.obj"
+],
+"mass": 11.5257821217,
+"mass_source": "measured",
+"density": 199.7815839477155,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "desk"
+},
+{
+"name": "abo_B08DW12FDD",
+"source": "abo",
+"id": "B08DW12FDD",
+"title": "AmazonBasics 55\" L-Shape Office Corner Desk - Espresso",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.3996000289916992,
+1.3996000289916992,
+0.7620000243186951
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.38100001215934753
+],
+"rxy": 0.9892731463243809,
+"volume": 0.10121089592204144,
+"n_coll": 29,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B08DW12FDD/vis0.obj",
+"texture": "assets/abo/B08DW12FDD/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B08DW12FDD/col0.obj",
+"assets/abo/B08DW12FDD/col1.obj",
+"assets/abo/B08DW12FDD/col2.obj",
+"assets/abo/B08DW12FDD/col3.obj",
+"assets/abo/B08DW12FDD/col4.obj",
+"assets/abo/B08DW12FDD/col5.obj",
+"assets/abo/B08DW12FDD/col6.obj",
+"assets/abo/B08DW12FDD/col7.obj",
+"assets/abo/B08DW12FDD/col8.obj",
+"assets/abo/B08DW12FDD/col9.obj",
+"assets/abo/B08DW12FDD/col10.obj",
+"assets/abo/B08DW12FDD/col11.obj",
+"assets/abo/B08DW12FDD/col12.obj",
+"assets/abo/B08DW12FDD/col13.obj",
+"assets/abo/B08DW12FDD/col14.obj",
+"assets/abo/B08DW12FDD/col15.obj",
+"assets/abo/B08DW12FDD/col16.obj",
+"assets/abo/B08DW12FDD/col17.obj",
+"assets/abo/B08DW12FDD/col18.obj",
+"assets/abo/B08DW12FDD/col19.obj",
+"assets/abo/B08DW12FDD/col20.obj",
+"assets/abo/B08DW12FDD/col21.obj",
+"assets/abo/B08DW12FDD/col22.obj",
+"assets/abo/B08DW12FDD/col23.obj",
+"assets/abo/B08DW12FDD/col24.obj",
+"assets/abo/B08DW12FDD/col25.obj",
+"assets/abo/B08DW12FDD/col26.obj",
+"assets/abo/B08DW12FDD/col27.obj",
+"assets/abo/B08DW12FDD/col28.obj"
+],
+"mass": 20.184860465,
+"mass_source": "measured",
+"density": 199.4336704671359,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "desk"
+},
+{
+"name": "abo_B07HSCN9RM",
+"source": "abo",
+"id": "B07HSCN9RM",
+"title": "Rivet Mid-Century Modern Desk 31.5\"H, Walnut Stain",
+"product_type": "DESK",
+"extent": [
+1.203536331653595,
+0.38383209705352783,
+0.9166329503059387
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.45831647515296936
+],
+"rxy": 0.6286463722761771,
+"volume": 0.08932142784222086,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSCN9RM/vis0.obj",
+"texture": "assets/abo/B07HSCN9RM/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSCN9RM/col0.obj",
+"assets/abo/B07HSCN9RM/col1.obj",
+"assets/abo/B07HSCN9RM/col2.obj",
+"assets/abo/B07HSCN9RM/col3.obj",
+"assets/abo/B07HSCN9RM/col4.obj",
+"assets/abo/B07HSCN9RM/col5.obj",
+"assets/abo/B07HSCN9RM/col6.obj",
+"assets/abo/B07HSCN9RM/col7.obj",
+"assets/abo/B07HSCN9RM/col8.obj",
+"assets/abo/B07HSCN9RM/col9.obj",
+"assets/abo/B07HSCN9RM/col10.obj"
+],
+"mass": 21.545637575,
+"mass_source": "measured",
+"density": 241.2146569472517,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "desk"
+},
+{
+"name": "abo_B07DMLG8Y4",
+"source": "abo",
+"id": "B07DMLG8Y4",
+"title": "2L Lifestyle Fairbank L-Shaped Executive Desk White Finish, Large",
+"product_type": "DESK",
+"extent": [
+1.5240003495216572,
+1.1988801695855502,
+0.7594607219283489
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.37973036096417445
+],
+"rxy": 0.9692833560588485,
+"volume": 0.3092604121306386,
+"n_coll": 17,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DMLG8Y4/vis0.obj",
+"texture": "assets/abo/B07DMLG8Y4/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DMLG8Y4/col0.obj",
+"assets/abo/B07DMLG8Y4/col1.obj",
+"assets/abo/B07DMLG8Y4/col2.obj",
+"assets/abo/B07DMLG8Y4/col3.obj",
+"assets/abo/B07DMLG8Y4/col4.obj",
+"assets/abo/B07DMLG8Y4/col5.obj",
+"assets/abo/B07DMLG8Y4/col6.obj",
+"assets/abo/B07DMLG8Y4/col7.obj",
+"assets/abo/B07DMLG8Y4/col8.obj",
+"assets/abo/B07DMLG8Y4/col9.obj",
+"assets/abo/B07DMLG8Y4/col10.obj",
+"assets/abo/B07DMLG8Y4/col11.obj",
+"assets/abo/B07DMLG8Y4/col12.obj",
+"assets/abo/B07DMLG8Y4/col13.obj",
+"assets/abo/B07DMLG8Y4/col14.obj",
+"assets/abo/B07DMLG8Y4/col15.obj",
+"assets/abo/B07DMLG8Y4/col16.obj"
+],
+"mass": 61.23496995,
+"mass_source": "measured",
+"density": 198.00455392309624,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "desk"
+},
+{
+"name": "abo_B07DMJQM3H",
+"source": "abo",
+"id": "B07DMJQM3H",
+"title": "2L Lifestyle Ashland Square Dinning Pub Table, Small, Brown",
+"product_type": "TABLE",
+"extent": [
+0.7493000030517578,
+0.7492999732494354,
+0.7696720957756042
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3848360478878021
+],
+"rxy": 0.5291187538535713,
+"volume": 0.030989728091633438,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DMJQM3H/vis0.obj",
+"texture": "assets/abo/B07DMJQM3H/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DMJQM3H/col0.obj",
+"assets/abo/B07DMJQM3H/col1.obj",
+"assets/abo/B07DMJQM3H/col2.obj",
+"assets/abo/B07DMJQM3H/col3.obj",
+"assets/abo/B07DMJQM3H/col4.obj",
+"assets/abo/B07DMJQM3H/col5.obj",
+"assets/abo/B07DMJQM3H/col6.obj",
+"assets/abo/B07DMJQM3H/col7.obj",
+"assets/abo/B07DMJQM3H/col8.obj",
+"assets/abo/B07DMJQM3H/col9.obj",
+"assets/abo/B07DMJQM3H/col10.obj"
+],
+"mass": 14.06136347,
+"mass_source": "measured",
+"density": 453.7427185040796,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "dining_table"
+},
+{
+"name": "abo_B07DMG7VGK",
+"source": "abo",
+"id": "B07DMG7VGK",
+"title": "2L Lifestyle Newport Square Pub Table, Brown",
+"product_type": "TABLE",
+"extent": [
+0.861059844493866,
+0.8610599935054779,
+0.9905999302864075
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.49529996514320374
+],
+"rxy": 0.608502132289602,
+"volume": 0.04855746524346752,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DMG7VGK/vis0.obj",
+"texture": "assets/abo/B07DMG7VGK/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DMG7VGK/col0.obj",
+"assets/abo/B07DMG7VGK/col1.obj",
+"assets/abo/B07DMG7VGK/col2.obj",
+"assets/abo/B07DMG7VGK/col3.obj",
+"assets/abo/B07DMG7VGK/col4.obj",
+"assets/abo/B07DMG7VGK/col5.obj",
+"assets/abo/B07DMG7VGK/col6.obj",
+"assets/abo/B07DMG7VGK/col7.obj",
+"assets/abo/B07DMG7VGK/col8.obj",
+"assets/abo/B07DMG7VGK/col9.obj",
+"assets/abo/B07DMG7VGK/col10.obj",
+"assets/abo/B07DMG7VGK/col11.obj"
+],
+"mass": 19.50447191,
+"mass_source": "measured",
+"density": 401.6781315129285,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "dining_table"
+},
+{
+"name": "abo_B07B78G443",
+"source": "abo",
+"id": "B07B78G443",
+"title": "Stone & Beam Jon Casual Farmhouse Expandable Wood Dining Table, 90\"W, Birch",
+"product_type": "TABLE",
+"extent": [
+1.88138747215271,
+1.0159883499145508,
+0.7675713300704956
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3837856650352478
+],
+"rxy": 1.0685451960318906,
+"volume": 0.28981777124600316,
+"n_coll": 8,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B78G443/vis0.obj",
+"texture": "assets/abo/B07B78G443/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B78G443/col0.obj",
+"assets/abo/B07B78G443/col1.obj",
+"assets/abo/B07B78G443/col2.obj",
+"assets/abo/B07B78G443/col3.obj",
+"assets/abo/B07B78G443/col4.obj",
+"assets/abo/B07B78G443/col5.obj",
+"assets/abo/B07B78G443/col6.obj",
+"assets/abo/B07B78G443/col7.obj"
+],
+"mass": 70.30681735,
+"mass_source": "measured",
+"density": 242.58973853719328,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "dining_table"
+},
+{
+"name": "abo_B0861Y1RQS",
+"source": "abo",
+"id": "B0861Y1RQS",
+"title": "UMI. by Amazon C Shaped Wood Sofa Side End Table Industrial Style for Living Room Modern Bedroom",
+"product_type": "TABLE",
+"extent": [
+0.5969000014514245,
+0.35050001176106754,
+0.67309993505478
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.33654996752739
+],
+"rxy": 0.34568542353788007,
+"volume": 0.010864613546459748,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0861Y1RQS/vis0.obj",
+"texture": "assets/abo/B0861Y1RQS/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0861Y1RQS/col0.obj",
+"assets/abo/B0861Y1RQS/col1.obj",
+"assets/abo/B0861Y1RQS/col2.obj",
+"assets/abo/B0861Y1RQS/col3.obj",
+"assets/abo/B0861Y1RQS/col4.obj",
+"assets/abo/B0861Y1RQS/col5.obj",
+"assets/abo/B0861Y1RQS/col6.obj",
+"assets/abo/B0861Y1RQS/col7.obj",
+"assets/abo/B0861Y1RQS/col8.obj",
+"assets/abo/B0861Y1RQS/col9.obj",
+"assets/abo/B0861Y1RQS/col10.obj",
+"assets/abo/B0861Y1RQS/col11.obj"
+],
+"mass": 3.799999996813356,
+"mass_source": "measured",
+"density": 349.75933387447475,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"placement": "furniture",
+"kind": "side_table"
+},
+{
+"name": "abo_B0861YKM8S",
+"source": "abo",
+"id": "B0861YKM8S",
+"title": "UMI. by Amazon Gold Sofa Side Table C Shaped Table Nightstand Modern with Metal Frame for Living Room Bedroom (Marble Top)",
+"product_type": "TABLE",
+"extent": [
+0.4000000052080774,
+0.39999995066982613,
+0.6099999779462798
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3049999889731399
+],
+"rxy": 0.20031107744549131,
+"volume": 0.006752763521279956,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0861YKM8S/vis0.obj",
+"texture": "assets/abo/B0861YKM8S/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0861YKM8S/col0.obj",
+"assets/abo/B0861YKM8S/col1.obj",
+"assets/abo/B0861YKM8S/col2.obj",
+"assets/abo/B0861YKM8S/col3.obj",
+"assets/abo/B0861YKM8S/col4.obj",
+"assets/abo/B0861YKM8S/col5.obj",
+"assets/abo/B0861YKM8S/col6.obj",
+"assets/abo/B0861YKM8S/col7.obj",
+"assets/abo/B0861YKM8S/col8.obj",
+"assets/abo/B0861YKM8S/col9.obj",
+"assets/abo/B0861YKM8S/col10.obj",
+"assets/abo/B0861YKM8S/col11.obj"
+],
+"mass": 6.799999994297584,
+"mass_source": "measured",
+"density": 1006.9951321216524,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "side_table"
+},
+{
+"name": "abo_B07L1DX1LH",
+"source": "abo",
+"id": "B07L1DX1LH",
+"title": "Amazon Brand - Solimo Aquilla Engineered Wood Bedside Table (Wenge Finish)",
+"product_type": "TABLE",
+"extent": [
+0.48918187618255615,
+0.4266999661922455,
+0.4873672127723694
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2436836063861847
+],
+"rxy": 0.3239751522008297,
+"volume": 0.04117106004118126,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07L1DX1LH/vis0.obj",
+"texture": "assets/abo/B07L1DX1LH/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07L1DX1LH/col0.obj",
+"assets/abo/B07L1DX1LH/col1.obj",
+"assets/abo/B07L1DX1LH/col2.obj",
+"assets/abo/B07L1DX1LH/col3.obj",
+"assets/abo/B07L1DX1LH/col4.obj",
+"assets/abo/B07L1DX1LH/col5.obj",
+"assets/abo/B07L1DX1LH/col6.obj",
+"assets/abo/B07L1DX1LH/col7.obj",
+"assets/abo/B07L1DX1LH/col8.obj",
+"assets/abo/B07L1DX1LH/col9.obj",
+"assets/abo/B07L1DX1LH/col10.obj",
+"assets/abo/B07L1DX1LH/col11.obj",
+"assets/abo/B07L1DX1LH/col12.obj",
+"assets/abo/B07L1DX1LH/col13.obj",
+"assets/abo/B07L1DX1LH/col14.obj",
+"assets/abo/B07L1DX1LH/col15.obj",
+"assets/abo/B07L1DX1LH/col16.obj",
+"assets/abo/B07L1DX1LH/col17.obj"
+],
+"mass": 10.999999990775505,
+"mass_source": "measured",
+"density": 267.1779638360727,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "side_table"
+},
+{
+"name": "abo_B07PX3D82S",
+"source": "abo",
+"id": "B07PX3D82S",
+"title": "AmazonBasics Classic 2-Drawer Wood Nightstand End Table - White Oak",
+"product_type": "TABLE",
+"extent": [
+0.5892037876184866,
+0.40636894504007115,
+0.71119999885559
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.355599999427795
+],
+"rxy": 0.35766415621684894,
+"volume": 0.10893528693747406,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07PX3D82S/vis0.obj",
+"texture": "assets/abo/B07PX3D82S/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07PX3D82S/col0.obj",
+"assets/abo/B07PX3D82S/col1.obj",
+"assets/abo/B07PX3D82S/col2.obj",
+"assets/abo/B07PX3D82S/col3.obj",
+"assets/abo/B07PX3D82S/col4.obj",
+"assets/abo/B07PX3D82S/col5.obj",
+"assets/abo/B07PX3D82S/col6.obj",
+"assets/abo/B07PX3D82S/col7.obj",
+"assets/abo/B07PX3D82S/col8.obj",
+"assets/abo/B07PX3D82S/col9.obj",
+"assets/abo/B07PX3D82S/col10.obj",
+"assets/abo/B07PX3D82S/col11.obj",
+"assets/abo/B07PX3D82S/col12.obj",
+"assets/abo/B07PX3D82S/col13.obj",
+"assets/abo/B07PX3D82S/col14.obj",
+"assets/abo/B07PX3D82S/col15.obj",
+"assets/abo/B07PX3D82S/col16.obj",
+"assets/abo/B07PX3D82S/col17.obj"
+],
+"mass": 15.6988319257,
+"mass_source": "measured",
+"density": 144.11153967686073,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "side_table"
+},
+{
+"name": "abo_B07FM3CDYS",
+"source": "abo",
+"id": "B07FM3CDYS",
+"title": "Artum Hill BE5-825 Kensington Nightstand, 2-Drawer, Limestone Gray",
+"product_type": "TABLE",
+"extent": [
+0.6858000110081256,
+0.4571999084268294,
+0.7111999564647667
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3555999782323834
+],
+"rxy": 0.4117240498831394,
+"volume": 0.14266770238086854,
+"n_coll": 31,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07FM3CDYS/vis0.obj",
+"texture": "assets/abo/B07FM3CDYS/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07FM3CDYS/col0.obj",
+"assets/abo/B07FM3CDYS/col1.obj",
+"assets/abo/B07FM3CDYS/col2.obj",
+"assets/abo/B07FM3CDYS/col3.obj",
+"assets/abo/B07FM3CDYS/col4.obj",
+"assets/abo/B07FM3CDYS/col5.obj",
+"assets/abo/B07FM3CDYS/col6.obj",
+"assets/abo/B07FM3CDYS/col7.obj",
+"assets/abo/B07FM3CDYS/col8.obj",
+"assets/abo/B07FM3CDYS/col9.obj",
+"assets/abo/B07FM3CDYS/col10.obj",
+"assets/abo/B07FM3CDYS/col11.obj",
+"assets/abo/B07FM3CDYS/col12.obj",
+"assets/abo/B07FM3CDYS/col13.obj",
+"assets/abo/B07FM3CDYS/col14.obj",
+"assets/abo/B07FM3CDYS/col15.obj",
+"assets/abo/B07FM3CDYS/col16.obj",
+"assets/abo/B07FM3CDYS/col17.obj",
+"assets/abo/B07FM3CDYS/col18.obj",
+"assets/abo/B07FM3CDYS/col19.obj",
+"assets/abo/B07FM3CDYS/col20.obj",
+"assets/abo/B07FM3CDYS/col21.obj",
+"assets/abo/B07FM3CDYS/col22.obj",
+"assets/abo/B07FM3CDYS/col23.obj",
+"assets/abo/B07FM3CDYS/col24.obj",
+"assets/abo/B07FM3CDYS/col25.obj",
+"assets/abo/B07FM3CDYS/col26.obj",
+"assets/abo/B07FM3CDYS/col27.obj",
+"assets/abo/B07FM3CDYS/col28.obj",
+"assets/abo/B07FM3CDYS/col29.obj",
+"assets/abo/B07FM3CDYS/col30.obj"
+],
+"mass": 43.99845989,
+"mass_source": "measured",
+"density": 308.3981809179266,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "side_table"
+},
+{
+"name": "abo_B07DYV7WNN",
+"source": "abo",
+"id": "B07DYV7WNN",
+"title": "ROCKPOINT TV Stand, 42x16x23.6inch, Walnut Brown",
+"product_type": "TABLE",
+"extent": [
+1.0667542815208435,
+0.40639616549015045,
+0.8128070831298828
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.4064035415649414
+],
+"rxy": 0.5704590647324017,
+"volume": 0.25539579669126017,
+"n_coll": 22,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DYV7WNN/vis0.obj",
+"texture": "assets/abo/B07DYV7WNN/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DYV7WNN/col0.obj",
+"assets/abo/B07DYV7WNN/col1.obj",
+"assets/abo/B07DYV7WNN/col2.obj",
+"assets/abo/B07DYV7WNN/col3.obj",
+"assets/abo/B07DYV7WNN/col4.obj",
+"assets/abo/B07DYV7WNN/col5.obj",
+"assets/abo/B07DYV7WNN/col6.obj",
+"assets/abo/B07DYV7WNN/col7.obj",
+"assets/abo/B07DYV7WNN/col8.obj",
+"assets/abo/B07DYV7WNN/col9.obj",
+"assets/abo/B07DYV7WNN/col10.obj",
+"assets/abo/B07DYV7WNN/col11.obj",
+"assets/abo/B07DYV7WNN/col12.obj",
+"assets/abo/B07DYV7WNN/col13.obj",
+"assets/abo/B07DYV7WNN/col14.obj",
+"assets/abo/B07DYV7WNN/col15.obj",
+"assets/abo/B07DYV7WNN/col16.obj",
+"assets/abo/B07DYV7WNN/col17.obj",
+"assets/abo/B07DYV7WNN/col18.obj",
+"assets/abo/B07DYV7WNN/col19.obj",
+"assets/abo/B07DYV7WNN/col20.obj",
+"assets/abo/B07DYV7WNN/col21.obj"
+],
+"mass": 34.926612490000004,
+"mass_source": "measured",
+"density": 136.75484460780564,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "tv_stand"
+},
+{
+"name": "abo_B07V38TBKP",
+"source": "abo",
+"id": "B07V38TBKP",
+"title": "AmazonBasics Classic 58\" TV Stand with Side Doors, Cherry",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.4656554460525513,
+0.3980261981487274,
+0.6102590560913086
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3051295280456543
+],
+"rxy": 0.7585906293386869,
+"volume": 0.2654534212014468,
+"n_coll": 19,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07V38TBKP/vis0.obj",
+"texture": "assets/abo/B07V38TBKP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07V38TBKP/col0.obj",
+"assets/abo/B07V38TBKP/col1.obj",
+"assets/abo/B07V38TBKP/col2.obj",
+"assets/abo/B07V38TBKP/col3.obj",
+"assets/abo/B07V38TBKP/col4.obj",
+"assets/abo/B07V38TBKP/col5.obj",
+"assets/abo/B07V38TBKP/col6.obj",
+"assets/abo/B07V38TBKP/col7.obj",
+"assets/abo/B07V38TBKP/col8.obj",
+"assets/abo/B07V38TBKP/col9.obj",
+"assets/abo/B07V38TBKP/col10.obj",
+"assets/abo/B07V38TBKP/col11.obj",
+"assets/abo/B07V38TBKP/col12.obj",
+"assets/abo/B07V38TBKP/col13.obj",
+"assets/abo/B07V38TBKP/col14.obj",
+"assets/abo/B07V38TBKP/col15.obj",
+"assets/abo/B07V38TBKP/col16.obj",
+"assets/abo/B07V38TBKP/col17.obj",
+"assets/abo/B07V38TBKP/col18.obj"
+],
+"mass": 35.198767912,
+"mass_source": "measured",
+"density": 132.59865988047832,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "tv_stand"
+},
+{
+"name": "abo_B07P6QB29Y",
+"source": "abo",
+"id": "B07P6QB29Y",
+"title": "AmazonBasics Classic 70\" Wood TV Stand with Storage Console, Black Oak",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.777999997138977,
+0.40640026330947876,
+0.6095999479293823
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.30479997396469116
+],
+"rxy": 0.9117678253030923,
+"volume": 0.2362312641861565,
+"n_coll": 29,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07P6QB29Y/vis0.obj",
+"texture": "assets/abo/B07P6QB29Y/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07P6QB29Y/col0.obj",
+"assets/abo/B07P6QB29Y/col1.obj",
+"assets/abo/B07P6QB29Y/col2.obj",
+"assets/abo/B07P6QB29Y/col3.obj",
+"assets/abo/B07P6QB29Y/col4.obj",
+"assets/abo/B07P6QB29Y/col5.obj",
+"assets/abo/B07P6QB29Y/col6.obj",
+"assets/abo/B07P6QB29Y/col7.obj",
+"assets/abo/B07P6QB29Y/col8.obj",
+"assets/abo/B07P6QB29Y/col9.obj",
+"assets/abo/B07P6QB29Y/col10.obj",
+"assets/abo/B07P6QB29Y/col11.obj",
+"assets/abo/B07P6QB29Y/col12.obj",
+"assets/abo/B07P6QB29Y/col13.obj",
+"assets/abo/B07P6QB29Y/col14.obj",
+"assets/abo/B07P6QB29Y/col15.obj",
+"assets/abo/B07P6QB29Y/col16.obj",
+"assets/abo/B07P6QB29Y/col17.obj",
+"assets/abo/B07P6QB29Y/col18.obj",
+"assets/abo/B07P6QB29Y/col19.obj",
+"assets/abo/B07P6QB29Y/col20.obj",
+"assets/abo/B07P6QB29Y/col21.obj",
+"assets/abo/B07P6QB29Y/col22.obj",
+"assets/abo/B07P6QB29Y/col23.obj",
+"assets/abo/B07P6QB29Y/col24.obj",
+"assets/abo/B07P6QB29Y/col25.obj",
+"assets/abo/B07P6QB29Y/col26.obj",
+"assets/abo/B07P6QB29Y/col27.obj",
+"assets/abo/B07P6QB29Y/col28.obj"
+],
+"mass": 36.287389600000004,
+"mass_source": "measured",
+"density": 153.6095983104276,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"placement": "furniture",
+"kind": "tv_stand"
+}
+]

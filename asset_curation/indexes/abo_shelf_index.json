@@ -1,0 +1,2498 @@
+[
+{
+"name": "abo_B00NUS5GXA",
+"source": "abo",
+"id": "B00NUS5GXA",
+"title": "AmazonBasics 5-Shelf Shelving Unit on Wheels - Chrome",
+"product_type": "SHELF",
+"extent": [
+0.7619999715238812,
+0.355600005635619,
+1.587499976158142
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.793749988079071
+],
+"rxy": 0.4203702938318988,
+"volume": 0.0674358227398003,
+"n_coll": 16,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B00NUS5GXA/vis0.obj",
+"texture": "assets/abo/B00NUS5GXA/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B00NUS5GXA/col0.obj",
+"assets/abo/B00NUS5GXA/col1.obj",
+"assets/abo/B00NUS5GXA/col2.obj",
+"assets/abo/B00NUS5GXA/col3.obj",
+"assets/abo/B00NUS5GXA/col4.obj",
+"assets/abo/B00NUS5GXA/col5.obj",
+"assets/abo/B00NUS5GXA/col6.obj",
+"assets/abo/B00NUS5GXA/col7.obj",
+"assets/abo/B00NUS5GXA/col8.obj",
+"assets/abo/B00NUS5GXA/col9.obj",
+"assets/abo/B00NUS5GXA/col10.obj",
+"assets/abo/B00NUS5GXA/col11.obj",
+"assets/abo/B00NUS5GXA/col12.obj",
+"assets/abo/B00NUS5GXA/col13.obj",
+"assets/abo/B00NUS5GXA/col14.obj",
+"assets/abo/B00NUS5GXA/col15.obj"
+],
+"mass": 9.069999992393985,
+"mass_source": "measured",
+"density": 134.49824772495754,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.756
+},
+{
+"name": "abo_B01DDQMQO0",
+"source": "abo",
+"id": "B01DDQMQO0",
+"title": "Vida Designs Corona Low Bookcase, Solid Pine Wood, Small",
+"product_type": "SHELF",
+"extent": [
+0.8401005001154979,
+0.29084751258537295,
+0.9796361242204918
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.4898180621102459
+],
+"rxy": 0.444442986234471,
+"volume": 0.0853982938482144,
+"n_coll": 22,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01DDQMQO0/vis0.obj",
+"texture": "assets/abo/B01DDQMQO0/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01DDQMQO0/col0.obj",
+"assets/abo/B01DDQMQO0/col1.obj",
+"assets/abo/B01DDQMQO0/col2.obj",
+"assets/abo/B01DDQMQO0/col3.obj",
+"assets/abo/B01DDQMQO0/col4.obj",
+"assets/abo/B01DDQMQO0/col5.obj",
+"assets/abo/B01DDQMQO0/col6.obj",
+"assets/abo/B01DDQMQO0/col7.obj",
+"assets/abo/B01DDQMQO0/col8.obj",
+"assets/abo/B01DDQMQO0/col9.obj",
+"assets/abo/B01DDQMQO0/col10.obj",
+"assets/abo/B01DDQMQO0/col11.obj",
+"assets/abo/B01DDQMQO0/col12.obj",
+"assets/abo/B01DDQMQO0/col13.obj",
+"assets/abo/B01DDQMQO0/col14.obj",
+"assets/abo/B01DDQMQO0/col15.obj",
+"assets/abo/B01DDQMQO0/col16.obj",
+"assets/abo/B01DDQMQO0/col17.obj",
+"assets/abo/B01DDQMQO0/col18.obj",
+"assets/abo/B01DDQMQO0/col19.obj",
+"assets/abo/B01DDQMQO0/col20.obj",
+"assets/abo/B01DDQMQO0/col21.obj"
+],
+"mass": 12.299999989685336,
+"mass_source": "measured",
+"density": 144.03098042622685,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.5208
+},
+{
+"name": "abo_B071DZHLXH",
+"source": "abo",
+"id": "B071DZHLXH",
+"title": "AmazonBasics 5-Shelf Shelving Unit on 4'' Casters, Black",
+"product_type": "SHELF",
+"extent": [
+0.7619999258757274,
+0.3556000111554524,
+1.644650382441213
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.8223251912206065
+],
+"rxy": 0.41214264460387356,
+"volume": 0.08013492521278925,
+"n_coll": 19,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B071DZHLXH/vis0.obj",
+"texture": "assets/abo/B071DZHLXH/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B071DZHLXH/col0.obj",
+"assets/abo/B071DZHLXH/col1.obj",
+"assets/abo/B071DZHLXH/col2.obj",
+"assets/abo/B071DZHLXH/col3.obj",
+"assets/abo/B071DZHLXH/col4.obj",
+"assets/abo/B071DZHLXH/col5.obj",
+"assets/abo/B071DZHLXH/col6.obj",
+"assets/abo/B071DZHLXH/col7.obj",
+"assets/abo/B071DZHLXH/col8.obj",
+"assets/abo/B071DZHLXH/col9.obj",
+"assets/abo/B071DZHLXH/col10.obj",
+"assets/abo/B071DZHLXH/col11.obj",
+"assets/abo/B071DZHLXH/col12.obj",
+"assets/abo/B071DZHLXH/col13.obj",
+"assets/abo/B071DZHLXH/col14.obj",
+"assets/abo/B071DZHLXH/col15.obj",
+"assets/abo/B071DZHLXH/col16.obj",
+"assets/abo/B071DZHLXH/col17.obj",
+"assets/abo/B071DZHLXH/col18.obj"
+],
+"mass": 14.3380548157,
+"mass_source": "measured",
+"density": 178.92391834929543,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.9156
+},
+{
+"name": "abo_B072ZNBWM7",
+"source": "abo",
+"id": "B072ZNBWM7",
+"title": "Amazon Brand \u2013 Rivet District Mid-Century Expandable TV Media Console, Walnut and Grey Lacquer",
+"product_type": "TABLE",
+"extent": [
+1.3362622261047363,
+0.32868151366710663,
+0.5908832550048828
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2954416275024414
+],
+"rxy": 0.6876647601818763,
+"volume": 0.13907884552930447,
+"n_coll": 34,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B072ZNBWM7/vis0.obj",
+"texture": "assets/abo/B072ZNBWM7/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B072ZNBWM7/col0.obj",
+"assets/abo/B072ZNBWM7/col1.obj",
+"assets/abo/B072ZNBWM7/col2.obj",
+"assets/abo/B072ZNBWM7/col3.obj",
+"assets/abo/B072ZNBWM7/col4.obj",
+"assets/abo/B072ZNBWM7/col5.obj",
+"assets/abo/B072ZNBWM7/col6.obj",
+"assets/abo/B072ZNBWM7/col7.obj",
+"assets/abo/B072ZNBWM7/col8.obj",
+"assets/abo/B072ZNBWM7/col9.obj",
+"assets/abo/B072ZNBWM7/col10.obj",
+"assets/abo/B072ZNBWM7/col11.obj",
+"assets/abo/B072ZNBWM7/col12.obj",
+"assets/abo/B072ZNBWM7/col13.obj",
+"assets/abo/B072ZNBWM7/col14.obj",
+"assets/abo/B072ZNBWM7/col15.obj",
+"assets/abo/B072ZNBWM7/col16.obj",
+"assets/abo/B072ZNBWM7/col17.obj",
+"assets/abo/B072ZNBWM7/col18.obj",
+"assets/abo/B072ZNBWM7/col19.obj",
+"assets/abo/B072ZNBWM7/col20.obj",
+"assets/abo/B072ZNBWM7/col21.obj",
+"assets/abo/B072ZNBWM7/col22.obj",
+"assets/abo/B072ZNBWM7/col23.obj",
+"assets/abo/B072ZNBWM7/col24.obj",
+"assets/abo/B072ZNBWM7/col25.obj",
+"assets/abo/B072ZNBWM7/col26.obj",
+"assets/abo/B072ZNBWM7/col27.obj",
+"assets/abo/B072ZNBWM7/col28.obj",
+"assets/abo/B072ZNBWM7/col29.obj",
+"assets/abo/B072ZNBWM7/col30.obj",
+"assets/abo/B072ZNBWM7/col31.obj",
+"assets/abo/B072ZNBWM7/col32.obj",
+"assets/abo/B072ZNBWM7/col33.obj"
+],
+"mass": 38.7186447032,
+"mass_source": "measured",
+"density": 278.39348648491494,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.1328
+},
+{
+"name": "abo_B072ZNMKGM",
+"source": "abo",
+"id": "B072ZNMKGM",
+"title": "Amazon Brand \u2013 Rivet King Street Industrial Cabinet Media Console Table With Functional Storage, Walnut, Black Metal, Glass",
+"product_type": "TABLE",
+"extent": [
+1.198879957199096,
+0.39877952006980144,
+0.8000999011881897
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.40004995059409487
+],
+"rxy": 0.6310614240739483,
+"volume": 0.05912635247247255,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B072ZNMKGM/vis0.obj",
+"texture": "assets/abo/B072ZNMKGM/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B072ZNMKGM/col0.obj",
+"assets/abo/B072ZNMKGM/col1.obj",
+"assets/abo/B072ZNMKGM/col2.obj",
+"assets/abo/B072ZNMKGM/col3.obj",
+"assets/abo/B072ZNMKGM/col4.obj",
+"assets/abo/B072ZNMKGM/col5.obj",
+"assets/abo/B072ZNMKGM/col6.obj",
+"assets/abo/B072ZNMKGM/col7.obj",
+"assets/abo/B072ZNMKGM/col8.obj",
+"assets/abo/B072ZNMKGM/col9.obj",
+"assets/abo/B072ZNMKGM/col10.obj",
+"assets/abo/B072ZNMKGM/col11.obj",
+"assets/abo/B072ZNMKGM/col12.obj",
+"assets/abo/B072ZNMKGM/col13.obj",
+"assets/abo/B072ZNMKGM/col14.obj",
+"assets/abo/B072ZNMKGM/col15.obj",
+"assets/abo/B072ZNMKGM/col16.obj",
+"assets/abo/B072ZNMKGM/col17.obj",
+"assets/abo/B072ZNMKGM/col18.obj",
+"assets/abo/B072ZNMKGM/col19.obj",
+"assets/abo/B072ZNMKGM/col20.obj"
+],
+"mass": 36.423467311,
+"mass_source": "measured",
+"density": 616.0276389103772,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.3728
+},
+{
+"name": "abo_B074KKXLK1",
+"source": "abo",
+"id": "B074KKXLK1",
+"title": "Amazon Brand \u2013 Stone & Beam Glenwood Bookcase, 72\"H, Oak",
+"product_type": "SHELF",
+"extent": [
+0.5387906432151794,
+0.3950541615486145,
+1.7322791814804077
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.8661395907402039
+],
+"rxy": 0.33320323462890955,
+"volume": 0.23715527984696594,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074KKXLK1/vis0.obj",
+"texture": "assets/abo/B074KKXLK1/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074KKXLK1/col0.obj",
+"assets/abo/B074KKXLK1/col1.obj",
+"assets/abo/B074KKXLK1/col2.obj",
+"assets/abo/B074KKXLK1/col3.obj",
+"assets/abo/B074KKXLK1/col4.obj",
+"assets/abo/B074KKXLK1/col5.obj",
+"assets/abo/B074KKXLK1/col6.obj",
+"assets/abo/B074KKXLK1/col7.obj",
+"assets/abo/B074KKXLK1/col8.obj",
+"assets/abo/B074KKXLK1/col9.obj",
+"assets/abo/B074KKXLK1/col10.obj",
+"assets/abo/B074KKXLK1/col11.obj",
+"assets/abo/B074KKXLK1/col12.obj",
+"assets/abo/B074KKXLK1/col13.obj"
+],
+"mass": 49.44156833,
+"mass_source": "measured",
+"density": 208.4776200719806,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.35400000000000004
+},
+{
+"name": "abo_B074KMW499",
+"source": "abo",
+"id": "B074KMW499",
+"title": "Amazon Brand \u2013 Stone & Beam Glenwood Entertainment TV Console Media Stand, 68\"W, Oak",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.5409575700759888,
+0.3820880353450775,
+0.5781401991844177
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.28907009959220886
+],
+"rxy": 0.7931603345855265,
+"volume": 0.18319735721884117,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074KMW499/vis0.obj",
+"texture": "assets/abo/B074KMW499/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074KMW499/col0.obj",
+"assets/abo/B074KMW499/col1.obj",
+"assets/abo/B074KMW499/col2.obj",
+"assets/abo/B074KMW499/col3.obj",
+"assets/abo/B074KMW499/col4.obj",
+"assets/abo/B074KMW499/col5.obj",
+"assets/abo/B074KMW499/col6.obj",
+"assets/abo/B074KMW499/col7.obj",
+"assets/abo/B074KMW499/col8.obj",
+"assets/abo/B074KMW499/col9.obj",
+"assets/abo/B074KMW499/col10.obj",
+"assets/abo/B074KMW499/col11.obj",
+"assets/abo/B074KMW499/col12.obj",
+"assets/abo/B074KMW499/col13.obj",
+"assets/abo/B074KMW499/col14.obj"
+],
+"mass": 52.163122550000004,
+"mass_source": "measured",
+"density": 284.73730921613543,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.364
+},
+{
+"name": "abo_B0754K96NT",
+"source": "abo",
+"id": "B0754K96NT",
+"title": "Furniture 247 2 Tier (4 Cube) Shelving Unit - Natural Oak",
+"product_type": "SHELF",
+"extent": [
+0.789940046664477,
+0.3898902382412718,
+0.7858759831712383
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.39293799158561915
+],
+"rxy": 0.4404598946556065,
+"volume": 0.0793650951071424,
+"n_coll": 8,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0754K96NT/vis0.obj",
+"texture": "assets/abo/B0754K96NT/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0754K96NT/col0.obj",
+"assets/abo/B0754K96NT/col1.obj",
+"assets/abo/B0754K96NT/col2.obj",
+"assets/abo/B0754K96NT/col3.obj",
+"assets/abo/B0754K96NT/col4.obj",
+"assets/abo/B0754K96NT/col5.obj",
+"assets/abo/B0754K96NT/col6.obj",
+"assets/abo/B0754K96NT/col7.obj"
+],
+"mass": 18.499999984486074,
+"mass_source": "measured",
+"density": 233.09995356915007,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.4712
+},
+{
+"name": "abo_B075YYPV3Q",
+"source": "abo",
+"id": "B075YYPV3Q",
+"title": "Amazon Brand \u2013 Rivet Eastport Modern Industrial Entertainment Center Bookcase Table, 45.7\"L, Oak",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.150604486465454,
+0.4099999964237213,
+0.7707114815711975
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.38535574078559875
+],
+"rxy": 0.6103121569901526,
+"volume": 0.15353913883660858,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075YYPV3Q/vis0.obj",
+"texture": "assets/abo/B075YYPV3Q/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075YYPV3Q/col0.obj",
+"assets/abo/B075YYPV3Q/col1.obj",
+"assets/abo/B075YYPV3Q/col2.obj",
+"assets/abo/B075YYPV3Q/col3.obj",
+"assets/abo/B075YYPV3Q/col4.obj",
+"assets/abo/B075YYPV3Q/col5.obj",
+"assets/abo/B075YYPV3Q/col6.obj",
+"assets/abo/B075YYPV3Q/col7.obj",
+"assets/abo/B075YYPV3Q/col8.obj",
+"assets/abo/B075YYPV3Q/col9.obj",
+"assets/abo/B075YYPV3Q/col10.obj",
+"assets/abo/B075YYPV3Q/col11.obj",
+"assets/abo/B075YYPV3Q/col12.obj",
+"assets/abo/B075YYPV3Q/col13.obj",
+"assets/abo/B075YYPV3Q/col14.obj"
+],
+"mass": 33.11224301,
+"mass_source": "measured",
+"density": 215.65995003552146,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.8464
+},
+{
+"name": "abo_B075Z1NM5W",
+"source": "abo",
+"id": "B075Z1NM5W",
+"title": "Amazon Brand \u2013 Rivet Eastport Modern Industrial Entertainment Center Console TV Stand Table, 59\"W, Oak",
+"product_type": "TABLE",
+"extent": [
+1.4988656044006348,
+0.49916723370552063,
+0.49140745401382446
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.24570372700691223
+],
+"rxy": 0.7894052945523096,
+"volume": 0.23576021104281877,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075Z1NM5W/vis0.obj",
+"texture": "assets/abo/B075Z1NM5W/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075Z1NM5W/col0.obj",
+"assets/abo/B075Z1NM5W/col1.obj",
+"assets/abo/B075Z1NM5W/col2.obj",
+"assets/abo/B075Z1NM5W/col3.obj",
+"assets/abo/B075Z1NM5W/col4.obj",
+"assets/abo/B075Z1NM5W/col5.obj",
+"assets/abo/B075Z1NM5W/col6.obj",
+"assets/abo/B075Z1NM5W/col7.obj",
+"assets/abo/B075Z1NM5W/col8.obj",
+"assets/abo/B075Z1NM5W/col9.obj",
+"assets/abo/B075Z1NM5W/col10.obj",
+"assets/abo/B075Z1NM5W/col11.obj",
+"assets/abo/B075Z1NM5W/col12.obj",
+"assets/abo/B075Z1NM5W/col13.obj"
+],
+"mass": 40.641876352,
+"mass_source": "measured",
+"density": 172.38649461769705,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 1.1576
+},
+{
+"name": "abo_B075Z6YS1Z",
+"source": "abo",
+"id": "B075Z6YS1Z",
+"title": "Amazon Brand \u2013 Stone & Beam Larson Industrial Wood and Metal 4-Shelf Bookcase, 73\"H, Walnut",
+"product_type": "SHELF",
+"extent": [
+0.8735326826572418,
+0.3586180806159973,
+1.8604921102523804
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9302460551261902
+],
+"rxy": 0.47214041222264047,
+"volume": 0.15502373969833427,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075Z6YS1Z/vis0.obj",
+"texture": "assets/abo/B075Z6YS1Z/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075Z6YS1Z/col0.obj",
+"assets/abo/B075Z6YS1Z/col1.obj",
+"assets/abo/B075Z6YS1Z/col2.obj",
+"assets/abo/B075Z6YS1Z/col3.obj",
+"assets/abo/B075Z6YS1Z/col4.obj",
+"assets/abo/B075Z6YS1Z/col5.obj",
+"assets/abo/B075Z6YS1Z/col6.obj",
+"assets/abo/B075Z6YS1Z/col7.obj",
+"assets/abo/B075Z6YS1Z/col8.obj",
+"assets/abo/B075Z6YS1Z/col9.obj",
+"assets/abo/B075Z6YS1Z/col10.obj",
+"assets/abo/B075Z6YS1Z/col11.obj",
+"assets/abo/B075Z6YS1Z/col12.obj",
+"assets/abo/B075Z6YS1Z/col13.obj",
+"assets/abo/B075Z6YS1Z/col14.obj",
+"assets/abo/B075Z6YS1Z/col15.obj",
+"assets/abo/B075Z6YS1Z/col16.obj",
+"assets/abo/B075Z6YS1Z/col17.obj",
+"assets/abo/B075Z6YS1Z/col18.obj",
+"assets/abo/B075Z6YS1Z/col19.obj",
+"assets/abo/B075Z6YS1Z/col20.obj",
+"assets/abo/B075Z6YS1Z/col21.obj",
+"assets/abo/B075Z6YS1Z/col22.obj",
+"assets/abo/B075Z6YS1Z/col23.obj"
+],
+"mass": 14.06136347,
+"mass_source": "measured",
+"density": 90.70458174575367,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 1.194
+},
+{
+"name": "abo_B075Z7SQND",
+"source": "abo",
+"id": "B075Z7SQND",
+"title": "Amazon Brand \u2013 Stone & Beam Bryson A-Frame Bookcase Shelf Stand, 70.7\"W, Wood and Iron",
+"product_type": "SHELF",
+"extent": [
+1.7462831735610962,
+0.5080054998397827,
+1.807739496231079
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9038697481155396
+],
+"rxy": 0.8976117940959845,
+"volume": 0.17357164095101926,
+"n_coll": 23,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075Z7SQND/vis0.obj",
+"texture": "assets/abo/B075Z7SQND/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075Z7SQND/col0.obj",
+"assets/abo/B075Z7SQND/col1.obj",
+"assets/abo/B075Z7SQND/col2.obj",
+"assets/abo/B075Z7SQND/col3.obj",
+"assets/abo/B075Z7SQND/col4.obj",
+"assets/abo/B075Z7SQND/col5.obj",
+"assets/abo/B075Z7SQND/col6.obj",
+"assets/abo/B075Z7SQND/col7.obj",
+"assets/abo/B075Z7SQND/col8.obj",
+"assets/abo/B075Z7SQND/col9.obj",
+"assets/abo/B075Z7SQND/col10.obj",
+"assets/abo/B075Z7SQND/col11.obj",
+"assets/abo/B075Z7SQND/col12.obj",
+"assets/abo/B075Z7SQND/col13.obj",
+"assets/abo/B075Z7SQND/col14.obj",
+"assets/abo/B075Z7SQND/col15.obj",
+"assets/abo/B075Z7SQND/col16.obj",
+"assets/abo/B075Z7SQND/col17.obj",
+"assets/abo/B075Z7SQND/col18.obj",
+"assets/abo/B075Z7SQND/col19.obj",
+"assets/abo/B075Z7SQND/col20.obj",
+"assets/abo/B075Z7SQND/col21.obj",
+"assets/abo/B075Z7SQND/col22.obj"
+],
+"mass": 27.66913457,
+"mass_source": "measured",
+"density": 159.4104567911992,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 1.1268
+},
+{
+"name": "abo_B075ZBW1RR",
+"source": "abo",
+"id": "B075ZBW1RR",
+"title": "Amazon Brand \u2013 Stone & Beam Larson Industrial Wood and Metal 2-Shelf Bookcase, 39\"H, Walnut",
+"product_type": "SHELF",
+"extent": [
+0.8224978446960449,
+0.3518112897872925,
+0.9474266767501831
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.47371333837509155
+],
+"rxy": 0.4471016336454253,
+"volume": 0.05929412578612014,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075ZBW1RR/vis0.obj",
+"texture": "assets/abo/B075ZBW1RR/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075ZBW1RR/col0.obj",
+"assets/abo/B075ZBW1RR/col1.obj",
+"assets/abo/B075ZBW1RR/col2.obj",
+"assets/abo/B075ZBW1RR/col3.obj",
+"assets/abo/B075ZBW1RR/col4.obj",
+"assets/abo/B075ZBW1RR/col5.obj",
+"assets/abo/B075ZBW1RR/col6.obj",
+"assets/abo/B075ZBW1RR/col7.obj",
+"assets/abo/B075ZBW1RR/col8.obj",
+"assets/abo/B075ZBW1RR/col9.obj",
+"assets/abo/B075ZBW1RR/col10.obj",
+"assets/abo/B075ZBW1RR/col11.obj",
+"assets/abo/B075ZBW1RR/col12.obj",
+"assets/abo/B075ZBW1RR/col13.obj",
+"assets/abo/B075ZBW1RR/col14.obj"
+],
+"mass": 8.61825503,
+"mass_source": "measured",
+"density": 145.34753511818204,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.544
+},
+{
+"name": "abo_B075ZBW22K",
+"source": "abo",
+"id": "B075ZBW22K",
+"title": "Amazon Brand \u2013 Stone & Beam Bryson Tall Narrow 3-Drawer Bookcase, 19.7\"W, Wood",
+"product_type": "SHELF",
+"extent": [
+0.49964308738708496,
+0.42758098244667053,
+1.9000095129013062
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9500047564506531
+],
+"rxy": 0.32806771128320283,
+"volume": 0.3026764115000827,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075ZBW22K/vis0.obj",
+"texture": "assets/abo/B075ZBW22K/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075ZBW22K/col0.obj",
+"assets/abo/B075ZBW22K/col1.obj",
+"assets/abo/B075ZBW22K/col2.obj",
+"assets/abo/B075ZBW22K/col3.obj",
+"assets/abo/B075ZBW22K/col4.obj",
+"assets/abo/B075ZBW22K/col5.obj",
+"assets/abo/B075ZBW22K/col6.obj",
+"assets/abo/B075ZBW22K/col7.obj",
+"assets/abo/B075ZBW22K/col8.obj",
+"assets/abo/B075ZBW22K/col9.obj",
+"assets/abo/B075ZBW22K/col10.obj",
+"assets/abo/B075ZBW22K/col11.obj",
+"assets/abo/B075ZBW22K/col12.obj",
+"assets/abo/B075ZBW22K/col13.obj",
+"assets/abo/B075ZBW22K/col14.obj",
+"assets/abo/B075ZBW22K/col15.obj",
+"assets/abo/B075ZBW22K/col16.obj",
+"assets/abo/B075ZBW22K/col17.obj"
+],
+"mass": 53.07030729,
+"mass_source": "measured",
+"density": 175.3367797212222,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.344
+},
+{
+"name": "abo_B075ZF4S39",
+"source": "abo",
+"id": "B075ZF4S39",
+"title": "Amazon Brand \u2013 Stone & Beam Barrett Reclaimed Wood 4-Shelf Bookcase, 40\"W, White and Sandstone Pine",
+"product_type": "SHELF",
+"extent": [
+1.0215579271316528,
+0.38115614652633667,
+1.8783091306686401
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9391545653343201
+],
+"rxy": 0.543919682718255,
+"volume": 0.22647706395348655,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075ZF4S39/vis0.obj",
+"texture": "assets/abo/B075ZF4S39/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075ZF4S39/col0.obj",
+"assets/abo/B075ZF4S39/col1.obj",
+"assets/abo/B075ZF4S39/col2.obj",
+"assets/abo/B075ZF4S39/col3.obj",
+"assets/abo/B075ZF4S39/col4.obj",
+"assets/abo/B075ZF4S39/col5.obj",
+"assets/abo/B075ZF4S39/col6.obj",
+"assets/abo/B075ZF4S39/col7.obj",
+"assets/abo/B075ZF4S39/col8.obj",
+"assets/abo/B075ZF4S39/col9.obj",
+"assets/abo/B075ZF4S39/col10.obj",
+"assets/abo/B075ZF4S39/col11.obj",
+"assets/abo/B075ZF4S39/col12.obj",
+"assets/abo/B075ZF4S39/col13.obj",
+"assets/abo/B075ZF4S39/col14.obj",
+"assets/abo/B075ZF4S39/col15.obj",
+"assets/abo/B075ZF4S39/col16.obj",
+"assets/abo/B075ZF4S39/col17.obj"
+],
+"mass": 38.10175908,
+"mass_source": "measured",
+"density": 168.23672302562733,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 1.036
+},
+{
+"name": "abo_B07B7GZTNR",
+"source": "abo",
+"id": "B07B7GZTNR",
+"title": "Amazon Brand \u2013 Stone & Beam Alan Casual Wood Bookcase, 23\", Navy and Gold",
+"product_type": "SHELF",
+"extent": [
+0.5844171643257141,
+0.4716518670320511,
+1.7271955013275146
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.8635977506637573
+],
+"rxy": 0.3750949891875667,
+"volume": 0.24812356040151695,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B7GZTNR/vis0.obj",
+"texture": "assets/abo/B07B7GZTNR/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B7GZTNR/col0.obj",
+"assets/abo/B07B7GZTNR/col1.obj",
+"assets/abo/B07B7GZTNR/col2.obj",
+"assets/abo/B07B7GZTNR/col3.obj",
+"assets/abo/B07B7GZTNR/col4.obj",
+"assets/abo/B07B7GZTNR/col5.obj",
+"assets/abo/B07B7GZTNR/col6.obj",
+"assets/abo/B07B7GZTNR/col7.obj",
+"assets/abo/B07B7GZTNR/col8.obj",
+"assets/abo/B07B7GZTNR/col9.obj",
+"assets/abo/B07B7GZTNR/col10.obj",
+"assets/abo/B07B7GZTNR/col11.obj",
+"assets/abo/B07B7GZTNR/col12.obj",
+"assets/abo/B07B7GZTNR/col13.obj",
+"assets/abo/B07B7GZTNR/col14.obj",
+"assets/abo/B07B7GZTNR/col15.obj",
+"assets/abo/B07B7GZTNR/col16.obj",
+"assets/abo/B07B7GZTNR/col17.obj",
+"assets/abo/B07B7GZTNR/col18.obj",
+"assets/abo/B07B7GZTNR/col19.obj",
+"assets/abo/B07B7GZTNR/col20.obj"
+],
+"mass": 35.38020486,
+"mass_source": "measured",
+"density": 142.59107358747903,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.666
+},
+{
+"name": "abo_B07B7J2VCD",
+"source": "abo",
+"id": "B07B7J2VCD",
+"title": "Amazon Brand \u2013 Stone & Beam Casual Wood Bookcase, 34\"W, Natural Rattan",
+"product_type": "SHELF",
+"extent": [
+0.8636000156402588,
+0.4528486430644989,
+1.9304002523422241
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9652001261711121
+],
+"rxy": 0.4869351313928671,
+"volume": 0.44686460967993563,
+"n_coll": 36,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B7J2VCD/vis0.obj",
+"texture": "assets/abo/B07B7J2VCD/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B7J2VCD/col0.obj",
+"assets/abo/B07B7J2VCD/col1.obj",
+"assets/abo/B07B7J2VCD/col2.obj",
+"assets/abo/B07B7J2VCD/col3.obj",
+"assets/abo/B07B7J2VCD/col4.obj",
+"assets/abo/B07B7J2VCD/col5.obj",
+"assets/abo/B07B7J2VCD/col6.obj",
+"assets/abo/B07B7J2VCD/col7.obj",
+"assets/abo/B07B7J2VCD/col8.obj",
+"assets/abo/B07B7J2VCD/col9.obj",
+"assets/abo/B07B7J2VCD/col10.obj",
+"assets/abo/B07B7J2VCD/col11.obj",
+"assets/abo/B07B7J2VCD/col12.obj",
+"assets/abo/B07B7J2VCD/col13.obj",
+"assets/abo/B07B7J2VCD/col14.obj",
+"assets/abo/B07B7J2VCD/col15.obj",
+"assets/abo/B07B7J2VCD/col16.obj",
+"assets/abo/B07B7J2VCD/col17.obj",
+"assets/abo/B07B7J2VCD/col18.obj",
+"assets/abo/B07B7J2VCD/col19.obj",
+"assets/abo/B07B7J2VCD/col20.obj",
+"assets/abo/B07B7J2VCD/col21.obj",
+"assets/abo/B07B7J2VCD/col22.obj",
+"assets/abo/B07B7J2VCD/col23.obj",
+"assets/abo/B07B7J2VCD/col24.obj",
+"assets/abo/B07B7J2VCD/col25.obj",
+"assets/abo/B07B7J2VCD/col26.obj",
+"assets/abo/B07B7J2VCD/col27.obj",
+"assets/abo/B07B7J2VCD/col28.obj",
+"assets/abo/B07B7J2VCD/col29.obj",
+"assets/abo/B07B7J2VCD/col30.obj",
+"assets/abo/B07B7J2VCD/col31.obj",
+"assets/abo/B07B7J2VCD/col32.obj",
+"assets/abo/B07B7J2VCD/col33.obj",
+"assets/abo/B07B7J2VCD/col34.obj",
+"assets/abo/B07B7J2VCD/col35.obj"
+],
+"mass": 49.895160700000005,
+"mass_source": "measured",
+"density": 111.6561025849354,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.9824
+},
+{
+"name": "abo_B07DBB7NBH",
+"source": "abo",
+"id": "B07DBB7NBH",
+"title": "Amazon Brand \u2013 Ravenna Home Sara TV Media Console Entertainment Storage Stand, 53\"W, Dark Espresso",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.361758828163147,
+0.410347580909729,
+0.8717490434646606
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.4358745217323303
+],
+"rxy": 0.7104037862133656,
+"volume": 0.2924451682701411,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DBB7NBH/vis0.obj",
+"texture": "assets/abo/B07DBB7NBH/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DBB7NBH/col0.obj",
+"assets/abo/B07DBB7NBH/col1.obj",
+"assets/abo/B07DBB7NBH/col2.obj",
+"assets/abo/B07DBB7NBH/col3.obj",
+"assets/abo/B07DBB7NBH/col4.obj",
+"assets/abo/B07DBB7NBH/col5.obj",
+"assets/abo/B07DBB7NBH/col6.obj",
+"assets/abo/B07DBB7NBH/col7.obj",
+"assets/abo/B07DBB7NBH/col8.obj",
+"assets/abo/B07DBB7NBH/col9.obj",
+"assets/abo/B07DBB7NBH/col10.obj",
+"assets/abo/B07DBB7NBH/col11.obj"
+],
+"mass": 38.10175908,
+"mass_source": "measured",
+"density": 130.28684763498697,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.36920000000000003
+},
+{
+"name": "abo_B07DBHF136",
+"source": "abo",
+"id": "B07DBHF136",
+"title": "Amazon Brand \u2013 Ravenna Home Wheeler Farmhouse 3-Shelf Wood Storage TV Console Table Stand, 54\"W, Dark Cherry",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.371600031852722,
+0.38099998613860814,
+0.7619999722772163
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.38099998613860814
+],
+"rxy": 0.7114278957490381,
+"volume": 0.13443896154118715,
+"n_coll": 20,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DBHF136/vis0.obj",
+"texture": "assets/abo/B07DBHF136/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DBHF136/col0.obj",
+"assets/abo/B07DBHF136/col1.obj",
+"assets/abo/B07DBHF136/col2.obj",
+"assets/abo/B07DBHF136/col3.obj",
+"assets/abo/B07DBHF136/col4.obj",
+"assets/abo/B07DBHF136/col5.obj",
+"assets/abo/B07DBHF136/col6.obj",
+"assets/abo/B07DBHF136/col7.obj",
+"assets/abo/B07DBHF136/col8.obj",
+"assets/abo/B07DBHF136/col9.obj",
+"assets/abo/B07DBHF136/col10.obj",
+"assets/abo/B07DBHF136/col11.obj",
+"assets/abo/B07DBHF136/col12.obj",
+"assets/abo/B07DBHF136/col13.obj",
+"assets/abo/B07DBHF136/col14.obj",
+"assets/abo/B07DBHF136/col15.obj",
+"assets/abo/B07DBHF136/col16.obj",
+"assets/abo/B07DBHF136/col17.obj",
+"assets/abo/B07DBHF136/col18.obj",
+"assets/abo/B07DBHF136/col19.obj"
+],
+"mass": 24.49398798,
+"mass_source": "measured",
+"density": 182.19411768139807,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.7584000000000001
+},
+{
+"name": "abo_B07HSCNKCT",
+"source": "abo",
+"id": "B07HSCNKCT",
+"title": "Stone & Beam Rylee Modern Bookcase 39.4\"Wx76.8\u201dH, Mixed Gray",
+"product_type": "SHELF",
+"extent": [
+0.7480825781822205,
+0.30754995346069336,
+1.4706779718399048
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.7353389859199524
+],
+"rxy": 0.39955029134038533,
+"volume": 0.1922464379548514,
+"n_coll": 32,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSCNKCT/vis0.obj",
+"texture": "assets/abo/B07HSCNKCT/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSCNKCT/col0.obj",
+"assets/abo/B07HSCNKCT/col1.obj",
+"assets/abo/B07HSCNKCT/col2.obj",
+"assets/abo/B07HSCNKCT/col3.obj",
+"assets/abo/B07HSCNKCT/col4.obj",
+"assets/abo/B07HSCNKCT/col5.obj",
+"assets/abo/B07HSCNKCT/col6.obj",
+"assets/abo/B07HSCNKCT/col7.obj",
+"assets/abo/B07HSCNKCT/col8.obj",
+"assets/abo/B07HSCNKCT/col9.obj",
+"assets/abo/B07HSCNKCT/col10.obj",
+"assets/abo/B07HSCNKCT/col11.obj",
+"assets/abo/B07HSCNKCT/col12.obj",
+"assets/abo/B07HSCNKCT/col13.obj",
+"assets/abo/B07HSCNKCT/col14.obj",
+"assets/abo/B07HSCNKCT/col15.obj",
+"assets/abo/B07HSCNKCT/col16.obj",
+"assets/abo/B07HSCNKCT/col17.obj",
+"assets/abo/B07HSCNKCT/col18.obj",
+"assets/abo/B07HSCNKCT/col19.obj",
+"assets/abo/B07HSCNKCT/col20.obj",
+"assets/abo/B07HSCNKCT/col21.obj",
+"assets/abo/B07HSCNKCT/col22.obj",
+"assets/abo/B07HSCNKCT/col23.obj",
+"assets/abo/B07HSCNKCT/col24.obj",
+"assets/abo/B07HSCNKCT/col25.obj",
+"assets/abo/B07HSCNKCT/col26.obj",
+"assets/abo/B07HSCNKCT/col27.obj",
+"assets/abo/B07HSCNKCT/col28.obj",
+"assets/abo/B07HSCNKCT/col29.obj",
+"assets/abo/B07HSCNKCT/col30.obj",
+"assets/abo/B07HSCNKCT/col31.obj"
+],
+"mass": 36.0469856439,
+"mass_source": "measured",
+"density": 187.50404963219938,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.3852
+},
+{
+"name": "abo_B07HSG5DGP",
+"source": "abo",
+"id": "B07HSG5DGP",
+"title": "Amazon Brand \u2013 Rivet Roxmere Mid-Century Modern TV Media Console Center Stand, 59\"W, Acacia Wood &amp; Dark Metal",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.4800889492034912,
+0.454257994890213,
+0.506488025188446
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.253244012594223
+],
+"rxy": 0.7728804033325558,
+"volume": 0.17971422712447654,
+"n_coll": 25,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSG5DGP/vis0.obj",
+"texture": "assets/abo/B07HSG5DGP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSG5DGP/col0.obj",
+"assets/abo/B07HSG5DGP/col1.obj",
+"assets/abo/B07HSG5DGP/col2.obj",
+"assets/abo/B07HSG5DGP/col3.obj",
+"assets/abo/B07HSG5DGP/col4.obj",
+"assets/abo/B07HSG5DGP/col5.obj",
+"assets/abo/B07HSG5DGP/col6.obj",
+"assets/abo/B07HSG5DGP/col7.obj",
+"assets/abo/B07HSG5DGP/col8.obj",
+"assets/abo/B07HSG5DGP/col9.obj",
+"assets/abo/B07HSG5DGP/col10.obj",
+"assets/abo/B07HSG5DGP/col11.obj",
+"assets/abo/B07HSG5DGP/col12.obj",
+"assets/abo/B07HSG5DGP/col13.obj",
+"assets/abo/B07HSG5DGP/col14.obj",
+"assets/abo/B07HSG5DGP/col15.obj",
+"assets/abo/B07HSG5DGP/col16.obj",
+"assets/abo/B07HSG5DGP/col17.obj",
+"assets/abo/B07HSG5DGP/col18.obj",
+"assets/abo/B07HSG5DGP/col19.obj",
+"assets/abo/B07HSG5DGP/col20.obj",
+"assets/abo/B07HSG5DGP/col21.obj",
+"assets/abo/B07HSG5DGP/col22.obj",
+"assets/abo/B07HSG5DGP/col23.obj",
+"assets/abo/B07HSG5DGP/col24.obj"
+],
+"mass": 66.40592296800001,
+"mass_source": "measured",
+"density": 369.5084358680455,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.3168
+},
+{
+"name": "abo_B07HSG85ZR",
+"source": "abo",
+"id": "B07HSG85ZR",
+"title": "Amazon Brand \u2013 Stone & Beam Arlington Contemporary Bookcase, 31.49\"W, Wood and Dark Metal",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.1486276388168335,
+0.3913549780845642,
+0.7117902040481567
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.35589510202407837
+],
+"rxy": 0.6055048203727096,
+"volume": 0.18764264972153374,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSG85ZR/vis0.obj",
+"texture": "assets/abo/B07HSG85ZR/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSG85ZR/col0.obj",
+"assets/abo/B07HSG85ZR/col1.obj",
+"assets/abo/B07HSG85ZR/col2.obj",
+"assets/abo/B07HSG85ZR/col3.obj",
+"assets/abo/B07HSG85ZR/col4.obj",
+"assets/abo/B07HSG85ZR/col5.obj",
+"assets/abo/B07HSG85ZR/col6.obj",
+"assets/abo/B07HSG85ZR/col7.obj",
+"assets/abo/B07HSG85ZR/col8.obj",
+"assets/abo/B07HSG85ZR/col9.obj",
+"assets/abo/B07HSG85ZR/col10.obj",
+"assets/abo/B07HSG85ZR/col11.obj",
+"assets/abo/B07HSG85ZR/col12.obj",
+"assets/abo/B07HSG85ZR/col13.obj",
+"assets/abo/B07HSG85ZR/col14.obj",
+"assets/abo/B07HSG85ZR/col15.obj",
+"assets/abo/B07HSG85ZR/col16.obj",
+"assets/abo/B07HSG85ZR/col17.obj",
+"assets/abo/B07HSG85ZR/col18.obj",
+"assets/abo/B07HSG85ZR/col19.obj",
+"assets/abo/B07HSG85ZR/col20.obj"
+],
+"mass": 49.54589457510001,
+"mass_source": "measured",
+"density": 264.04388687021486,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.8452
+},
+{
+"name": "abo_B07HSGBB2D",
+"source": "abo",
+"id": "B07HSGBB2D",
+"title": "Stone & Beam Rylee Modern Bookcase 27.6\"W x 76.8\u201dH, Mixed Gray",
+"product_type": "SHELF",
+"extent": [
+0.4914803206920624,
+0.26729732751846313,
+1.3419368267059326
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.6709684133529663
+],
+"rxy": 0.2743971202662279,
+"volume": 0.08187045190837877,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSGBB2D/vis0.obj",
+"texture": "assets/abo/B07HSGBB2D/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSGBB2D/col0.obj",
+"assets/abo/B07HSGBB2D/col1.obj",
+"assets/abo/B07HSGBB2D/col2.obj",
+"assets/abo/B07HSGBB2D/col3.obj",
+"assets/abo/B07HSGBB2D/col4.obj",
+"assets/abo/B07HSGBB2D/col5.obj",
+"assets/abo/B07HSGBB2D/col6.obj",
+"assets/abo/B07HSGBB2D/col7.obj",
+"assets/abo/B07HSGBB2D/col8.obj",
+"assets/abo/B07HSGBB2D/col9.obj",
+"assets/abo/B07HSGBB2D/col10.obj",
+"assets/abo/B07HSGBB2D/col11.obj",
+"assets/abo/B07HSGBB2D/col12.obj",
+"assets/abo/B07HSGBB2D/col13.obj",
+"assets/abo/B07HSGBB2D/col14.obj",
+"assets/abo/B07HSGBB2D/col15.obj",
+"assets/abo/B07HSGBB2D/col16.obj",
+"assets/abo/B07HSGBB2D/col17.obj"
+],
+"mass": 29.547006981800003,
+"mass_source": "measured",
+"density": 360.8995222704531,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.36200000000000004
+},
+{
+"name": "abo_B07HSKY884",
+"source": "abo",
+"id": "B07HSKY884",
+"title": "Amazon Brand \u2013 Stone & Beam Half-Moon Industrial Rustic Bookcase, 54\"W, Dark Fir Finish with Bronze Accents",
+"product_type": "SHELF",
+"extent": [
+1.402733564376831,
+0.34405606985092163,
+1.0629910230636597
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.5314955115318298
+],
+"rxy": 0.7198015353712486,
+"volume": 0.07742218856963871,
+"n_coll": 30,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSKY884/vis0.obj",
+"texture": "assets/abo/B07HSKY884/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSKY884/col0.obj",
+"assets/abo/B07HSKY884/col1.obj",
+"assets/abo/B07HSKY884/col2.obj",
+"assets/abo/B07HSKY884/col3.obj",
+"assets/abo/B07HSKY884/col4.obj",
+"assets/abo/B07HSKY884/col5.obj",
+"assets/abo/B07HSKY884/col6.obj",
+"assets/abo/B07HSKY884/col7.obj",
+"assets/abo/B07HSKY884/col8.obj",
+"assets/abo/B07HSKY884/col9.obj",
+"assets/abo/B07HSKY884/col10.obj",
+"assets/abo/B07HSKY884/col11.obj",
+"assets/abo/B07HSKY884/col12.obj",
+"assets/abo/B07HSKY884/col13.obj",
+"assets/abo/B07HSKY884/col14.obj",
+"assets/abo/B07HSKY884/col15.obj",
+"assets/abo/B07HSKY884/col16.obj",
+"assets/abo/B07HSKY884/col17.obj",
+"assets/abo/B07HSKY884/col18.obj",
+"assets/abo/B07HSKY884/col19.obj",
+"assets/abo/B07HSKY884/col20.obj",
+"assets/abo/B07HSKY884/col21.obj",
+"assets/abo/B07HSKY884/col22.obj",
+"assets/abo/B07HSKY884/col23.obj",
+"assets/abo/B07HSKY884/col24.obj",
+"assets/abo/B07HSKY884/col25.obj",
+"assets/abo/B07HSKY884/col26.obj",
+"assets/abo/B07HSKY884/col27.obj",
+"assets/abo/B07HSKY884/col28.obj",
+"assets/abo/B07HSKY884/col29.obj"
+],
+"mass": 67.58526313,
+"mass_source": "measured",
+"density": 872.9443636072012,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 1.0344000000000002
+},
+{
+"name": "abo_B07HSLTLGP",
+"source": "abo",
+"id": "B07HSLTLGP",
+"title": "Amazon Brand \u2013 Stone & Beam Industrial Bookcase, 72 Inch Height, Natural Wood, Black Metal Frame",
+"product_type": "SHELF",
+"extent": [
+1.3711400032043457,
+0.3794957995414734,
+1.8262629508972168
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9131314754486084
+],
+"rxy": 0.7057382355882449,
+"volume": 0.25732912008605796,
+"n_coll": 28,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSLTLGP/vis0.obj",
+"texture": "assets/abo/B07HSLTLGP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSLTLGP/col0.obj",
+"assets/abo/B07HSLTLGP/col1.obj",
+"assets/abo/B07HSLTLGP/col2.obj",
+"assets/abo/B07HSLTLGP/col3.obj",
+"assets/abo/B07HSLTLGP/col4.obj",
+"assets/abo/B07HSLTLGP/col5.obj",
+"assets/abo/B07HSLTLGP/col6.obj",
+"assets/abo/B07HSLTLGP/col7.obj",
+"assets/abo/B07HSLTLGP/col8.obj",
+"assets/abo/B07HSLTLGP/col9.obj",
+"assets/abo/B07HSLTLGP/col10.obj",
+"assets/abo/B07HSLTLGP/col11.obj",
+"assets/abo/B07HSLTLGP/col12.obj",
+"assets/abo/B07HSLTLGP/col13.obj",
+"assets/abo/B07HSLTLGP/col14.obj",
+"assets/abo/B07HSLTLGP/col15.obj",
+"assets/abo/B07HSLTLGP/col16.obj",
+"assets/abo/B07HSLTLGP/col17.obj",
+"assets/abo/B07HSLTLGP/col18.obj",
+"assets/abo/B07HSLTLGP/col19.obj",
+"assets/abo/B07HSLTLGP/col20.obj",
+"assets/abo/B07HSLTLGP/col21.obj",
+"assets/abo/B07HSLTLGP/col22.obj",
+"assets/abo/B07HSLTLGP/col23.obj",
+"assets/abo/B07HSLTLGP/col24.obj",
+"assets/abo/B07HSLTLGP/col25.obj",
+"assets/abo/B07HSLTLGP/col26.obj",
+"assets/abo/B07HSLTLGP/col27.obj"
+],
+"mass": 67.58526313,
+"mass_source": "measured",
+"density": 262.64133304228307,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 1.7968000000000002
+},
+{
+"name": "abo_B07HSMYNYJ",
+"source": "abo",
+"id": "B07HSMYNYJ",
+"title": "Amazon Brand \u2013 Rivet Stevens Modern 2-Drawer Bookcase, 27.56\"W, Brushed Tundra Gray",
+"product_type": "SHELF",
+"extent": [
+0.6695456504821777,
+0.32263003289699554,
+1.5447875261306763
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.7723937630653381
+],
+"rxy": 0.3707891830059143,
+"volume": 0.21195120764490225,
+"n_coll": 26,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HSMYNYJ/vis0.obj",
+"texture": "assets/abo/B07HSMYNYJ/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HSMYNYJ/col0.obj",
+"assets/abo/B07HSMYNYJ/col1.obj",
+"assets/abo/B07HSMYNYJ/col2.obj",
+"assets/abo/B07HSMYNYJ/col3.obj",
+"assets/abo/B07HSMYNYJ/col4.obj",
+"assets/abo/B07HSMYNYJ/col5.obj",
+"assets/abo/B07HSMYNYJ/col6.obj",
+"assets/abo/B07HSMYNYJ/col7.obj",
+"assets/abo/B07HSMYNYJ/col8.obj",
+"assets/abo/B07HSMYNYJ/col9.obj",
+"assets/abo/B07HSMYNYJ/col10.obj",
+"assets/abo/B07HSMYNYJ/col11.obj",
+"assets/abo/B07HSMYNYJ/col12.obj",
+"assets/abo/B07HSMYNYJ/col13.obj",
+"assets/abo/B07HSMYNYJ/col14.obj",
+"assets/abo/B07HSMYNYJ/col15.obj",
+"assets/abo/B07HSMYNYJ/col16.obj",
+"assets/abo/B07HSMYNYJ/col17.obj",
+"assets/abo/B07HSMYNYJ/col18.obj",
+"assets/abo/B07HSMYNYJ/col19.obj",
+"assets/abo/B07HSMYNYJ/col20.obj",
+"assets/abo/B07HSMYNYJ/col21.obj",
+"assets/abo/B07HSMYNYJ/col22.obj",
+"assets/abo/B07HSMYNYJ/col23.obj",
+"assets/abo/B07HSMYNYJ/col24.obj",
+"assets/abo/B07HSMYNYJ/col25.obj"
+],
+"mass": 84.36818082,
+"mass_source": "measured",
+"density": 398.0547304139373,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.396
+},
+{
+"name": "abo_B07PJTHFFW",
+"source": "abo",
+"id": "B07PJTHFFW",
+"title": "AmazonBasics Children's Multi-Functional Bookcase and Toy Storage Bin - White",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+0.7924799919128418,
+0.37591998279094696,
+0.6248399615287781
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.31241998076438904
+],
+"rxy": 0.4384737845790808,
+"volume": 0.05553910221308908,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07PJTHFFW/vis0.obj",
+"texture": "assets/abo/B07PJTHFFW/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07PJTHFFW/col0.obj",
+"assets/abo/B07PJTHFFW/col1.obj",
+"assets/abo/B07PJTHFFW/col2.obj",
+"assets/abo/B07PJTHFFW/col3.obj",
+"assets/abo/B07PJTHFFW/col4.obj",
+"assets/abo/B07PJTHFFW/col5.obj",
+"assets/abo/B07PJTHFFW/col6.obj",
+"assets/abo/B07PJTHFFW/col7.obj",
+"assets/abo/B07PJTHFFW/col8.obj",
+"assets/abo/B07PJTHFFW/col9.obj",
+"assets/abo/B07PJTHFFW/col10.obj",
+"assets/abo/B07PJTHFFW/col11.obj",
+"assets/abo/B07PJTHFFW/col12.obj",
+"assets/abo/B07PJTHFFW/col13.obj",
+"assets/abo/B07PJTHFFW/col14.obj",
+"assets/abo/B07PJTHFFW/col15.obj",
+"assets/abo/B07PJTHFFW/col16.obj",
+"assets/abo/B07PJTHFFW/col17.obj"
+],
+"mass": 14.968548210000002,
+"mass_source": "measured",
+"density": 269.5136869978484,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.18000000000000002
+},
+{
+"name": "abo_B07PMK78R8",
+"source": "abo",
+"id": "B07PMK78R8",
+"title": "AmazonBasics Modern 5-Tier Ladder Bookshelf Organizer with Solid Rubber Wood Frame, Espresso",
+"product_type": "SHELF",
+"extent": [
+0.5999991166493787,
+0.35001201285568234,
+1.769998908042908
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.884999454021454
+],
+"rxy": 0.34440571835961714,
+"volume": 0.07611650952703312,
+"n_coll": 13,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07PMK78R8/vis0.obj",
+"texture": "assets/abo/B07PMK78R8/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07PMK78R8/col0.obj",
+"assets/abo/B07PMK78R8/col1.obj",
+"assets/abo/B07PMK78R8/col2.obj",
+"assets/abo/B07PMK78R8/col3.obj",
+"assets/abo/B07PMK78R8/col4.obj",
+"assets/abo/B07PMK78R8/col5.obj",
+"assets/abo/B07PMK78R8/col6.obj",
+"assets/abo/B07PMK78R8/col7.obj",
+"assets/abo/B07PMK78R8/col8.obj",
+"assets/abo/B07PMK78R8/col9.obj",
+"assets/abo/B07PMK78R8/col10.obj",
+"assets/abo/B07PMK78R8/col11.obj",
+"assets/abo/B07PMK78R8/col12.obj"
+],
+"mass": 5.2525996446,
+"mass_source": "measured",
+"density": 69.00736354357547,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.48160000000000003
+},
+{
+"name": "abo_B07PQS58XN",
+"source": "abo",
+"id": "B07PQS58XN",
+"title": "AmazonBasics Classic 5-Shelf Open Bookcase Organizer with Solid Rubber Wood Frame - Espresso",
+"product_type": "SHELF",
+"extent": [
+0.6603998316218093,
+0.3809882714048694,
+1.8922999968886094
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9461499984443047
+],
+"rxy": 0.37890832312241474,
+"volume": 0.10161500709660776,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07PQS58XN/vis0.obj",
+"texture": "assets/abo/B07PQS58XN/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07PQS58XN/col0.obj",
+"assets/abo/B07PQS58XN/col1.obj",
+"assets/abo/B07PQS58XN/col2.obj",
+"assets/abo/B07PQS58XN/col3.obj",
+"assets/abo/B07PQS58XN/col4.obj",
+"assets/abo/B07PQS58XN/col5.obj",
+"assets/abo/B07PQS58XN/col6.obj",
+"assets/abo/B07PQS58XN/col7.obj",
+"assets/abo/B07PQS58XN/col8.obj",
+"assets/abo/B07PQS58XN/col9.obj",
+"assets/abo/B07PQS58XN/col10.obj",
+"assets/abo/B07PQS58XN/col11.obj",
+"assets/abo/B07PQS58XN/col12.obj",
+"assets/abo/B07PQS58XN/col13.obj",
+"assets/abo/B07PQS58XN/col14.obj",
+"assets/abo/B07PQS58XN/col15.obj",
+"assets/abo/B07PQS58XN/col16.obj",
+"assets/abo/B07PQS58XN/col17.obj",
+"assets/abo/B07PQS58XN/col18.obj",
+"assets/abo/B07PQS58XN/col19.obj",
+"assets/abo/B07PQS58XN/col20.obj",
+"assets/abo/B07PQS58XN/col21.obj",
+"assets/abo/B07PQS58XN/col22.obj",
+"assets/abo/B07PQS58XN/col23.obj"
+],
+"mass": 7.9242587039,
+"mass_source": "measured",
+"density": 77.98315357461149,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.7692
+},
+{
+"name": "abo_B07PSZHDMW",
+"source": "abo",
+"id": "B07PSZHDMW",
+"title": "AmazonBasics Modern 5-Tier Ladder Bookshelf Organizer with Solid Rubber Wood Frame, Walnut",
+"product_type": "SHELF",
+"extent": [
+0.6298946404816413,
+0.3556000437610996,
+1.7800064690279174
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.8900032345139587
+],
+"rxy": 0.35874001340398504,
+"volume": 0.08051780495582612,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07PSZHDMW/vis0.obj",
+"texture": "assets/abo/B07PSZHDMW/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07PSZHDMW/col0.obj",
+"assets/abo/B07PSZHDMW/col1.obj",
+"assets/abo/B07PSZHDMW/col2.obj",
+"assets/abo/B07PSZHDMW/col3.obj",
+"assets/abo/B07PSZHDMW/col4.obj",
+"assets/abo/B07PSZHDMW/col5.obj",
+"assets/abo/B07PSZHDMW/col6.obj",
+"assets/abo/B07PSZHDMW/col7.obj",
+"assets/abo/B07PSZHDMW/col8.obj",
+"assets/abo/B07PSZHDMW/col9.obj",
+"assets/abo/B07PSZHDMW/col10.obj",
+"assets/abo/B07PSZHDMW/col11.obj",
+"assets/abo/B07PSZHDMW/col12.obj",
+"assets/abo/B07PSZHDMW/col13.obj"
+],
+"mass": 5.2525996446,
+"mass_source": "measured",
+"density": 65.23525631978784,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.4804
+},
+{
+"name": "abo_B07QB8DQ45",
+"source": "abo",
+"id": "B07QB8DQ45",
+"title": "Amazon Brand \u2013 Rivet Corban Contemporary 2-Drawer Media Console, 75\"W, Gray",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.8039385080337524,
+0.4054098576307297,
+0.7869987487792969
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.39349937438964844
+],
+"rxy": 0.9241245641226008,
+"volume": 0.35947375081209876,
+"n_coll": 22,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07QB8DQ45/vis0.obj",
+"texture": "assets/abo/B07QB8DQ45/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07QB8DQ45/col0.obj",
+"assets/abo/B07QB8DQ45/col1.obj",
+"assets/abo/B07QB8DQ45/col2.obj",
+"assets/abo/B07QB8DQ45/col3.obj",
+"assets/abo/B07QB8DQ45/col4.obj",
+"assets/abo/B07QB8DQ45/col5.obj",
+"assets/abo/B07QB8DQ45/col6.obj",
+"assets/abo/B07QB8DQ45/col7.obj",
+"assets/abo/B07QB8DQ45/col8.obj",
+"assets/abo/B07QB8DQ45/col9.obj",
+"assets/abo/B07QB8DQ45/col10.obj",
+"assets/abo/B07QB8DQ45/col11.obj",
+"assets/abo/B07QB8DQ45/col12.obj",
+"assets/abo/B07QB8DQ45/col13.obj",
+"assets/abo/B07QB8DQ45/col14.obj",
+"assets/abo/B07QB8DQ45/col15.obj",
+"assets/abo/B07QB8DQ45/col16.obj",
+"assets/abo/B07QB8DQ45/col17.obj",
+"assets/abo/B07QB8DQ45/col18.obj",
+"assets/abo/B07QB8DQ45/col19.obj",
+"assets/abo/B07QB8DQ45/col20.obj",
+"assets/abo/B07QB8DQ45/col21.obj"
+],
+"mass": 48.26222816800001,
+"mass_source": "measured",
+"density": 134.25800370394012,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.31920000000000004
+},
+{
+"name": "abo_B07QJLJRWW",
+"source": "abo",
+"id": "B07QJLJRWW",
+"title": "Amazon Brand \u2013 Rivet Campbell Mid-Century Media Console with Tapered Legs, 20\"W, Pale Wood and White",
+"product_type": "TABLE",
+"extent": [
+0.5082481205463409,
+0.4052663743495941,
+0.5590704083442688
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2795352041721344
+],
+"rxy": 0.3243781077114667,
+"volume": 0.030873780318900607,
+"n_coll": 30,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07QJLJRWW/vis0.obj",
+"texture": "assets/abo/B07QJLJRWW/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07QJLJRWW/col0.obj",
+"assets/abo/B07QJLJRWW/col1.obj",
+"assets/abo/B07QJLJRWW/col2.obj",
+"assets/abo/B07QJLJRWW/col3.obj",
+"assets/abo/B07QJLJRWW/col4.obj",
+"assets/abo/B07QJLJRWW/col5.obj",
+"assets/abo/B07QJLJRWW/col6.obj",
+"assets/abo/B07QJLJRWW/col7.obj",
+"assets/abo/B07QJLJRWW/col8.obj",
+"assets/abo/B07QJLJRWW/col9.obj",
+"assets/abo/B07QJLJRWW/col10.obj",
+"assets/abo/B07QJLJRWW/col11.obj",
+"assets/abo/B07QJLJRWW/col12.obj",
+"assets/abo/B07QJLJRWW/col13.obj",
+"assets/abo/B07QJLJRWW/col14.obj",
+"assets/abo/B07QJLJRWW/col15.obj",
+"assets/abo/B07QJLJRWW/col16.obj",
+"assets/abo/B07QJLJRWW/col17.obj",
+"assets/abo/B07QJLJRWW/col18.obj",
+"assets/abo/B07QJLJRWW/col19.obj",
+"assets/abo/B07QJLJRWW/col20.obj",
+"assets/abo/B07QJLJRWW/col21.obj",
+"assets/abo/B07QJLJRWW/col22.obj",
+"assets/abo/B07QJLJRWW/col23.obj",
+"assets/abo/B07QJLJRWW/col24.obj",
+"assets/abo/B07QJLJRWW/col25.obj",
+"assets/abo/B07QJLJRWW/col26.obj",
+"assets/abo/B07QJLJRWW/col27.obj",
+"assets/abo/B07QJLJRWW/col28.obj",
+"assets/abo/B07QJLJRWW/col29.obj"
+],
+"mass": 14.106722707000001,
+"mass_source": "measured",
+"density": 456.9159513765152,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.15560000000000002
+},
+{
+"name": "abo_B07QTB45S5",
+"source": "abo",
+"id": "B07QTB45S5",
+"title": "An Amazon Brand - Movian Martin - Oak Effect Bookcase - 35cm L x 77cm W x 185cm H",
+"product_type": "SHELF",
+"extent": [
+0.7699999755057119,
+0.3499999111770008,
+1.849999904632568
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.924999952316284
+],
+"rxy": 0.42181395317049725,
+"volume": 0.11269390003403336,
+"n_coll": 25,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07QTB45S5/vis0.obj",
+"texture": "assets/abo/B07QTB45S5/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07QTB45S5/col0.obj",
+"assets/abo/B07QTB45S5/col1.obj",
+"assets/abo/B07QTB45S5/col2.obj",
+"assets/abo/B07QTB45S5/col3.obj",
+"assets/abo/B07QTB45S5/col4.obj",
+"assets/abo/B07QTB45S5/col5.obj",
+"assets/abo/B07QTB45S5/col6.obj",
+"assets/abo/B07QTB45S5/col7.obj",
+"assets/abo/B07QTB45S5/col8.obj",
+"assets/abo/B07QTB45S5/col9.obj",
+"assets/abo/B07QTB45S5/col10.obj",
+"assets/abo/B07QTB45S5/col11.obj",
+"assets/abo/B07QTB45S5/col12.obj",
+"assets/abo/B07QTB45S5/col13.obj",
+"assets/abo/B07QTB45S5/col14.obj",
+"assets/abo/B07QTB45S5/col15.obj",
+"assets/abo/B07QTB45S5/col16.obj",
+"assets/abo/B07QTB45S5/col17.obj",
+"assets/abo/B07QTB45S5/col18.obj",
+"assets/abo/B07QTB45S5/col19.obj",
+"assets/abo/B07QTB45S5/col20.obj",
+"assets/abo/B07QTB45S5/col21.obj",
+"assets/abo/B07QTB45S5/col22.obj",
+"assets/abo/B07QTB45S5/col23.obj",
+"assets/abo/B07QTB45S5/col24.obj"
+],
+"mass": 17.499999985324663,
+"mass_source": "measured",
+"density": 155.28790804151507,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.7408
+},
+{
+"name": "abo_B07QY2XJ5J",
+"source": "abo",
+"id": "B07QY2XJ5J",
+"title": "Movian Ercina Bookcase",
+"product_type": "SHELF",
+"extent": [
+0.8897618651390076,
+0.24993600696325302,
+1.6499837636947632
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.8249918818473816
+],
+"rxy": 0.4619096474809221,
+"volume": 0.1182601355887454,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07QY2XJ5J/vis0.obj",
+"texture": "assets/abo/B07QY2XJ5J/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07QY2XJ5J/col0.obj",
+"assets/abo/B07QY2XJ5J/col1.obj",
+"assets/abo/B07QY2XJ5J/col2.obj",
+"assets/abo/B07QY2XJ5J/col3.obj",
+"assets/abo/B07QY2XJ5J/col4.obj",
+"assets/abo/B07QY2XJ5J/col5.obj",
+"assets/abo/B07QY2XJ5J/col6.obj",
+"assets/abo/B07QY2XJ5J/col7.obj",
+"assets/abo/B07QY2XJ5J/col8.obj",
+"assets/abo/B07QY2XJ5J/col9.obj",
+"assets/abo/B07QY2XJ5J/col10.obj",
+"assets/abo/B07QY2XJ5J/col11.obj",
+"assets/abo/B07QY2XJ5J/col12.obj",
+"assets/abo/B07QY2XJ5J/col13.obj",
+"assets/abo/B07QY2XJ5J/col14.obj",
+"assets/abo/B07QY2XJ5J/col15.obj",
+"assets/abo/B07QY2XJ5J/col16.obj",
+"assets/abo/B07QY2XJ5J/col17.obj"
+],
+"mass": 23.999999979873827,
+"mass_source": "measured",
+"density": 202.94243584613193,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.544
+},
+{
+"name": "abo_B07V24ZSFH",
+"source": "abo",
+"id": "B07V24ZSFH",
+"title": "AmazonBasics Classic 58\" TV Stand with Side Doors, Sonoma Oak",
+"product_type": "HOME_FURNITURE_AND_DECOR",
+"extent": [
+1.4656554460525513,
+0.3980261981487274,
+0.6102590560913086
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.3051295280456543
+],
+"rxy": 0.7585906293386869,
+"volume": 0.26377684877861407,
+"n_coll": 19,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07V24ZSFH/vis0.obj",
+"texture": "assets/abo/B07V24ZSFH/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07V24ZSFH/col0.obj",
+"assets/abo/B07V24ZSFH/col1.obj",
+"assets/abo/B07V24ZSFH/col2.obj",
+"assets/abo/B07V24ZSFH/col3.obj",
+"assets/abo/B07V24ZSFH/col4.obj",
+"assets/abo/B07V24ZSFH/col5.obj",
+"assets/abo/B07V24ZSFH/col6.obj",
+"assets/abo/B07V24ZSFH/col7.obj",
+"assets/abo/B07V24ZSFH/col8.obj",
+"assets/abo/B07V24ZSFH/col9.obj",
+"assets/abo/B07V24ZSFH/col10.obj",
+"assets/abo/B07V24ZSFH/col11.obj",
+"assets/abo/B07V24ZSFH/col12.obj",
+"assets/abo/B07V24ZSFH/col13.obj",
+"assets/abo/B07V24ZSFH/col14.obj",
+"assets/abo/B07V24ZSFH/col15.obj",
+"assets/abo/B07V24ZSFH/col16.obj",
+"assets/abo/B07V24ZSFH/col17.obj",
+"assets/abo/B07V24ZSFH/col18.obj"
+],
+"mass": 35.198767912,
+"mass_source": "measured",
+"density": 133.4414603669106,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.2912
+},
+{
+"name": "abo_B082JGV1YM",
+"source": "abo",
+"id": "B082JGV1YM",
+"title": "Amazon Brand \u2013 Stone & Beam 5-Shelf Bookcase, 75\"H, Weathered Oak Finish",
+"product_type": "SHELF",
+"extent": [
+0.8051799535751343,
+0.33528000116348267,
+1.9049999713897705
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.9524999856948853
+],
+"rxy": 0.4358107288353143,
+"volume": 0.2368677432813325,
+"n_coll": 26,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B082JGV1YM/vis0.obj",
+"texture": "assets/abo/B082JGV1YM/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B082JGV1YM/col0.obj",
+"assets/abo/B082JGV1YM/col1.obj",
+"assets/abo/B082JGV1YM/col2.obj",
+"assets/abo/B082JGV1YM/col3.obj",
+"assets/abo/B082JGV1YM/col4.obj",
+"assets/abo/B082JGV1YM/col5.obj",
+"assets/abo/B082JGV1YM/col6.obj",
+"assets/abo/B082JGV1YM/col7.obj",
+"assets/abo/B082JGV1YM/col8.obj",
+"assets/abo/B082JGV1YM/col9.obj",
+"assets/abo/B082JGV1YM/col10.obj",
+"assets/abo/B082JGV1YM/col11.obj",
+"assets/abo/B082JGV1YM/col12.obj",
+"assets/abo/B082JGV1YM/col13.obj",
+"assets/abo/B082JGV1YM/col14.obj",
+"assets/abo/B082JGV1YM/col15.obj",
+"assets/abo/B082JGV1YM/col16.obj",
+"assets/abo/B082JGV1YM/col17.obj",
+"assets/abo/B082JGV1YM/col18.obj",
+"assets/abo/B082JGV1YM/col19.obj",
+"assets/abo/B082JGV1YM/col20.obj",
+"assets/abo/B082JGV1YM/col21.obj",
+"assets/abo/B082JGV1YM/col22.obj",
+"assets/abo/B082JGV1YM/col23.obj",
+"assets/abo/B082JGV1YM/col24.obj",
+"assets/abo/B082JGV1YM/col25.obj"
+],
+"mass": 29.937096420000003,
+"mass_source": "measured",
+"density": 126.38739241266431,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "test",
+"kind": "bookcase",
+"placement": "furniture",
+"open_board_m2": 0.7204
+},
+{
+"name": "abo_B084QWW4LR",
+"source": "abo",
+"id": "B084QWW4LR",
+"title": "Amazon Brand \u2013 Rivet Mid-Century Modern Two-Door Media Console Table, 48\"W, Antique Espresso",
+"product_type": "TABLE",
+"extent": [
+1.2195823788642883,
+0.307533323764801,
+0.6975923180580139
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.34879615902900696
+],
+"rxy": 0.6271487987401939,
+"volume": 0.11062830696082704,
+"n_coll": 40,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B084QWW4LR/vis0.obj",
+"texture": "assets/abo/B084QWW4LR/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B084QWW4LR/col0.obj",
+"assets/abo/B084QWW4LR/col1.obj",
+"assets/abo/B084QWW4LR/col2.obj",
+"assets/abo/B084QWW4LR/col3.obj",
+"assets/abo/B084QWW4LR/col4.obj",
+"assets/abo/B084QWW4LR/col5.obj",
+"assets/abo/B084QWW4LR/col6.obj",
+"assets/abo/B084QWW4LR/col7.obj",
+"assets/abo/B084QWW4LR/col8.obj",
+"assets/abo/B084QWW4LR/col9.obj",
+"assets/abo/B084QWW4LR/col10.obj",
+"assets/abo/B084QWW4LR/col11.obj",
+"assets/abo/B084QWW4LR/col12.obj",
+"assets/abo/B084QWW4LR/col13.obj",
+"assets/abo/B084QWW4LR/col14.obj",
+"assets/abo/B084QWW4LR/col15.obj",
+"assets/abo/B084QWW4LR/col16.obj",
+"assets/abo/B084QWW4LR/col17.obj",
+"assets/abo/B084QWW4LR/col18.obj",
+"assets/abo/B084QWW4LR/col19.obj",
+"assets/abo/B084QWW4LR/col20.obj",
+"assets/abo/B084QWW4LR/col21.obj",
+"assets/abo/B084QWW4LR/col22.obj",
+"assets/abo/B084QWW4LR/col23.obj",
+"assets/abo/B084QWW4LR/col24.obj",
+"assets/abo/B084QWW4LR/col25.obj",
+"assets/abo/B084QWW4LR/col26.obj",
+"assets/abo/B084QWW4LR/col27.obj",
+"assets/abo/B084QWW4LR/col28.obj",
+"assets/abo/B084QWW4LR/col29.obj",
+"assets/abo/B084QWW4LR/col30.obj",
+"assets/abo/B084QWW4LR/col31.obj",
+"assets/abo/B084QWW4LR/col32.obj",
+"assets/abo/B084QWW4LR/col33.obj",
+"assets/abo/B084QWW4LR/col34.obj",
+"assets/abo/B084QWW4LR/col35.obj",
+"assets/abo/B084QWW4LR/col36.obj",
+"assets/abo/B084QWW4LR/col37.obj",
+"assets/abo/B084QWW4LR/col38.obj",
+"assets/abo/B084QWW4LR/col39.obj"
+],
+"mass": 49.44156833,
+"mass_source": "measured",
+"density": 446.9160713768044,
+"material_class": "wood",
+"material_from": "default",
+"friction": 0.4,
+"split": "train",
+"kind": "tv_stand",
+"placement": "furniture",
+"open_board_m2": 0.3844
+}
+]

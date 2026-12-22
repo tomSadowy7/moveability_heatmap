@@ -1,0 +1,2714 @@
+[
+{
+"name": "abo_B000S6N026",
+"source": "abo",
+"id": "B000S6N026",
+"title": "AmazonBasics Paper Shredder SHREDDER EU 7-8 sheets, micro cut Black",
+"product_type": "OFFICE_PRODUCTS",
+"extent": [
+0.3109999895095825,
+0.2371549904346466,
+0.41899996995925903
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.20949998497962952
+],
+"rxy": 0.18040263868704134,
+"volume": 0.023284132393417388,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B000S6N026/vis0.obj",
+"texture": "assets/abo/B000S6N026/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B000S6N026/col0.obj",
+"assets/abo/B000S6N026/col1.obj",
+"assets/abo/B000S6N026/col2.obj",
+"assets/abo/B000S6N026/col3.obj",
+"assets/abo/B000S6N026/col4.obj",
+"assets/abo/B000S6N026/col5.obj",
+"assets/abo/B000S6N026/col6.obj",
+"assets/abo/B000S6N026/col7.obj",
+"assets/abo/B000S6N026/col8.obj",
+"assets/abo/B000S6N026/col9.obj",
+"assets/abo/B000S6N026/col10.obj",
+"assets/abo/B000S6N026/col11.obj",
+"assets/abo/B000S6N026/col12.obj",
+"assets/abo/B000S6N026/col13.obj"
+],
+"mass": 6.679999994398215,
+"mass_source": "measured",
+"density": 286.8906550405419,
+"material_class": "paper",
+"material_from": "name",
+"friction": 0.45,
+"split": "test"
+},
+{
+"name": "abo_B003LSTD38",
+"source": "abo",
+"id": "B003LSTD38",
+"title": "AmazonBasics Small Hard Shell Carrying Case for My Passport Essential External Hard Drive",
+"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER",
+"extent": [
+0.13182621548121887,
+0.0378460055308425,
+0.10490199426205393
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.052450997131026966
+],
+"rxy": 0.06591310774061039,
+"volume": 0.00042437303265165864,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B003LSTD38/vis0.obj",
+"texture": "assets/abo/B003LSTD38/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B003LSTD38/col0.obj",
+"assets/abo/B003LSTD38/col1.obj",
+"assets/abo/B003LSTD38/col2.obj"
+],
+"mass": 0.09999999991614095,
+"mass_source": "measured",
+"density": 235.64174021921113,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B00DIHVMEA",
+"source": "abo",
+"id": "B00DIHVMEA",
+"title": "AmazonBasics YBB12400R2 Nylon CD/DVD Binder (400 Capacity)",
+"product_type": "STORAGE_RACK",
+"extent": [
+0.29717996949344166,
+0.1676400032188673,
+0.3874224193440409
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.19371120967202046
+],
+"rxy": 0.16800573304771846,
+"volume": 0.010726545561912125,
+"n_coll": 23,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B00DIHVMEA/vis0.obj",
+"texture": "assets/abo/B00DIHVMEA/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B00DIHVMEA/col0.obj",
+"assets/abo/B00DIHVMEA/col1.obj",
+"assets/abo/B00DIHVMEA/col2.obj",
+"assets/abo/B00DIHVMEA/col3.obj",
+"assets/abo/B00DIHVMEA/col4.obj",
+"assets/abo/B00DIHVMEA/col5.obj",
+"assets/abo/B00DIHVMEA/col6.obj",
+"assets/abo/B00DIHVMEA/col7.obj",
+"assets/abo/B00DIHVMEA/col8.obj",
+"assets/abo/B00DIHVMEA/col9.obj",
+"assets/abo/B00DIHVMEA/col10.obj",
+"assets/abo/B00DIHVMEA/col11.obj",
+"assets/abo/B00DIHVMEA/col12.obj",
+"assets/abo/B00DIHVMEA/col13.obj",
+"assets/abo/B00DIHVMEA/col14.obj",
+"assets/abo/B00DIHVMEA/col15.obj",
+"assets/abo/B00DIHVMEA/col16.obj",
+"assets/abo/B00DIHVMEA/col17.obj",
+"assets/abo/B00DIHVMEA/col18.obj",
+"assets/abo/B00DIHVMEA/col19.obj",
+"assets/abo/B00DIHVMEA/col20.obj",
+"assets/abo/B00DIHVMEA/col21.obj",
+"assets/abo/B00DIHVMEA/col22.obj"
+],
+"mass": 1.3331986939040001,
+"mass_source": "measured",
+"density": 124.28965935108961,
+"material_class": "fabric",
+"material_from": "name",
+"friction": 0.6,
+"split": "test"
+},
+{
+"name": "abo_B00TS18AEA",
+"source": "abo",
+"id": "B00TS18AEA",
+"title": "AmazonBasics Ni-MH AA & AAA Battery Charger with USB Port",
+"product_type": "BATTERY",
+"extent": [
+0.06984999101691793,
+0.038096929490131666,
+0.11429999428093442
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05714999714046721
+],
+"rxy": 0.03767131743376331,
+"volume": 0.0002234115092237891,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B00TS18AEA/vis0.obj",
+"texture": "assets/abo/B00TS18AEA/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B00TS18AEA/col0.obj",
+"assets/abo/B00TS18AEA/col1.obj",
+"assets/abo/B00TS18AEA/col2.obj",
+"assets/abo/B00TS18AEA/col3.obj",
+"assets/abo/B00TS18AEA/col4.obj"
+],
+"mass": 0.1133980925,
+"mass_source": "measured",
+"density": 507.5749807786771,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B00WRDS8H0",
+"source": "abo",
+"id": "B00WRDS8H0",
+"title": "AmazonBasics Ventilated Adjustable Laptop Computer Holder Desk Stand",
+"product_type": "PORTABLE_ELECTRONIC_DEVICE_STAND",
+"extent": [
+0.330199986696244,
+0.27886054282803013,
+0.18288002109417473
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.09144001054708736
+],
+"rxy": 0.2109274722306716,
+"volume": 0.0026785898061355024,
+"n_coll": 16,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B00WRDS8H0/vis0.obj",
+"texture": "assets/abo/B00WRDS8H0/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B00WRDS8H0/col0.obj",
+"assets/abo/B00WRDS8H0/col1.obj",
+"assets/abo/B00WRDS8H0/col2.obj",
+"assets/abo/B00WRDS8H0/col3.obj",
+"assets/abo/B00WRDS8H0/col4.obj",
+"assets/abo/B00WRDS8H0/col5.obj",
+"assets/abo/B00WRDS8H0/col6.obj",
+"assets/abo/B00WRDS8H0/col7.obj",
+"assets/abo/B00WRDS8H0/col8.obj",
+"assets/abo/B00WRDS8H0/col9.obj",
+"assets/abo/B00WRDS8H0/col10.obj",
+"assets/abo/B00WRDS8H0/col11.obj",
+"assets/abo/B00WRDS8H0/col12.obj",
+"assets/abo/B00WRDS8H0/col13.obj",
+"assets/abo/B00WRDS8H0/col14.obj",
+"assets/abo/B00WRDS8H0/col15.obj"
+],
+"mass": 1.1022294591000001,
+"mass_source": "measured",
+"density": 411.4961748063344,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B00X4SCCFG",
+"source": "abo",
+"id": "B00X4SCCFG",
+"title": "AmazonBasics Adjustable Monitor Stand",
+"product_type": "SHELF",
+"extent": [
+0.4099999964237213,
+0.28000007569789886,
+0.09999960660934448
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04999980330467224
+],
+"rxy": 0.2276627302032013,
+"volume": 0.0040076557933880095,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B00X4SCCFG/vis0.obj",
+"texture": "assets/abo/B00X4SCCFG/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B00X4SCCFG/col0.obj",
+"assets/abo/B00X4SCCFG/col1.obj",
+"assets/abo/B00X4SCCFG/col2.obj",
+"assets/abo/B00X4SCCFG/col3.obj",
+"assets/abo/B00X4SCCFG/col4.obj",
+"assets/abo/B00X4SCCFG/col5.obj",
+"assets/abo/B00X4SCCFG/col6.obj",
+"assets/abo/B00X4SCCFG/col7.obj",
+"assets/abo/B00X4SCCFG/col8.obj",
+"assets/abo/B00X4SCCFG/col9.obj",
+"assets/abo/B00X4SCCFG/col10.obj",
+"assets/abo/B00X4SCCFG/col11.obj",
+"assets/abo/B00X4SCCFG/col12.obj",
+"assets/abo/B00X4SCCFG/col13.obj",
+"assets/abo/B00X4SCCFG/col14.obj",
+"assets/abo/B00X4SCCFG/col15.obj",
+"assets/abo/B00X4SCCFG/col16.obj",
+"assets/abo/B00X4SCCFG/col17.obj",
+"assets/abo/B00X4SCCFG/col18.obj",
+"assets/abo/B00X4SCCFG/col19.obj",
+"assets/abo/B00X4SCCFG/col20.obj",
+"assets/abo/B00X4SCCFG/col21.obj",
+"assets/abo/B00X4SCCFG/col22.obj",
+"assets/abo/B00X4SCCFG/col23.obj"
+],
+"mass": 1.1611964672000001,
+"mass_source": "measured",
+"density": 289.74456067703926,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "train"
+},
+{
+"name": "abo_B010QZD6I6",
+"source": "abo",
+"id": "B010QZD6I6",
+"title": "AmazonBasics Notebook Laptop Stand Arm Mount Tray",
+"product_type": "PORTABLE_ELECTRONIC_DEVICE_STAND",
+"extent": [
+0.23012398420286007,
+0.23012401163578,
+0.09194801849432119
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.045974009247160594
+],
+"rxy": 0.1615275869666694,
+"volume": 0.0005382635113739913,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B010QZD6I6/vis0.obj",
+"texture": "assets/abo/B010QZD6I6/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B010QZD6I6/col0.obj",
+"assets/abo/B010QZD6I6/col1.obj",
+"assets/abo/B010QZD6I6/col2.obj",
+"assets/abo/B010QZD6I6/col3.obj",
+"assets/abo/B010QZD6I6/col4.obj",
+"assets/abo/B010QZD6I6/col5.obj",
+"assets/abo/B010QZD6I6/col6.obj",
+"assets/abo/B010QZD6I6/col7.obj",
+"assets/abo/B010QZD6I6/col8.obj",
+"assets/abo/B010QZD6I6/col9.obj"
+],
+"mass": 0.9979032140000001,
+"mass_source": "measured",
+"density": 1853.9306360424016,
+"material_class": "metal",
+"material_from": "listing",
+"friction": 0.3,
+"split": "train"
+},
+{
+"name": "abo_B013TGFGWS",
+"source": "abo",
+"id": "B013TGFGWS",
+"title": "AmazonBasics 11\" Felt Laptop Sleeve - Light Grey",
+"product_type": "PORTABLE_ELECTRONIC_DEVICE_COVER",
+"extent": [
+0.3349999785423279,
+0.05706699751317501,
+0.22100000083446503
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.11050000041723251
+],
+"rxy": 0.16766951534612456,
+"volume": 0.003018294794447447,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B013TGFGWS/vis0.obj",
+"texture": "assets/abo/B013TGFGWS/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B013TGFGWS/col0.obj",
+"assets/abo/B013TGFGWS/col1.obj",
+"assets/abo/B013TGFGWS/col2.obj"
+],
+"mass": 0.14968548210000002,
+"mass_source": "measured",
+"density": 49.59273109285623,
+"material_class": "fabric",
+"material_from": "listing",
+"friction": 0.6,
+"split": "train"
+},
+{
+"name": "abo_B017DORX3M",
+"source": "abo",
+"id": "B017DORX3M",
+"title": "AmazonBasics Metal Monitor Stand - Silver",
+"product_type": "COMPUTER_ADD_ON",
+"extent": [
+0.3700000047683716,
+0.2799999862909317,
+0.1080000028014183
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05400000140070915
+],
+"rxy": 0.22960724891489082,
+"volume": 0.0013960252207809512,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B017DORX3M/vis0.obj",
+"texture": "assets/abo/B017DORX3M/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B017DORX3M/col0.obj",
+"assets/abo/B017DORX3M/col1.obj",
+"assets/abo/B017DORX3M/col2.obj",
+"assets/abo/B017DORX3M/col3.obj",
+"assets/abo/B017DORX3M/col4.obj",
+"assets/abo/B017DORX3M/col5.obj",
+"assets/abo/B017DORX3M/col6.obj",
+"assets/abo/B017DORX3M/col7.obj",
+"assets/abo/B017DORX3M/col8.obj",
+"assets/abo/B017DORX3M/col9.obj"
+],
+"mass": 1.2383071701000001,
+"mass_source": "measured",
+"density": 887.0234947526794,
+"material_class": "metal",
+"material_from": "name",
+"friction": 0.3,
+"split": "train"
+},
+{
+"name": "abo_B017DOS5C0",
+"source": "abo",
+"id": "B017DOS5C0",
+"title": "AmazonBasics Metal Monitor Stand - Black",
+"product_type": "COMPUTER_ADD_ON",
+"extent": [
+0.3700000047683716,
+0.2799999862909317,
+0.1080000028014183
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05400000140070915
+],
+"rxy": 0.22960724891489082,
+"volume": 0.0014510038985503086,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B017DOS5C0/vis0.obj",
+"texture": "assets/abo/B017DOS5C0/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B017DOS5C0/col0.obj",
+"assets/abo/B017DOS5C0/col1.obj",
+"assets/abo/B017DOS5C0/col2.obj",
+"assets/abo/B017DOS5C0/col3.obj",
+"assets/abo/B017DOS5C0/col4.obj",
+"assets/abo/B017DOS5C0/col5.obj",
+"assets/abo/B017DOS5C0/col6.obj",
+"assets/abo/B017DOS5C0/col7.obj",
+"assets/abo/B017DOS5C0/col8.obj",
+"assets/abo/B017DOS5C0/col9.obj"
+],
+"mass": 1.2383071701000001,
+"mass_source": "measured",
+"density": 853.4140889195317,
+"material_class": "metal",
+"material_from": "name",
+"friction": 0.3,
+"split": "train"
+},
+{
+"name": "abo_B01DN8TCEU",
+"source": "abo",
+"id": "B01DN8TCEU",
+"title": "AmazonBasics Classic Lined Notebook, 240 Pages, Hardcover - Ruled",
+"product_type": "PAPER_PRODUCT",
+"extent": [
+0.12700003830550297,
+0.015748002492579734,
+0.21280663824182233
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10640331912091117
+],
+"rxy": 0.06388582297924021,
+"volume": 0.0004902200902945483,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01DN8TCEU/vis0.obj",
+"texture": "assets/abo/B01DN8TCEU/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01DN8TCEU/col0.obj"
+],
+"mass": 0.31999999973165105,
+"mass_source": "measured",
+"density": 652.768024132547,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B01DN8TEA2",
+"source": "abo",
+"id": "B01DN8TEA2",
+"title": "AmazonBasics Classic Grid Notebook, 240 Pages, Hardcover - Squared",
+"product_type": "PAPER_PRODUCT",
+"extent": [
+0.12700003830550297,
+0.015748002492579734,
+0.21280663824182233
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10640331912091117
+],
+"rxy": 0.06388582297924021,
+"volume": 0.0004902200902945483,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01DN8TEA2/vis0.obj",
+"texture": "assets/abo/B01DN8TEA2/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01DN8TEA2/col0.obj"
+],
+"mass": 0.34473020120000003,
+"mass_source": "measured",
+"density": 703.2151640151451,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "test"
+},
+{
+"name": "abo_B01DN8TG46",
+"source": "abo",
+"id": "B01DN8TG46",
+"title": "AmazonBasics Foot Rest - Black",
+"product_type": "OFFICE_PRODUCTS",
+"extent": [
+0.38950708508491516,
+0.30109426379203796,
+0.1264965981245041
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.06324829906225204
+],
+"rxy": 0.2334882944031904,
+"volume": 0.004420426857908934,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01DN8TG46/vis0.obj",
+"texture": "assets/abo/B01DN8TG46/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01DN8TG46/col0.obj",
+"assets/abo/B01DN8TG46/col1.obj",
+"assets/abo/B01DN8TG46/col2.obj",
+"assets/abo/B01DN8TG46/col3.obj",
+"assets/abo/B01DN8TG46/col4.obj",
+"assets/abo/B01DN8TG46/col5.obj",
+"assets/abo/B01DN8TG46/col6.obj",
+"assets/abo/B01DN8TG46/col7.obj",
+"assets/abo/B01DN8TG46/col8.obj",
+"assets/abo/B01DN8TG46/col9.obj",
+"assets/abo/B01DN8TG46/col10.obj",
+"assets/abo/B01DN8TG46/col11.obj",
+"assets/abo/B01DN8TG46/col12.obj",
+"assets/abo/B01DN8TG46/col13.obj"
+],
+"mass": 2.3087851633,
+"mass_source": "measured",
+"density": 522.2991438415435,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B01E3R7GWA",
+"source": "abo",
+"id": "B01E3R7GWA",
+"title": "AmazonBasics 8 Sheet Strip Cut Shredder with CD Shred",
+"product_type": "OFFICE_PRODUCTS",
+"extent": [
+0.3200400356288385,
+0.1701799981682225,
+0.33527998117923663
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.16763999058961832
+],
+"rxy": 0.16742524983699356,
+"volume": 0.0036442546670054656,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01E3R7GWA/vis0.obj",
+"texture": "assets/abo/B01E3R7GWA/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01E3R7GWA/col0.obj",
+"assets/abo/B01E3R7GWA/col1.obj",
+"assets/abo/B01E3R7GWA/col2.obj",
+"assets/abo/B01E3R7GWA/col3.obj",
+"assets/abo/B01E3R7GWA/col4.obj",
+"assets/abo/B01E3R7GWA/col5.obj",
+"assets/abo/B01E3R7GWA/col6.obj",
+"assets/abo/B01E3R7GWA/col7.obj",
+"assets/abo/B01E3R7GWA/col8.obj",
+"assets/abo/B01E3R7GWA/col9.obj",
+"assets/abo/B01E3R7GWA/col10.obj",
+"assets/abo/B01E3R7GWA/col11.obj",
+"assets/abo/B01E3R7GWA/col12.obj",
+"assets/abo/B01E3R7GWA/col13.obj",
+"assets/abo/B01E3R7GWA/col14.obj",
+"assets/abo/B01E3R7GWA/col15.obj",
+"assets/abo/B01E3R7GWA/col16.obj",
+"assets/abo/B01E3R7GWA/col17.obj",
+"assets/abo/B01E3R7GWA/col18.obj",
+"assets/abo/B01E3R7GWA/col19.obj",
+"assets/abo/B01E3R7GWA/col20.obj",
+"assets/abo/B01E3R7GWA/col21.obj",
+"assets/abo/B01E3R7GWA/col22.obj",
+"assets/abo/B01E3R7GWA/col23.obj"
+],
+"mass": 2.8349523125,
+"mass_source": "measured",
+"density": 777.9237653633903,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B01IJ5A0PC",
+"source": "abo",
+"id": "B01IJ5A0PC",
+"title": "AmazonBasics Multi-Angle Portable Stand for Tablets, E-readers and Phones - Silver",
+"product_type": "PORTABLE_ELECTRONIC_DEVICE_STAND",
+"extent": [
+0.08617963641881943,
+0.07870124280452728,
+0.08365751057863235
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04182875528931618
+],
+"rxy": 0.05823396485001317,
+"volume": 7.991974751840066e-05,
+"n_coll": 17,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B01IJ5A0PC/vis0.obj",
+"texture": "assets/abo/B01IJ5A0PC/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B01IJ5A0PC/col0.obj",
+"assets/abo/B01IJ5A0PC/col1.obj",
+"assets/abo/B01IJ5A0PC/col2.obj",
+"assets/abo/B01IJ5A0PC/col3.obj",
+"assets/abo/B01IJ5A0PC/col4.obj",
+"assets/abo/B01IJ5A0PC/col5.obj",
+"assets/abo/B01IJ5A0PC/col6.obj",
+"assets/abo/B01IJ5A0PC/col7.obj",
+"assets/abo/B01IJ5A0PC/col8.obj",
+"assets/abo/B01IJ5A0PC/col9.obj",
+"assets/abo/B01IJ5A0PC/col10.obj",
+"assets/abo/B01IJ5A0PC/col11.obj",
+"assets/abo/B01IJ5A0PC/col12.obj",
+"assets/abo/B01IJ5A0PC/col13.obj",
+"assets/abo/B01IJ5A0PC/col14.obj",
+"assets/abo/B01IJ5A0PC/col15.obj",
+"assets/abo/B01IJ5A0PC/col16.obj"
+],
+"mass": 0.16584471028125,
+"mass_source": "measured",
+"density": 2075.1405682690133,
+"material_class": "rubber",
+"material_from": "listing",
+"friction": 0.9,
+"split": "train"
+},
+{
+"name": "abo_B07374VCVN",
+"source": "abo",
+"id": "B07374VCVN",
+"title": "Amazon Brand \u2013 Rivet Copper Geometric Bedside Table Desk Lamp With Light Bulb - 16.75 Inches, Copper",
+"product_type": "LAMP",
+"extent": [
+0.30050280690193176,
+0.30050288140773773,
+0.4314466416835785
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21572332084178925
+],
+"rxy": 0.15033508301275758,
+"volume": 0.006964602264998535,
+"n_coll": 22,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07374VCVN/vis0.obj",
+"texture": "assets/abo/B07374VCVN/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07374VCVN/col0.obj",
+"assets/abo/B07374VCVN/col1.obj",
+"assets/abo/B07374VCVN/col2.obj",
+"assets/abo/B07374VCVN/col3.obj",
+"assets/abo/B07374VCVN/col4.obj",
+"assets/abo/B07374VCVN/col5.obj",
+"assets/abo/B07374VCVN/col6.obj",
+"assets/abo/B07374VCVN/col7.obj",
+"assets/abo/B07374VCVN/col8.obj",
+"assets/abo/B07374VCVN/col9.obj",
+"assets/abo/B07374VCVN/col10.obj",
+"assets/abo/B07374VCVN/col11.obj",
+"assets/abo/B07374VCVN/col12.obj",
+"assets/abo/B07374VCVN/col13.obj",
+"assets/abo/B07374VCVN/col14.obj",
+"assets/abo/B07374VCVN/col15.obj",
+"assets/abo/B07374VCVN/col16.obj",
+"assets/abo/B07374VCVN/col17.obj",
+"assets/abo/B07374VCVN/col18.obj",
+"assets/abo/B07374VCVN/col19.obj",
+"assets/abo/B07374VCVN/col20.obj",
+"assets/abo/B07374VCVN/col21.obj"
+],
+"mass": 2.7219999977173566,
+"mass_source": "measured",
+"density": 390.8335169973887,
+"material_class": "metal",
+"material_from": "listing",
+"friction": 0.3,
+"split": "train"
+},
+{
+"name": "abo_B074VJYSKZ",
+"source": "abo",
+"id": "B074VJYSKZ",
+"title": "Amazon Brand \u2013 Rivet Mudcloth-Inspired Decorative Throw Pillow, 17\" x 17\", Pale Grey",
+"product_type": "HOME_BED_AND_BATH",
+"extent": [
+0.43849053978919983,
+0.1638958901166916,
+0.42961642146110535
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21480821073055267
+],
+"rxy": 0.21928548121640723,
+"volume": 0.016521691038180953,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074VJYSKZ/vis0.obj",
+"texture": "assets/abo/B074VJYSKZ/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074VJYSKZ/col0.obj",
+"assets/abo/B074VJYSKZ/col1.obj",
+"assets/abo/B074VJYSKZ/col2.obj",
+"assets/abo/B074VJYSKZ/col3.obj",
+"assets/abo/B074VJYSKZ/col4.obj"
+],
+"mass": 0.45359237,
+"mass_source": "measured",
+"density": 27.454354941740927,
+"material_class": "fabric",
+"material_from": "listing",
+"friction": 0.6,
+"split": "test"
+},
+{
+"name": "abo_B074VKVNQX",
+"source": "abo",
+"id": "B074VKVNQX",
+"title": "Amazon Brand \u2013 Stone & Beam Medallion Decorative Throw Pillow, 17\" x 17\", Sea Salt",
+"product_type": "PILLOW",
+"extent": [
+0.4376494586467743,
+0.16715482592582687,
+0.4207979142665863
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21039895713329315
+],
+"rxy": 0.21886424054084025,
+"volume": 0.016701102985974377,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074VKVNQX/vis0.obj",
+"texture": "assets/abo/B074VKVNQX/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074VKVNQX/col0.obj",
+"assets/abo/B074VKVNQX/col1.obj",
+"assets/abo/B074VKVNQX/col2.obj",
+"assets/abo/B074VKVNQX/col3.obj",
+"assets/abo/B074VKVNQX/col4.obj",
+"assets/abo/B074VKVNQX/col5.obj"
+],
+"mass": 0.45359237,
+"mass_source": "measured",
+"density": 27.159425960125382,
+"material_class": "fabric",
+"material_from": "listing",
+"friction": 0.6,
+"split": "train"
+},
+{
+"name": "abo_B074VLCFNC",
+"source": "abo",
+"id": "B074VLCFNC",
+"title": "Amazon Brand \u2013 Rivet Bohemian Stripe Decorative Pillow, 17\" x 17\", Dusk",
+"product_type": "HOME_BED_AND_BATH",
+"extent": [
+0.4351658523082733,
+0.18865197896957397,
+0.41594231128692627
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.20797115564346313
+],
+"rxy": 0.21815297856485988,
+"volume": 0.017151660259814426,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074VLCFNC/vis0.obj",
+"texture": "assets/abo/B074VLCFNC/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074VLCFNC/col0.obj",
+"assets/abo/B074VLCFNC/col1.obj",
+"assets/abo/B074VLCFNC/col2.obj",
+"assets/abo/B074VLCFNC/col3.obj",
+"assets/abo/B074VLCFNC/col4.obj",
+"assets/abo/B074VLCFNC/col5.obj"
+],
+"mass": 0.45359237,
+"mass_source": "measured",
+"density": 26.445974507945838,
+"material_class": "fabric",
+"material_from": "listing",
+"friction": 0.6,
+"split": "test"
+},
+{
+"name": "abo_B074VLRNLC",
+"source": "abo",
+"id": "B074VLRNLC",
+"title": "Amazon Brand \u2013 Rivet Velvet Texture Decorative Throw Pillow, 17\" x 17\", Azure",
+"product_type": "HOME_BED_AND_BATH",
+"extent": [
+0.43673399090766907,
+0.17677199653349818,
+0.4199528396129608
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2099764198064804
+],
+"rxy": 0.21839295705160866,
+"volume": 0.01776698653108627,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074VLRNLC/vis0.obj",
+"texture": "assets/abo/B074VLRNLC/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074VLRNLC/col0.obj",
+"assets/abo/B074VLRNLC/col1.obj",
+"assets/abo/B074VLRNLC/col2.obj",
+"assets/abo/B074VLRNLC/col3.obj",
+"assets/abo/B074VLRNLC/col4.obj"
+],
+"mass": 0.45359237,
+"mass_source": "measured",
+"density": 25.530067758331747,
+"material_class": "fabric",
+"material_from": "listing",
+"friction": 0.6,
+"split": "train"
+},
+{
+"name": "abo_B074VLST1P",
+"source": "abo",
+"id": "B074VLST1P",
+"title": "Amazon Brand \u2013 Rivet Bohemian Stripe Decorative Pillow, 17\" x 17\", Fuschia",
+"product_type": "PILLOW",
+"extent": [
+0.4369933754205704,
+0.13628756999969482,
+0.41883590817451477
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.20941795408725739
+],
+"rxy": 0.21853461188141113,
+"volume": 0.013701374934016606,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B074VLST1P/vis0.obj",
+"texture": "assets/abo/B074VLST1P/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B074VLST1P/col0.obj",
+"assets/abo/B074VLST1P/col1.obj",
+"assets/abo/B074VLST1P/col2.obj",
+"assets/abo/B074VLST1P/col3.obj",
+"assets/abo/B074VLST1P/col4.obj",
+"assets/abo/B074VLST1P/col5.obj"
+],
+"mass": 0.45359237,
+"mass_source": "measured",
+"density": 33.1056096329325,
+"material_class": "fabric",
+"material_from": "listing",
+"friction": 0.6,
+"split": "train"
+},
+{
+"name": "abo_B075HR7LD2",
+"source": "abo",
+"id": "B075HR7LD2",
+"title": "Amazon Brand \u2013 Stone & Beam Rustic-Look Stoneware Decorative Candle Holder, 9.4 Inch Height, White and Clay",
+"product_type": "CANDLE_HOLDER",
+"extent": [
+0.10957841575145721,
+0.10957841575145721,
+0.2389470934867859
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.11947354674339294
+],
+"rxy": 0.0747980752725564,
+"volume": 0.000950943723663439,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HR7LD2/vis0.obj",
+"texture": "assets/abo/B075HR7LD2/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HR7LD2/col0.obj",
+"assets/abo/B075HR7LD2/col1.obj",
+"assets/abo/B075HR7LD2/col2.obj",
+"assets/abo/B075HR7LD2/col3.obj",
+"assets/abo/B075HR7LD2/col4.obj",
+"assets/abo/B075HR7LD2/col5.obj"
+],
+"mass": 0.8073944186,
+"mass_source": "measured",
+"density": 849.0454256215857,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B075HWBL9Q",
+"source": "abo",
+"id": "B075HWBL9Q",
+"title": "Amazon Brand \u2013 Stone & Beam Organic-Shape Stoneware Round Decorative Organizer Box, 4.75 Inch Height, Sand",
+"product_type": "STORAGE_BOX",
+"extent": [
+0.15407922863960266,
+0.15407881140708923,
+0.12281129509210587
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.06140564754605293
+],
+"rxy": 0.07703963027104102,
+"volume": 0.0022624580679205327,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HWBL9Q/vis0.obj",
+"texture": "assets/abo/B075HWBL9Q/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HWBL9Q/col0.obj"
+],
+"mass": 1.1793401620000001,
+"mass_source": "measured",
+"density": 521.2649810937506,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "test"
+},
+{
+"name": "abo_B075HWDSDK",
+"source": "abo",
+"id": "B075HWDSDK",
+"title": "Amazon Brand \u2013 Stone & Beam Modern Stoneware Decorative Bowl Decor, 4.9 Inch Height, Beige",
+"product_type": "DISHWARE_BOWL",
+"extent": [
+0.2679819315671921,
+0.2679819166660309,
+0.12094836682081223
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.06047418341040611
+],
+"rxy": 0.13399635535109577,
+"volume": 0.0013762525014735488,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HWDSDK/vis0.obj",
+"texture": "assets/abo/B075HWDSDK/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HWDSDK/col0.obj",
+"assets/abo/B075HWDSDK/col1.obj",
+"assets/abo/B075HWDSDK/col2.obj",
+"assets/abo/B075HWDSDK/col3.obj",
+"assets/abo/B075HWDSDK/col4.obj",
+"assets/abo/B075HWDSDK/col5.obj",
+"assets/abo/B075HWDSDK/col6.obj",
+"assets/abo/B075HWDSDK/col7.obj",
+"assets/abo/B075HWDSDK/col8.obj",
+"assets/abo/B075HWDSDK/col9.obj",
+"assets/abo/B075HWDSDK/col10.obj",
+"assets/abo/B075HWDSDK/col11.obj",
+"assets/abo/B075HWDSDK/col12.obj",
+"assets/abo/B075HWDSDK/col13.obj",
+"assets/abo/B075HWDSDK/col14.obj",
+"assets/abo/B075HWDSDK/col15.obj",
+"assets/abo/B075HWDSDK/col16.obj",
+"assets/abo/B075HWDSDK/col17.obj",
+"assets/abo/B075HWDSDK/col18.obj",
+"assets/abo/B075HWDSDK/col19.obj",
+"assets/abo/B075HWDSDK/col20.obj",
+"assets/abo/B075HWDSDK/col21.obj",
+"assets/abo/B075HWDSDK/col22.obj",
+"assets/abo/B075HWDSDK/col23.obj"
+],
+"mass": 1.9640549621,
+"mass_source": "measured",
+"density": 1427.1036455861793,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B075HWDTHP",
+"source": "abo",
+"id": "B075HWDTHP",
+"title": "Amazon Brand \u2013 Rivet Geometric Ceramic Planter, 6.5\"H, White and Grey",
+"product_type": "PLANTER",
+"extent": [
+0.18619145452976227,
+0.18619151413440704,
+0.14402654767036438
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07201327383518219
+],
+"rxy": 0.09309579066803693,
+"volume": 0.0016652427431642193,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HWDTHP/vis0.obj",
+"texture": "assets/abo/B075HWDTHP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HWDTHP/col0.obj",
+"assets/abo/B075HWDTHP/col1.obj",
+"assets/abo/B075HWDTHP/col2.obj",
+"assets/abo/B075HWDTHP/col3.obj",
+"assets/abo/B075HWDTHP/col4.obj",
+"assets/abo/B075HWDTHP/col5.obj",
+"assets/abo/B075HWDTHP/col6.obj",
+"assets/abo/B075HWDTHP/col7.obj",
+"assets/abo/B075HWDTHP/col8.obj",
+"assets/abo/B075HWDTHP/col9.obj",
+"assets/abo/B075HWDTHP/col10.obj",
+"assets/abo/B075HWDTHP/col11.obj",
+"assets/abo/B075HWDTHP/col12.obj",
+"assets/abo/B075HWDTHP/col13.obj",
+"assets/abo/B075HWDTHP/col14.obj"
+],
+"mass": 1.6964354638,
+"mass_source": "measured",
+"density": 1018.7316358313682,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B075HWMC6S",
+"source": "abo",
+"id": "B075HWMC6S",
+"title": "Amazon Brand \u2013 Stone & Beam Modern Ceramic Home Decor Flower Vase With Geometric Pattern - 4 Inch, Brown and Grey",
+"product_type": "VASE",
+"extent": [
+0.06902388110756874,
+0.06899761408567429,
+0.08766540139913559
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.043832700699567795
+],
+"rxy": 0.03452507479760893,
+"volume": 7.260689239851251e-05,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HWMC6S/vis0.obj",
+"texture": "assets/abo/B075HWMC6S/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HWMC6S/col0.obj",
+"assets/abo/B075HWMC6S/col1.obj",
+"assets/abo/B075HWMC6S/col2.obj",
+"assets/abo/B075HWMC6S/col3.obj",
+"assets/abo/B075HWMC6S/col4.obj",
+"assets/abo/B075HWMC6S/col5.obj",
+"assets/abo/B075HWMC6S/col6.obj",
+"assets/abo/B075HWMC6S/col7.obj",
+"assets/abo/B075HWMC6S/col8.obj",
+"assets/abo/B075HWMC6S/col9.obj",
+"assets/abo/B075HWMC6S/col10.obj",
+"assets/abo/B075HWMC6S/col11.obj",
+"assets/abo/B075HWMC6S/col12.obj",
+"assets/abo/B075HWMC6S/col13.obj",
+"assets/abo/B075HWMC6S/col14.obj",
+"assets/abo/B075HWMC6S/col15.obj",
+"assets/abo/B075HWMC6S/col16.obj",
+"assets/abo/B075HWMC6S/col17.obj",
+"assets/abo/B075HWMC6S/col18.obj",
+"assets/abo/B075HWMC6S/col19.obj",
+"assets/abo/B075HWMC6S/col20.obj",
+"assets/abo/B075HWMC6S/col21.obj",
+"assets/abo/B075HWMC6S/col22.obj",
+"assets/abo/B075HWMC6S/col23.obj"
+],
+"mass": 0.2222602613,
+"mass_source": "measured",
+"density": 3061.1454912585327,
+"material_class": "stone",
+"material_from": "listing",
+"friction": 0.55,
+"split": "test"
+},
+{
+"name": "abo_B075HWTX4Z",
+"source": "abo",
+"id": "B075HWTX4Z",
+"title": "Amazon Brand \u2013 Stone & Beam Rustic Acorn Shaped Stoneware Box, 5\"H, White and Clay",
+"product_type": "DISHWARE_BOWL",
+"extent": [
+0.12614887952804565,
+0.12614888697862625,
+0.11041625589132309
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.055208127945661545
+],
+"rxy": 0.06307448602232209,
+"volume": 0.000966646940569576,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HWTX4Z/vis0.obj",
+"texture": "assets/abo/B075HWTX4Z/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HWTX4Z/col0.obj",
+"assets/abo/B075HWTX4Z/col1.obj"
+],
+"mass": 0.8981128926,
+"mass_source": "measured",
+"density": 929.1012622155574,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B075HX7JB2",
+"source": "abo",
+"id": "B075HX7JB2",
+"title": "Amazon Brand \u2013 Stone & Beam Rustic Farmhouse Stoneware Pillar Candle Decor Holder - 11 Inch, White and Clay",
+"product_type": "CANDLE_HOLDER",
+"extent": [
+0.08775831758975983,
+0.08775831758975983,
+0.2030089944601059
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10150449723005295
+],
+"rxy": 0.043894509254111265,
+"volume": 0.00040275526184610635,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HX7JB2/vis0.obj",
+"texture": "assets/abo/B075HX7JB2/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HX7JB2/col0.obj",
+"assets/abo/B075HX7JB2/col1.obj",
+"assets/abo/B075HX7JB2/col2.obj",
+"assets/abo/B075HX7JB2/col3.obj"
+],
+"mass": 0.8663614267,
+"mass_source": "measured",
+"density": 2151.086550002762,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "test"
+},
+{
+"name": "abo_B075HXPFTG",
+"source": "abo",
+"id": "B075HXPFTG",
+"title": "Amazon Brand \u2013 Rivet Modern Geometric Stoneware Home Decor Flower Vase - 6.9 Inch, White",
+"product_type": "VASE",
+"extent": [
+0.16236859560012817,
+0.1635616049170494,
+0.1850862056016922
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0925431028008461
+],
+"rxy": 0.08354368435678287,
+"volume": 0.0012735670961188468,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HXPFTG/vis0.obj",
+"texture": "assets/abo/B075HXPFTG/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HXPFTG/col0.obj",
+"assets/abo/B075HXPFTG/col1.obj",
+"assets/abo/B075HXPFTG/col2.obj",
+"assets/abo/B075HXPFTG/col3.obj",
+"assets/abo/B075HXPFTG/col4.obj",
+"assets/abo/B075HXPFTG/col5.obj",
+"assets/abo/B075HXPFTG/col6.obj",
+"assets/abo/B075HXPFTG/col7.obj",
+"assets/abo/B075HXPFTG/col8.obj",
+"assets/abo/B075HXPFTG/col9.obj",
+"assets/abo/B075HXPFTG/col10.obj",
+"assets/abo/B075HXPFTG/col11.obj",
+"assets/abo/B075HXPFTG/col12.obj",
+"assets/abo/B075HXPFTG/col13.obj",
+"assets/abo/B075HXPFTG/col14.obj",
+"assets/abo/B075HXPFTG/col15.obj",
+"assets/abo/B075HXPFTG/col16.obj",
+"assets/abo/B075HXPFTG/col17.obj",
+"assets/abo/B075HXPFTG/col18.obj",
+"assets/abo/B075HXPFTG/col19.obj",
+"assets/abo/B075HXPFTG/col20.obj",
+"assets/abo/B075HXPFTG/col21.obj",
+"assets/abo/B075HXPFTG/col22.obj",
+"assets/abo/B075HXPFTG/col23.obj"
+],
+"mass": 0.8391458845,
+"mass_source": "measured",
+"density": 658.8941305544632,
+"material_class": "ceramic",
+"material_from": "name",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B075HXQJT1",
+"source": "abo",
+"id": "B075HXQJT1",
+"title": "Amazon Brand \u2013 Stone & Beam Rustic Acorn Shaped Stoneware Box, 4.25\"H, White and Clay",
+"product_type": "HOME",
+"extent": [
+0.10718164592981339,
+0.10718166083097458,
+0.09381452202796936
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04690726101398468
+],
+"rxy": 0.053590863190365386,
+"volume": 0.0005938752119787793,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075HXQJT1/vis0.obj",
+"texture": "assets/abo/B075HXQJT1/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075HXQJT1/col0.obj",
+"assets/abo/B075HXQJT1/col1.obj"
+],
+"mass": 0.6395652417,
+"mass_source": "measured",
+"density": 1076.935404609636,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B075X3S2Z1",
+"source": "abo",
+"id": "B075X3S2Z1",
+"title": "Stone & Beam Leland l\u00e1mpara de mesa con textura moderna con bombilla",
+"product_type": "LAMP",
+"extent": [
+0.2510990798473358,
+0.2512642592191696,
+0.4293656349182129
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21468281745910645
+],
+"rxy": 0.12565982086577487,
+"volume": 0.004121344809990207,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075X3S2Z1/vis0.obj",
+"texture": "assets/abo/B075X3S2Z1/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075X3S2Z1/col0.obj",
+"assets/abo/B075X3S2Z1/col1.obj",
+"assets/abo/B075X3S2Z1/col2.obj",
+"assets/abo/B075X3S2Z1/col3.obj",
+"assets/abo/B075X3S2Z1/col4.obj",
+"assets/abo/B075X3S2Z1/col5.obj",
+"assets/abo/B075X3S2Z1/col6.obj",
+"assets/abo/B075X3S2Z1/col7.obj",
+"assets/abo/B075X3S2Z1/col8.obj",
+"assets/abo/B075X3S2Z1/col9.obj",
+"assets/abo/B075X3S2Z1/col10.obj",
+"assets/abo/B075X3S2Z1/col11.obj",
+"assets/abo/B075X3S2Z1/col12.obj",
+"assets/abo/B075X3S2Z1/col13.obj",
+"assets/abo/B075X3S2Z1/col14.obj",
+"assets/abo/B075X3S2Z1/col15.obj",
+"assets/abo/B075X3S2Z1/col16.obj",
+"assets/abo/B075X3S2Z1/col17.obj",
+"assets/abo/B075X3S2Z1/col18.obj",
+"assets/abo/B075X3S2Z1/col19.obj",
+"assets/abo/B075X3S2Z1/col20.obj",
+"assets/abo/B075X3S2Z1/col21.obj",
+"assets/abo/B075X3S2Z1/col22.obj",
+"assets/abo/B075X3S2Z1/col23.obj"
+],
+"mass": 1.1339809250000001,
+"mass_source": "measured",
+"density": 275.1482773902373,
+"material_class": "stone",
+"material_from": "name",
+"friction": 0.55,
+"split": "train"
+},
+{
+"name": "abo_B076YFLYFR",
+"source": "abo",
+"id": "B076YFLYFR",
+"title": "AmazonBasics USB-C 3,1 10-Port Hub with Power Adapter - 65W (20V/3,25A), Black",
+"product_type": "MULTIPORT_HUB",
+"extent": [
+0.044185977429151535,
+0.14479803293943405,
+0.023093964904546738
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.011546982452273369
+],
+"rxy": 0.07455350265060975,
+"volume": 0.00016325685084773845,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B076YFLYFR/vis0.obj",
+"texture": "assets/abo/B076YFLYFR/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B076YFLYFR/col0.obj"
+],
+"mass": 0.10347575940625,
+"mass_source": "measured",
+"density": 633.8218510827255,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B076YFNTRS",
+"source": "abo",
+"id": "B076YFNTRS",
+"title": "AmazonBasics USB-A 3,1 10-Port Hub with Power Adapter - 65W (20V/3,25A), Silver",
+"product_type": "MULTIPORT_HUB",
+"extent": [
+0.044185977429151535,
+0.14479803293943405,
+0.023093964904546738
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.011546982452273369
+],
+"rxy": 0.07455350265060975,
+"volume": 0.00016325952682911396,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B076YFNTRS/vis0.obj",
+"texture": "assets/abo/B076YFNTRS/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B076YFNTRS/col0.obj"
+],
+"mass": 0.10347575940625,
+"mass_source": "measured",
+"density": 633.8114621302286,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B076YJ1XZS",
+"source": "abo",
+"id": "B076YJ1XZS",
+"title": "AmazonBasics USB-C 3.1 10-Port Hub with Power Adapter - 65W (20V/3.25A), Silver, EU",
+"product_type": "MULTIPORT_HUB",
+"extent": [
+0.044185977429151535,
+0.14479803293943405,
+0.023093964904546738
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.011546982452273369
+],
+"rxy": 0.07456143631190157,
+"volume": 0.00016325906428056396,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B076YJ1XZS/vis0.obj",
+"texture": "assets/abo/B076YJ1XZS/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B076YJ1XZS/col0.obj"
+],
+"mass": 0.10347575940625,
+"mass_source": "measured",
+"density": 633.8132578563898,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B079V7M9K4",
+"source": "abo",
+"id": "B079V7M9K4",
+"title": "Amazon Brand \u2013 Stone & Beam Farmhouse Thin Stripe Cotton Pillow, 19\", Edgar Graphite",
+"product_type": "PILLOW",
+"extent": [
+0.3870600163936615,
+0.3099838197231293,
+0.43204161524772644
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21602080762386322
+],
+"rxy": 0.22235355423874203,
+"volume": 0.02799602753913972,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B079V7M9K4/vis0.obj",
+"texture": "assets/abo/B079V7M9K4/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B079V7M9K4/col0.obj",
+"assets/abo/B079V7M9K4/col1.obj",
+"assets/abo/B079V7M9K4/col2.obj"
+],
+"mass": 0.6803885550000001,
+"mass_source": "measured",
+"density": 24.303039209715948,
+"material_class": "stone",
+"material_from": "name",
+"friction": 0.55,
+"split": "test"
+},
+{
+"name": "abo_B079V9LW6Z",
+"source": "abo",
+"id": "B079V9LW6Z",
+"title": "Amazon Brand \u2013 Rivet Modern 100% Cotton Tufted Contrast Decorative Throw Pillow, 17\" x 17\", Black White",
+"product_type": "HOME",
+"extent": [
+0.4356180429458618,
+0.15564569354057323,
+0.4379572868347168
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2189786434173584
+],
+"rxy": 0.21788453468935198,
+"volume": 0.01742569665643981,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B079V9LW6Z/vis0.obj",
+"texture": "assets/abo/B079V9LW6Z/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B079V9LW6Z/col0.obj",
+"assets/abo/B079V9LW6Z/col1.obj",
+"assets/abo/B079V9LW6Z/col2.obj"
+],
+"mass": 1.3607771100000001,
+"mass_source": "measured",
+"density": 78.09025583474241,
+"material_class": "fabric",
+"material_from": "name",
+"friction": 0.6,
+"split": "test"
+},
+{
+"name": "abo_B07B4YYC4V",
+"source": "abo",
+"id": "B07B4YYC4V",
+"title": "Rivet Modern Task Lamp, 15\"H, Matte Black & Antique Brass with Wireless Charging",
+"product_type": "LAMP",
+"extent": [
+0.16157244890928268,
+0.21761059015989304,
+0.3849067986011505
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.19245339930057526
+],
+"rxy": 0.10881183562843652,
+"volume": 0.0012203312615768477,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B4YYC4V/vis0.obj",
+"texture": "assets/abo/B07B4YYC4V/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B4YYC4V/col0.obj",
+"assets/abo/B07B4YYC4V/col1.obj",
+"assets/abo/B07B4YYC4V/col2.obj",
+"assets/abo/B07B4YYC4V/col3.obj",
+"assets/abo/B07B4YYC4V/col4.obj",
+"assets/abo/B07B4YYC4V/col5.obj",
+"assets/abo/B07B4YYC4V/col6.obj"
+],
+"mass": 1.3607771100000001,
+"mass_source": "measured",
+"density": 1115.088298436013,
+"material_class": "glass",
+"material_from": "listing",
+"friction": 0.3,
+"split": "test"
+},
+{
+"name": "abo_B07B8JXP8G",
+"source": "abo",
+"id": "B07B8JXP8G",
+"title": "Amazon Brand \u2013 Rivet Mid-Century Modern Concrete and Glass Decor Candle Holder, 8.8\"H, Grey",
+"product_type": "CANDLE_HOLDER",
+"extent": [
+0.1387743502855301,
+0.13801416754722595,
+0.22310693323612218
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.11155346661806109
+],
+"rxy": 0.06938723888915017,
+"volume": 0.001623249657971184,
+"n_coll": 24,
+"has_tex": false,
+"visuals": [
+{
+"mesh": "assets/abo/B07B8JXP8G/vis0.obj",
+"texture": null,
+"rgba": [
+1.0,
+0.0,
+1.0,
+1.0
+]
+}
+],
+"collision": [
+"assets/abo/B07B8JXP8G/col0.obj",
+"assets/abo/B07B8JXP8G/col1.obj",
+"assets/abo/B07B8JXP8G/col2.obj",
+"assets/abo/B07B8JXP8G/col3.obj",
+"assets/abo/B07B8JXP8G/col4.obj",
+"assets/abo/B07B8JXP8G/col5.obj",
+"assets/abo/B07B8JXP8G/col6.obj",
+"assets/abo/B07B8JXP8G/col7.obj",
+"assets/abo/B07B8JXP8G/col8.obj",
+"assets/abo/B07B8JXP8G/col9.obj",
+"assets/abo/B07B8JXP8G/col10.obj",
+"assets/abo/B07B8JXP8G/col11.obj",
+"assets/abo/B07B8JXP8G/col12.obj",
+"assets/abo/B07B8JXP8G/col13.obj",
+"assets/abo/B07B8JXP8G/col14.obj",
+"assets/abo/B07B8JXP8G/col15.obj",
+"assets/abo/B07B8JXP8G/col16.obj",
+"assets/abo/B07B8JXP8G/col17.obj",
+"assets/abo/B07B8JXP8G/col18.obj",
+"assets/abo/B07B8JXP8G/col19.obj",
+"assets/abo/B07B8JXP8G/col20.obj",
+"assets/abo/B07B8JXP8G/col21.obj",
+"assets/abo/B07B8JXP8G/col22.obj",
+"assets/abo/B07B8JXP8G/col23.obj"
+],
+"mass": 2.7215542200000002,
+"mass_source": "measured",
+"density": 1676.6085282294348,
+"material_class": "glass",
+"material_from": "listing",
+"friction": 0.3,
+"split": "test"
+},
+{
+"name": "abo_B07B8PXMTK",
+"source": "abo",
+"id": "B07B8PXMTK",
+"title": "Amazon Brand \u2013 Rivet Mid Century Modern Polyresin Stag Head Figurine Home Decor - 12.5 Inch, White",
+"product_type": "FIGURINE",
+"extent": [
+0.17448740452528,
+0.22396663576364517,
+0.3287588953971863
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.16437944769859314
+],
+"rxy": 0.11676302092631781,
+"volume": 0.0017695943114001105,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B8PXMTK/vis0.obj",
+"texture": "assets/abo/B07B8PXMTK/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B8PXMTK/col0.obj",
+"assets/abo/B07B8PXMTK/col1.obj",
+"assets/abo/B07B8PXMTK/col2.obj",
+"assets/abo/B07B8PXMTK/col3.obj",
+"assets/abo/B07B8PXMTK/col4.obj",
+"assets/abo/B07B8PXMTK/col5.obj",
+"assets/abo/B07B8PXMTK/col6.obj",
+"assets/abo/B07B8PXMTK/col7.obj",
+"assets/abo/B07B8PXMTK/col8.obj",
+"assets/abo/B07B8PXMTK/col9.obj",
+"assets/abo/B07B8PXMTK/col10.obj",
+"assets/abo/B07B8PXMTK/col11.obj",
+"assets/abo/B07B8PXMTK/col12.obj",
+"assets/abo/B07B8PXMTK/col13.obj",
+"assets/abo/B07B8PXMTK/col14.obj",
+"assets/abo/B07B8PXMTK/col15.obj",
+"assets/abo/B07B8PXMTK/col16.obj",
+"assets/abo/B07B8PXMTK/col17.obj",
+"assets/abo/B07B8PXMTK/col18.obj",
+"assets/abo/B07B8PXMTK/col19.obj",
+"assets/abo/B07B8PXMTK/col20.obj"
+],
+"mass": 0.861825503,
+"mass_source": "measured",
+"density": 487.018689791176,
+"material_class": "plastic",
+"material_from": "listing",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B07FFSKHK4",
+"source": "abo",
+"id": "B07FFSKHK4",
+"title": "AmazonBasics Soap Pump - Foaming, Black",
+"product_type": "PUMP_DISPENSER",
+"extent": [
+0.10200001859664917,
+0.10399999284744263,
+0.15199998188018798
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07599999094009399
+],
+"rxy": 0.052000456323157355,
+"volume": 0.0008527190763737306,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07FFSKHK4/vis0.obj",
+"texture": "assets/abo/B07FFSKHK4/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07FFSKHK4/col0.obj",
+"assets/abo/B07FFSKHK4/col1.obj",
+"assets/abo/B07FFSKHK4/col2.obj"
+],
+"mass": 0.19050879540000001,
+"mass_source": "measured",
+"density": 223.4133147462314,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "test"
+},
+{
+"name": "abo_B07HPMBN4B",
+"source": "abo",
+"id": "B07HPMBN4B",
+"title": "AmazonBasics Wooden Birdhouse",
+"product_type": "OUTDOOR_LIVING",
+"extent": [
+0.1487915962934494,
+0.17105164378881454,
+0.3000745177268982
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1500372588634491
+],
+"rxy": 0.11268447865357446,
+"volume": 0.003234516806085073,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HPMBN4B/vis0.obj",
+"texture": "assets/abo/B07HPMBN4B/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HPMBN4B/col0.obj",
+"assets/abo/B07HPMBN4B/col1.obj",
+"assets/abo/B07HPMBN4B/col2.obj",
+"assets/abo/B07HPMBN4B/col3.obj",
+"assets/abo/B07HPMBN4B/col4.obj",
+"assets/abo/B07HPMBN4B/col5.obj",
+"assets/abo/B07HPMBN4B/col6.obj",
+"assets/abo/B07HPMBN4B/col7.obj",
+"assets/abo/B07HPMBN4B/col8.obj",
+"assets/abo/B07HPMBN4B/col9.obj",
+"assets/abo/B07HPMBN4B/col10.obj",
+"assets/abo/B07HPMBN4B/col11.obj",
+"assets/abo/B07HPMBN4B/col12.obj",
+"assets/abo/B07HPMBN4B/col13.obj",
+"assets/abo/B07HPMBN4B/col14.obj",
+"assets/abo/B07HPMBN4B/col15.obj",
+"assets/abo/B07HPMBN4B/col16.obj",
+"assets/abo/B07HPMBN4B/col17.obj",
+"assets/abo/B07HPMBN4B/col18.obj",
+"assets/abo/B07HPMBN4B/col19.obj",
+"assets/abo/B07HPMBN4B/col20.obj",
+"assets/abo/B07HPMBN4B/col21.obj",
+"assets/abo/B07HPMBN4B/col22.obj",
+"assets/abo/B07HPMBN4B/col23.obj"
+],
+"mass": 0.8845051215,
+"mass_source": "measured",
+"density": 273.45819314835126,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "test"
+},
+{
+"name": "abo_B07HPQ358H",
+"source": "abo",
+"id": "B07HPQ358H",
+"title": "AmazonBasics Bat Shelter",
+"product_type": "OUTDOOR_LIVING",
+"extent": [
+0.3009924739599228,
+0.12284733355045319,
+0.4069769084453583
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.20348845422267914
+],
+"rxy": 0.1620194809720899,
+"volume": 0.006166035932684818,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07HPQ358H/vis0.obj",
+"texture": "assets/abo/B07HPQ358H/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07HPQ358H/col0.obj",
+"assets/abo/B07HPQ358H/col1.obj",
+"assets/abo/B07HPQ358H/col2.obj",
+"assets/abo/B07HPQ358H/col3.obj",
+"assets/abo/B07HPQ358H/col4.obj",
+"assets/abo/B07HPQ358H/col5.obj",
+"assets/abo/B07HPQ358H/col6.obj",
+"assets/abo/B07HPQ358H/col7.obj",
+"assets/abo/B07HPQ358H/col8.obj",
+"assets/abo/B07HPQ358H/col9.obj",
+"assets/abo/B07HPQ358H/col10.obj",
+"assets/abo/B07HPQ358H/col11.obj"
+],
+"mass": 1.496854821,
+"mass_source": "measured",
+"density": 242.75804379690646,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train"
+},
+{
+"name": "abo_B07JJ9FB4G",
+"source": "abo",
+"id": "B07JJ9FB4G",
+"title": "Marca Amazon -\u00a0Movian Vardar - Taburete, amarillo mostaza",
+"product_type": "CHAIR",
+"extent": [
+0.3497579933120957,
+0.3497579933120957,
+0.43992805480957
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.219964027404785
+],
+"rxy": 0.24114602459892567,
+"volume": 0.008292508826404841,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07JJ9FB4G/vis0.obj",
+"texture": "assets/abo/B07JJ9FB4G/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07JJ9FB4G/col0.obj",
+"assets/abo/B07JJ9FB4G/col1.obj",
+"assets/abo/B07JJ9FB4G/col2.obj",
+"assets/abo/B07JJ9FB4G/col3.obj",
+"assets/abo/B07JJ9FB4G/col4.obj",
+"assets/abo/B07JJ9FB4G/col5.obj"
+],
+"mass": 3.499999997064933,
+"mass_source": "measured",
+"density": 422.067684259835,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "train"
+},
+{
+"name": "abo_B07JK89F5M",
+"source": "abo",
+"id": "B07JK89F5M",
+"title": "Marca Amazon -\u00a0Movian Elbe - Taburete, gris oscuro",
+"product_type": "CHAIR",
+"extent": [
+0.3497578410373382,
+0.349757880369966,
+0.43992798209405004
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21996399104702502
+],
+"rxy": 0.1749096276737052,
+"volume": 0.0074846487851603985,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07JK89F5M/vis0.obj",
+"texture": "assets/abo/B07JK89F5M/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07JK89F5M/col0.obj",
+"assets/abo/B07JK89F5M/col1.obj",
+"assets/abo/B07JK89F5M/col2.obj",
+"assets/abo/B07JK89F5M/col3.obj",
+"assets/abo/B07JK89F5M/col4.obj"
+],
+"mass": 3.499999997064933,
+"mass_source": "measured",
+"density": 467.6238120891236,
+"material_class": "metal",
+"material_from": "listing",
+"friction": 0.3,
+"split": "train"
+},
+{
+"name": "abo_B07JXZRQHL",
+"source": "abo",
+"id": "B07JXZRQHL",
+"title": "Amazon Brand \u2013 Stone & Beam Rustic Faux Wood Finish Lantern with Bulb, 14\"H",
+"product_type": "HOME_LIGHTING_AND_LAMPS",
+"extent": [
+0.1572664976119995,
+0.1613180786371231,
+0.33056873083114624
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.16528436541557312
+],
+"rxy": 0.08067384738224141,
+"volume": 0.004847817643663659,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07JXZRQHL/vis0.obj",
+"texture": "assets/abo/B07JXZRQHL/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07JXZRQHL/col0.obj",
+"assets/abo/B07JXZRQHL/col1.obj",
+"assets/abo/B07JXZRQHL/col2.obj",
+"assets/abo/B07JXZRQHL/col3.obj",
+"assets/abo/B07JXZRQHL/col4.obj",
+"assets/abo/B07JXZRQHL/col5.obj"
+],
+"mass": 0.45359237,
+"mass_source": "measured",
+"density": 93.56630206436664,
+"material_class": "stone",
+"material_from": "name",
+"friction": 0.55,
+"split": "train"
+},
+{
+"name": "abo_B07QBMQH5B",
+"source": "abo",
+"id": "B07QBMQH5B",
+"title": "Amazon Brand \u2013 Rivet Asher Modern Storage Ottoman, 15.75\"W, Fabric, Pink",
+"product_type": "OTTOMAN",
+"extent": [
+0.39999921285197665,
+0.39999922496363854,
+0.4063999839305796
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2031999919652898
+],
+"rxy": 0.20024860561424884,
+"volume": 0.05133076232347026,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07QBMQH5B/vis0.obj",
+"texture": "assets/abo/B07QBMQH5B/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07QBMQH5B/col0.obj"
+],
+"mass": 4.21995669816644,
+"mass_source": "measured",
+"density": 82.21106617457978,
+"material_class": "fabric",
+"material_from": "name",
+"friction": 0.6,
+"split": "train"
+},
+{
+"name": "abo_B07QC8C7Y4",
+"source": "abo",
+"id": "B07QC8C7Y4",
+"title": "Amazon Brand \u2013 Stone & Beam Textured Modern Vase, 12.4\"H, White",
+"product_type": "VASE",
+"extent": [
+0.20204877853393555,
+0.20204873383045197,
+0.3353748619556427
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.16768743097782135
+],
+"rxy": 0.10102440122566422,
+"volume": 0.003827061315723388,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07QC8C7Y4/vis0.obj",
+"texture": "assets/abo/B07QC8C7Y4/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07QC8C7Y4/col0.obj",
+"assets/abo/B07QC8C7Y4/col1.obj",
+"assets/abo/B07QC8C7Y4/col2.obj",
+"assets/abo/B07QC8C7Y4/col3.obj",
+"assets/abo/B07QC8C7Y4/col4.obj",
+"assets/abo/B07QC8C7Y4/col5.obj",
+"assets/abo/B07QC8C7Y4/col6.obj",
+"assets/abo/B07QC8C7Y4/col7.obj",
+"assets/abo/B07QC8C7Y4/col8.obj",
+"assets/abo/B07QC8C7Y4/col9.obj",
+"assets/abo/B07QC8C7Y4/col10.obj",
+"assets/abo/B07QC8C7Y4/col11.obj",
+"assets/abo/B07QC8C7Y4/col12.obj",
+"assets/abo/B07QC8C7Y4/col13.obj",
+"assets/abo/B07QC8C7Y4/col14.obj",
+"assets/abo/B07QC8C7Y4/col15.obj",
+"assets/abo/B07QC8C7Y4/col16.obj",
+"assets/abo/B07QC8C7Y4/col17.obj",
+"assets/abo/B07QC8C7Y4/col18.obj",
+"assets/abo/B07QC8C7Y4/col19.obj",
+"assets/abo/B07QC8C7Y4/col20.obj",
+"assets/abo/B07QC8C7Y4/col21.obj",
+"assets/abo/B07QC8C7Y4/col22.obj",
+"assets/abo/B07QC8C7Y4/col23.obj"
+],
+"mass": 2.540117272,
+"mass_source": "measured",
+"density": 663.7252613549697,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "train"
+},
+{
+"name": "abo_B0831P1J17",
+"source": "abo",
+"id": "B0831P1J17",
+"title": "Amazon Brand \u2013 Rivet Terrazzo Planter with Wood Stand, 16.5\"H, Black",
+"product_type": "PLANTER",
+"extent": [
+0.35982856154441833,
+0.3598391115665436,
+0.4192553758621216
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2096276879310608
+],
+"rxy": 0.19384747332489222,
+"volume": 0.011159688322049754,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0831P1J17/vis0.obj",
+"texture": "assets/abo/B0831P1J17/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0831P1J17/col0.obj",
+"assets/abo/B0831P1J17/col1.obj",
+"assets/abo/B0831P1J17/col2.obj",
+"assets/abo/B0831P1J17/col3.obj",
+"assets/abo/B0831P1J17/col4.obj",
+"assets/abo/B0831P1J17/col5.obj",
+"assets/abo/B0831P1J17/col6.obj",
+"assets/abo/B0831P1J17/col7.obj",
+"assets/abo/B0831P1J17/col8.obj",
+"assets/abo/B0831P1J17/col9.obj",
+"assets/abo/B0831P1J17/col10.obj",
+"assets/abo/B0831P1J17/col11.obj",
+"assets/abo/B0831P1J17/col12.obj",
+"assets/abo/B0831P1J17/col13.obj",
+"assets/abo/B0831P1J17/col14.obj",
+"assets/abo/B0831P1J17/col15.obj",
+"assets/abo/B0831P1J17/col16.obj",
+"assets/abo/B0831P1J17/col17.obj",
+"assets/abo/B0831P1J17/col18.obj",
+"assets/abo/B0831P1J17/col19.obj",
+"assets/abo/B0831P1J17/col20.obj",
+"assets/abo/B0831P1J17/col21.obj",
+"assets/abo/B0831P1J17/col22.obj",
+"assets/abo/B0831P1J17/col23.obj"
+],
+"mass": 8.1329111941,
+"mass_source": "measured",
+"density": 728.7758366898718,
+"material_class": "wood",
+"material_from": "name",
+"friction": 0.45,
+"split": "train"
+},
+{
+"name": "abo_B083YF78RY",
+"source": "abo",
+"id": "B083YF78RY",
+"title": "Amazon Brand \u2013 Stone & Beam Small Floral-Embossed Planter, 4.3\"H, Seafoam Green",
+"product_type": "PLANTER",
+"extent": [
+0.12383435294032097,
+0.123834278434515,
+0.10882850736379623
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05441425368189812
+],
+"rxy": 0.06192084104481656,
+"volume": 0.0002453734182074084,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B083YF78RY/vis0.obj",
+"texture": "assets/abo/B083YF78RY/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B083YF78RY/col0.obj",
+"assets/abo/B083YF78RY/col1.obj",
+"assets/abo/B083YF78RY/col2.obj",
+"assets/abo/B083YF78RY/col3.obj",
+"assets/abo/B083YF78RY/col4.obj",
+"assets/abo/B083YF78RY/col5.obj",
+"assets/abo/B083YF78RY/col6.obj",
+"assets/abo/B083YF78RY/col7.obj",
+"assets/abo/B083YF78RY/col8.obj",
+"assets/abo/B083YF78RY/col9.obj",
+"assets/abo/B083YF78RY/col10.obj",
+"assets/abo/B083YF78RY/col11.obj",
+"assets/abo/B083YF78RY/col12.obj",
+"assets/abo/B083YF78RY/col13.obj",
+"assets/abo/B083YF78RY/col14.obj",
+"assets/abo/B083YF78RY/col15.obj",
+"assets/abo/B083YF78RY/col16.obj",
+"assets/abo/B083YF78RY/col17.obj",
+"assets/abo/B083YF78RY/col18.obj",
+"assets/abo/B083YF78RY/col19.obj",
+"assets/abo/B083YF78RY/col20.obj",
+"assets/abo/B083YF78RY/col21.obj",
+"assets/abo/B083YF78RY/col22.obj",
+"assets/abo/B083YF78RY/col23.obj"
+],
+"mass": 0.5352389966,
+"mass_source": "measured",
+"density": 2181.3242873259196,
+"material_class": "ceramic",
+"material_from": "listing",
+"friction": 0.4,
+"split": "test"
+},
+{
+"name": "abo_B0842H6Q9W",
+"source": "abo",
+"id": "B0842H6Q9W",
+"title": "Amazon Brand \u2013 Rivet Mid-Century Ceramic Planter with Stand, 14\"H, White",
+"product_type": "HOME",
+"extent": [
+0.2387004718184471,
+0.23869319260120392,
+0.3556991517543793
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.17784957587718964
+],
+"rxy": 0.13753603228280137,
+"volume": 0.0036510903494336635,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0842H6Q9W/vis0.obj",
+"texture": "assets/abo/B0842H6Q9W/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0842H6Q9W/col0.obj",
+"assets/abo/B0842H6Q9W/col1.obj",
+"assets/abo/B0842H6Q9W/col2.obj",
+"assets/abo/B0842H6Q9W/col3.obj",
+"assets/abo/B0842H6Q9W/col4.obj",
+"assets/abo/B0842H6Q9W/col5.obj",
+"assets/abo/B0842H6Q9W/col6.obj",
+"assets/abo/B0842H6Q9W/col7.obj",
+"assets/abo/B0842H6Q9W/col8.obj",
+"assets/abo/B0842H6Q9W/col9.obj",
+"assets/abo/B0842H6Q9W/col10.obj",
+"assets/abo/B0842H6Q9W/col11.obj",
+"assets/abo/B0842H6Q9W/col12.obj",
+"assets/abo/B0842H6Q9W/col13.obj",
+"assets/abo/B0842H6Q9W/col14.obj",
+"assets/abo/B0842H6Q9W/col15.obj",
+"assets/abo/B0842H6Q9W/col16.obj",
+"assets/abo/B0842H6Q9W/col17.obj",
+"assets/abo/B0842H6Q9W/col18.obj",
+"assets/abo/B0842H6Q9W/col19.obj",
+"assets/abo/B0842H6Q9W/col20.obj"
+],
+"mass": 4.1140827959,
+"mass_source": "measured",
+"density": 1126.8093643692364,
+"material_class": "metal",
+"material_from": "listing",
+"friction": 0.3,
+"split": "test"
+}
+]

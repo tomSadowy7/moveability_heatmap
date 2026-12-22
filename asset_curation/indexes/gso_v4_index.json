@@ -1,0 +1,3115 @@
+[
+{
+"name": "gso_ASICS_GELResolution_5_Flash_YellowBlackSilver",
+"source": "gso",
+"id": "ASICS_GELResolution_5_Flash_YellowBlackSilver",
+"title": "ASICS GELResolution 5 Flash YellowBlackSilver",
+"category": "shoe",
+"extent": [
+0.112851,
+0.2993,
+0.11434899999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.057174499999999996
+],
+"rxy": 0.15057358205624918,
+"volume": 0.0017327350219181524,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/vis0.obj",
+"texture": "assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col0.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col1.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col2.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col3.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col4.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col5.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col6.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col7.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col8.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col9.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col10.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col11.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col12.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col13.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col14.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col15.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col16.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col17.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col18.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col19.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col20.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col21.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col22.obj",
+"assets/gso_v4/ASICS_GELResolution_5_Flash_YellowBlackSilver/col23.obj"
+],
+"mass": 0.414,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.tennisnuts.com/asics-mens-gel-resolution-5-tennis-1050588.html",
+"mass_quote": "Average weight: 414g per shoe, medium arch.",
+"density": 238.92862714905968,
+"split": "train"
+},
+{
+"name": "gso_BABY_CAR",
+"source": "gso",
+"id": "BABY_CAR",
+"title": "BABY CAR",
+"category": "toy",
+"extent": [
+0.084763,
+0.096854,
+0.072628
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.036314
+],
+"rxy": 0.0524232803842911,
+"volume": 0.00021253311048802497,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/BABY_CAR/vis0.obj",
+"texture": "assets/gso_v4/BABY_CAR/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/BABY_CAR/col0.obj",
+"assets/gso_v4/BABY_CAR/col1.obj",
+"assets/gso_v4/BABY_CAR/col2.obj",
+"assets/gso_v4/BABY_CAR/col3.obj",
+"assets/gso_v4/BABY_CAR/col4.obj",
+"assets/gso_v4/BABY_CAR/col5.obj",
+"assets/gso_v4/BABY_CAR/col6.obj",
+"assets/gso_v4/BABY_CAR/col7.obj",
+"assets/gso_v4/BABY_CAR/col8.obj",
+"assets/gso_v4/BABY_CAR/col9.obj",
+"assets/gso_v4/BABY_CAR/col10.obj",
+"assets/gso_v4/BABY_CAR/col11.obj",
+"assets/gso_v4/BABY_CAR/col12.obj",
+"assets/gso_v4/BABY_CAR/col13.obj",
+"assets/gso_v4/BABY_CAR/col14.obj",
+"assets/gso_v4/BABY_CAR/col15.obj",
+"assets/gso_v4/BABY_CAR/col16.obj",
+"assets/gso_v4/BABY_CAR/col17.obj",
+"assets/gso_v4/BABY_CAR/col18.obj",
+"assets/gso_v4/BABY_CAR/col19.obj",
+"assets/gso_v4/BABY_CAR/col20.obj",
+"assets/gso_v4/BABY_CAR/col21.obj",
+"assets/gso_v4/BABY_CAR/col22.obj",
+"assets/gso_v4/BABY_CAR/col23.obj"
+],
+"mass": 0.1406,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.target.com/p/plantoys-baby-car/-/A-88079295",
+"mass_quote": "Weight: .31 pounds",
+"density": 661.5439809691301,
+"split": "test"
+},
+{
+"name": "gso_BUNNY_RACER",
+"source": "gso",
+"id": "BUNNY_RACER",
+"title": "BUNNY RACER",
+"category": "toy",
+"extent": [
+0.091628,
+0.088011,
+0.11154800000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.055774000000000004
+],
+"rxy": 0.05791476889576613,
+"volume": 0.00025091551487224845,
+"n_coll": 17,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/BUNNY_RACER/vis0.obj",
+"texture": "assets/gso_v4/BUNNY_RACER/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/BUNNY_RACER/col0.obj",
+"assets/gso_v4/BUNNY_RACER/col1.obj",
+"assets/gso_v4/BUNNY_RACER/col2.obj",
+"assets/gso_v4/BUNNY_RACER/col3.obj",
+"assets/gso_v4/BUNNY_RACER/col4.obj",
+"assets/gso_v4/BUNNY_RACER/col5.obj",
+"assets/gso_v4/BUNNY_RACER/col6.obj",
+"assets/gso_v4/BUNNY_RACER/col7.obj",
+"assets/gso_v4/BUNNY_RACER/col8.obj",
+"assets/gso_v4/BUNNY_RACER/col9.obj",
+"assets/gso_v4/BUNNY_RACER/col10.obj",
+"assets/gso_v4/BUNNY_RACER/col11.obj",
+"assets/gso_v4/BUNNY_RACER/col12.obj",
+"assets/gso_v4/BUNNY_RACER/col13.obj",
+"assets/gso_v4/BUNNY_RACER/col14.obj",
+"assets/gso_v4/BUNNY_RACER/col15.obj",
+"assets/gso_v4/BUNNY_RACER/col16.obj"
+],
+"mass": 0.23,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://birdinhand.com/collections/all/products/bunny-racer",
+"mass_quote": "Item Weight 0.23 kg 0.496 lbs",
+"density": 916.6431980784552,
+"split": "train"
+},
+{
+"name": "gso_Beetle_Adventure_Racing_Nintendo_64",
+"source": "gso",
+"id": "Beetle_Adventure_Racing_Nintendo_64",
+"title": "Beetle Adventure Racing Nintendo 64",
+"category": "boxed_game_or_lego",
+"extent": [
+0.116505,
+0.023815,
+0.077547
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0387735
+],
+"rxy": 0.05834946791959632,
+"volume": 0.00015750711758450543,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Beetle_Adventure_Racing_Nintendo_64/vis0.obj",
+"texture": "assets/gso_v4/Beetle_Adventure_Racing_Nintendo_64/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Beetle_Adventure_Racing_Nintendo_64/col0.obj",
+"assets/gso_v4/Beetle_Adventure_Racing_Nintendo_64/col1.obj",
+"assets/gso_v4/Beetle_Adventure_Racing_Nintendo_64/col2.obj",
+"assets/gso_v4/Beetle_Adventure_Racing_Nintendo_64/col3.obj"
+],
+"mass": 0.091,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.gamestop.com/products/beetle-adventure-racing---nintendo-64/944004.html",
+"mass_quote": "\"Product Weight\" 0.2 lbs",
+"density": 577.7516685947659,
+"split": "train"
+},
+{
+"name": "gso_BlackBlack_Nintendo_3DSXL",
+"source": "gso",
+"id": "BlackBlack_Nintendo_3DSXL",
+"title": "BlackBlack Nintendo 3DSXL",
+"category": "electronics",
+"extent": [
+0.15554,
+0.136793,
+0.09052299999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.045261499999999996
+],
+"rxy": 0.09919621089663658,
+"volume": 0.00031630926106057786,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/BlackBlack_Nintendo_3DSXL/vis0.obj",
+"texture": "assets/gso_v4/BlackBlack_Nintendo_3DSXL/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col0.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col1.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col2.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col3.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col4.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col5.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col6.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col7.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col8.obj",
+"assets/gso_v4/BlackBlack_Nintendo_3DSXL/col9.obj"
+],
+"mass": 0.336,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://godisageek.com/2012/07/nintendo-3ds-xl-review/",
+"mass_quote": "XL is 336g",
+"density": 1062.251541018431,
+"split": "train"
+},
+{
+"name": "gso_Black_and_Decker_TR3500SD_2Slice_Toaster",
+"source": "gso",
+"id": "Black_and_Decker_TR3500SD_2Slice_Toaster",
+"title": "Black and Decker TR3500SD 2Slice Toaster",
+"category": "kitchenware",
+"extent": [
+0.16778500000000002,
+0.295277,
+0.190719
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0953595
+],
+"rxy": 0.1488030969519788,
+"volume": 0.0060173045771971445,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/vis0.obj",
+"texture": "assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col0.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col1.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col2.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col3.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col4.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col5.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col6.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col7.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col8.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col9.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col10.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col11.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col12.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col13.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col14.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col15.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col16.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col17.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col18.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col19.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col20.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col21.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col22.obj",
+"assets/gso_v4/Black_and_Decker_TR3500SD_2Slice_Toaster/col23.obj"
+],
+"mass": 1.361,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://device.report/black-decker/tr3500sd",
+"mass_quote": "item weight 3 Pounds",
+"density": 226.18100555480817,
+"split": "train"
+},
+{
+"name": "gso_BlueBlack_Nintendo_3DSXL",
+"source": "gso",
+"id": "BlueBlack_Nintendo_3DSXL",
+"title": "BlueBlack Nintendo 3DSXL",
+"category": "electronics",
+"extent": [
+0.156599,
+0.133662,
+0.092655
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0463275
+],
+"rxy": 0.09870560674171452,
+"volume": 0.000325144480886779,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/BlueBlack_Nintendo_3DSXL/vis0.obj",
+"texture": "assets/gso_v4/BlueBlack_Nintendo_3DSXL/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/BlueBlack_Nintendo_3DSXL/col0.obj",
+"assets/gso_v4/BlueBlack_Nintendo_3DSXL/col1.obj",
+"assets/gso_v4/BlueBlack_Nintendo_3DSXL/col2.obj",
+"assets/gso_v4/BlueBlack_Nintendo_3DSXL/col3.obj",
+"assets/gso_v4/BlueBlack_Nintendo_3DSXL/col4.obj",
+"assets/gso_v4/BlueBlack_Nintendo_3DSXL/col5.obj"
+],
+"mass": 0.336,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.bhphotovideo.com/c/product/1070666-REG/jjc_cr_40_40cm_threaded_cable_release.html",
+"mass_quote": "11.8 oz / 336.0 g (including battery pack, stylus, & SD card)",
+"density": 1033.3867549700194,
+"split": "train"
+},
+{
+"name": "gso_Brother_Ink_Cartridge_Magenta_LC75M",
+"source": "gso",
+"id": "Brother_Ink_Cartridge_Magenta_LC75M",
+"title": "Brother Ink Cartridge Magenta LC75M",
+"category": "office_supplies",
+"extent": [
+0.087812,
+0.030879999999999998,
+0.14715899999999998
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07357949999999999
+],
+"rxy": 0.04566447259084463,
+"volume": 0.0002817115384780637,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Brother_Ink_Cartridge_Magenta_LC75M/vis0.obj",
+"texture": "assets/gso_v4/Brother_Ink_Cartridge_Magenta_LC75M/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Brother_Ink_Cartridge_Magenta_LC75M/col0.obj",
+"assets/gso_v4/Brother_Ink_Cartridge_Magenta_LC75M/col1.obj"
+],
+"mass": 0.0544,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.barcodesinc.com/brother/part-lc75m.htm",
+"mass_quote": "Weight (Approximate): 1.92 oz",
+"density": 193.10533141061245,
+"split": "train"
+},
+{
+"name": "gso_Brother_Printing_Cartridge_PC501",
+"source": "gso",
+"id": "Brother_Printing_Cartridge_PC501",
+"title": "Brother Printing Cartridge PC501",
+"category": "office_supplies",
+"extent": [
+0.25587499999999996,
+0.056573,
+0.12028499999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.060142499999999995
+],
+"rxy": 0.12992509489894555,
+"volume": 0.001635844586655932,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Brother_Printing_Cartridge_PC501/vis0.obj",
+"texture": "assets/gso_v4/Brother_Printing_Cartridge_PC501/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Brother_Printing_Cartridge_PC501/col0.obj"
+],
+"mass": 0.272,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://hdsupplysolutions.com/p/brother-pc-501-thermal-transfer-print-cartridge-150-page-yield-black-p364872",
+"mass_quote": "product weight of 0.600 lb",
+"density": 166.2749641492746,
+"split": "train"
+},
+{
+"name": "gso_Crayola_Bonus_64_Crayons",
+"source": "gso",
+"id": "Crayola_Bonus_64_Crayons",
+"title": "Crayola Bonus 64 Crayons",
+"category": "office_supplies",
+"extent": [
+0.147247,
+0.042921,
+0.127041
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0635205
+],
+"rxy": 0.07553664782408602,
+"volume": 0.00074892582116764,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Crayola_Bonus_64_Crayons/vis0.obj",
+"texture": "assets/gso_v4/Crayola_Bonus_64_Crayons/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Crayola_Bonus_64_Crayons/col0.obj"
+],
+"mass": 0.381,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.kroger.com/p/crayola-crayons/0007166206448",
+"mass_quote": "0.84 lb",
+"density": 508.7286206876779,
+"split": "train"
+},
+{
+"name": "gso_Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs",
+"source": "gso",
+"id": "Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs",
+"title": "Crayola Model Magic Modeling Material Single Packs 6 pack 05 oz packs",
+"category": "toy",
+"extent": [
+0.12498599999999999,
+0.051776,
+0.217536
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.108768
+],
+"rxy": 0.06625429668330952,
+"volume": 0.0011259600879745151,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs/vis0.obj",
+"texture": "assets/gso_v4/Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs/col0.obj",
+"assets/gso_v4/Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs/col1.obj"
+],
+"mass": 0.085,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://static-assets-reg.cvshealth.com/shop/crayola-modeling-material-6-single-packs-prodid-195016",
+"mass_quote": "3.00 OZ, 0.1 lbs",
+"density": 75.49113055410885,
+"split": "train"
+},
+{
+"name": "gso_DANCING_ALLIGATOR_zoWBjc0jbTs",
+"source": "gso",
+"id": "DANCING_ALLIGATOR_zoWBjc0jbTs",
+"title": "DANCING ALLIGATOR",
+"category": "toy",
+"extent": [
+0.095569,
+0.322298,
+0.08744500000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.043722500000000004
+],
+"rxy": 0.16130693001619614,
+"volume": 0.0009010632395811758,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/vis0.obj",
+"texture": "assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col0.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col1.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col2.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col3.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col4.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col5.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col6.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col7.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col8.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col9.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col10.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col11.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col12.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col13.obj",
+"assets/gso_v4/DANCING_ALLIGATOR_zoWBjc0jbTs/col14.obj"
+],
+"mass": 0.495,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.littleconcepts.co.uk/products/dancing-alligator",
+"mass_quote": "Weight: 495 grams",
+"density": 549.3510091811996,
+"split": "train"
+},
+{
+"name": "gso_Epson_273XL_Ink_Cartridge_Magenta",
+"source": "gso",
+"id": "Epson_273XL_Ink_Cartridge_Magenta",
+"title": "Epson 273XL Ink Cartridge Magenta",
+"category": "office_supplies",
+"extent": [
+0.075916,
+0.029731,
+0.160327
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0801635
+],
+"rxy": 0.03980774703810805,
+"volume": 0.0002471869128526465,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Epson_273XL_Ink_Cartridge_Magenta/vis0.obj",
+"texture": "assets/gso_v4/Epson_273XL_Ink_Cartridge_Magenta/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Epson_273XL_Ink_Cartridge_Magenta/col0.obj",
+"assets/gso_v4/Epson_273XL_Ink_Cartridge_Magenta/col1.obj"
+],
+"mass": 0.043,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://officeworks.com.au/shop/officeworks/p/epson-273xl-high-capacity-ink-cartridge-magenta-ept275392",
+"mass_quote": "Product Weight (kg) 0.043 kg",
+"density": 173.9574296380053,
+"split": "train"
+},
+{
+"name": "gso_Epson_Ink_Cartridge_Black_200",
+"source": "gso",
+"id": "Epson_Ink_Cartridge_Black_200",
+"title": "Epson Ink Cartridge Black 200",
+"category": "office_supplies",
+"extent": [
+0.11358599999999999,
+0.024879,
+0.11465800000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.057329000000000005
+],
+"rxy": 0.05729536813085331,
+"volume": 0.0002151693555329866,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Epson_Ink_Cartridge_Black_200/vis0.obj",
+"texture": "assets/gso_v4/Epson_Ink_Cartridge_Black_200/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Epson_Ink_Cartridge_Black_200/col0.obj",
+"assets/gso_v4/Epson_Ink_Cartridge_Black_200/col1.obj"
+],
+"mass": 0.034,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.officeworks.com.au/shop/officeworks/p/-EPST200192",
+"mass_quote": "Product Weight (kg) 0.034 kg (from search summary; page fetch returned 403, not verified)",
+"density": 158.0150663916806,
+"split": "train"
+},
+{
+"name": "gso_Firefly_Clue_Board_Game",
+"source": "gso",
+"id": "Firefly_Clue_Board_Game",
+"title": "Firefly Clue Board Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.404104,
+0.069921,
+0.27376700000000004
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.13688350000000002
+],
+"rxy": 0.20395383952073567,
+"volume": 0.007377303988928744,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Firefly_Clue_Board_Game/vis0.obj",
+"texture": "assets/gso_v4/Firefly_Clue_Board_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Firefly_Clue_Board_Game/col0.obj"
+],
+"mass": 0.9525,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.entertainmentearth.com/product/firefly-clue/uscl006398",
+"mass_quote": "Weight: 2.10 lb",
+"density": 129.11220703788734,
+"split": "train"
+},
+{
+"name": "gso_Fujifilm_instax_SHARE_SP1_10_photos",
+"source": "gso",
+"id": "Fujifilm_instax_SHARE_SP1_10_photos",
+"title": "Fujifilm instax SHARE SP1 10 photos",
+"category": "electronics",
+"extent": [
+0.102943,
+0.042967,
+0.123733
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0618665
+],
+"rxy": 0.05147240068716438,
+"volume": 0.0004745759666620033,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Fujifilm_instax_SHARE_SP1_10_photos/vis0.obj",
+"texture": "assets/gso_v4/Fujifilm_instax_SHARE_SP1_10_photos/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Fujifilm_instax_SHARE_SP1_10_photos/col0.obj",
+"assets/gso_v4/Fujifilm_instax_SHARE_SP1_10_photos/col1.obj",
+"assets/gso_v4/Fujifilm_instax_SHARE_SP1_10_photos/col2.obj"
+],
+"mass": 0.253,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.freestylephoto.com/16416251-Fujifilm-Instax-SHARE-SP-1-Wireless-Smartphone-Printer",
+"mass_quote": "253 g (about 8.9 oz) without battery and film pack",
+"density": 533.1074849396842,
+"split": "train"
+},
+{
+"name": "gso_GoPro_HERO3_Composite_Cable",
+"source": "gso",
+"id": "GoPro_HERO3_Composite_Cable",
+"title": "GoPro HERO3 Composite Cable",
+"category": "electronics",
+"extent": [
+0.098623,
+0.047896999999999995,
+0.024819
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0124095
+],
+"rxy": 0.051799780409766225,
+"volume": 2.3076711421641646e-05,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/GoPro_HERO3_Composite_Cable/vis0.obj",
+"texture": "assets/gso_v4/GoPro_HERO3_Composite_Cable/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col0.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col1.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col2.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col3.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col4.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col5.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col6.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col7.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col8.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col9.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col10.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col11.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col12.obj",
+"assets/gso_v4/GoPro_HERO3_Composite_Cable/col13.obj"
+],
+"mass": 0.039,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.bhphotovideo.com/c/product/895520-REG/GoPro_acmps_301_Composite_Cable_For_Hero3.html",
+"mass_quote": "1.38 oz (39 g)",
+"density": 1690.0155003639418,
+"split": "train"
+},
+{
+"name": "gso_Google_Cardboard_Original_package",
+"source": "gso",
+"id": "Google_Cardboard_Original_package",
+"title": "Google Cardboard Original package",
+"category": "electronics",
+"extent": [
+0.214329,
+0.175203,
+0.022799
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0113995
+],
+"rxy": 0.1365797192503338,
+"volume": 0.0007390313709844532,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Google_Cardboard_Original_package/vis0.obj",
+"texture": "assets/gso_v4/Google_Cardboard_Original_package/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Google_Cardboard_Original_package/col0.obj",
+"assets/gso_v4/Google_Cardboard_Original_package/col1.obj",
+"assets/gso_v4/Google_Cardboard_Original_package/col2.obj",
+"assets/gso_v4/Google_Cardboard_Original_package/col3.obj",
+"assets/gso_v4/Google_Cardboard_Original_package/col4.obj",
+"assets/gso_v4/Google_Cardboard_Original_package/col5.obj",
+"assets/gso_v4/Google_Cardboard_Original_package/col6.obj"
+],
+"mass": 0.096,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.sogi.com.tw/products/google_cardboard/12179",
+"mass_quote": "\u6a5f\u8eab\u91cd\u91cf 96 g",
+"density": 129.89976308058448,
+"split": "train"
+},
+{
+"name": "gso_HP_Card_Invitation_Kit",
+"source": "gso",
+"id": "HP_Card_Invitation_Kit",
+"title": "HP Card Invitation Kit",
+"category": "office_supplies",
+"extent": [
+0.153154,
+0.040445,
+0.196452
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.098226
+],
+"rxy": 0.07871197162598585,
+"volume": 0.0010943469198069382,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/HP_Card_Invitation_Kit/vis0.obj",
+"texture": "assets/gso_v4/HP_Card_Invitation_Kit/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/HP_Card_Invitation_Kit/col0.obj"
+],
+"mass": 0.372,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.ontimesupplies.com/hewk6b84a-card-and-invitation-kit-rounded-corner-flat-66-lb-5-x-7-gloss-white-25-pack.html",
+"mass_quote": "0.820 lbs (from search summary; exact page text not verified)",
+"density": 339.9287678039312,
+"split": "test"
+},
+{
+"name": "gso_Hasbro_Dont_Wake_Daddy_Board_Game",
+"source": "gso",
+"id": "Hasbro_Dont_Wake_Daddy_Board_Game",
+"title": "Hasbro Dont Wake Daddy Board Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.40583199999999997,
+0.09085599999999999,
+0.272858
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.136429
+],
+"rxy": 0.20687158136631525,
+"volume": 0.00973924447257428,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Hasbro_Dont_Wake_Daddy_Board_Game/vis0.obj",
+"texture": "assets/gso_v4/Hasbro_Dont_Wake_Daddy_Board_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Hasbro_Dont_Wake_Daddy_Board_Game/col0.obj"
+],
+"mass": 1.089,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://manuals.plus/asin/B00000IWD3.pdf",
+"mass_quote": "Item Weight 2.4 pounds",
+"density": 111.81565500964935,
+"split": "train"
+},
+{
+"name": "gso_Hasbro_Life_Board_Game",
+"source": "gso",
+"id": "Hasbro_Life_Board_Game",
+"title": "Hasbro Life Board Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.404874,
+0.069295,
+0.272191
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1360955
+],
+"rxy": 0.2047376933255086,
+"volume": 0.0073288005895289846,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Hasbro_Life_Board_Game/vis0.obj",
+"texture": "assets/gso_v4/Hasbro_Life_Board_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Hasbro_Life_Board_Game/col0.obj"
+],
+"mass": 1.157,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.colorlandtoys.com/hasbro-the-game-of-life-spin-to-win.html",
+"mass_quote": "item weight of 2.55 pounds",
+"density": 157.870307134985,
+"split": "train"
+},
+{
+"name": "gso_Hasbro_Monopoly_Hotels_Game",
+"source": "gso",
+"id": "Hasbro_Monopoly_Hotels_Game",
+"title": "Hasbro Monopoly Hotels Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.27975300000000003,
+0.086278,
+0.279583
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1397915
+],
+"rxy": 0.1448966229842849,
+"volume": 0.004182404982730409,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Hasbro_Monopoly_Hotels_Game/vis0.obj",
+"texture": "assets/gso_v4/Hasbro_Monopoly_Hotels_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Hasbro_Monopoly_Hotels_Game/col0.obj",
+"assets/gso_v4/Hasbro_Monopoly_Hotels_Game/col1.obj",
+"assets/gso_v4/Hasbro_Monopoly_Hotels_Game/col2.obj",
+"assets/gso_v4/Hasbro_Monopoly_Hotels_Game/col3.obj"
+],
+"mass": 0.5897,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.entertainmentearth.com/product/monopoly-hotels-game/hga2142",
+"mass_quote": "Weight: 1.30 lb",
+"density": 140.99543263623045,
+"split": "train"
+},
+{
+"name": "gso_Hasbro_Trivial_Pursuit_Family_Edition_Game",
+"source": "gso",
+"id": "Hasbro_Trivial_Pursuit_Family_Edition_Game",
+"title": "Hasbro Trivial Pursuit Family Edition Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.20462000000000002,
+0.063604,
+0.271042
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.135521
+],
+"rxy": 0.10663590858617936,
+"volume": 0.0033723766080283675,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Hasbro_Trivial_Pursuit_Family_Edition_Game/vis0.obj",
+"texture": "assets/gso_v4/Hasbro_Trivial_Pursuit_Family_Edition_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Hasbro_Trivial_Pursuit_Family_Edition_Game/col0.obj"
+],
+"mass": 1.301,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.mediamarkt.nl/en/product/_hasbro-trivial-pursuit-family-edition-games-and-puzzles-155898322.html",
+"mass_quote": "1.301 kg",
+"density": 385.7813498358414,
+"split": "train"
+},
+{
+"name": "gso_Kanex_MultiSync_Wireless_Keyboard",
+"source": "gso",
+"id": "Kanex_MultiSync_Wireless_Keyboard",
+"title": "Kanex MultiSync Wireless Keyboard",
+"category": "electronics",
+"extent": [
+0.44181899999999996,
+0.124345,
+0.023555
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0117775
+],
+"rxy": 0.22767146837603522,
+"volume": 0.0008660080980413147,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Kanex_MultiSync_Wireless_Keyboard/vis0.obj",
+"texture": "assets/gso_v4/Kanex_MultiSync_Wireless_Keyboard/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Kanex_MultiSync_Wireless_Keyboard/col0.obj"
+],
+"mass": 0.73,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.bobshop.co.za/kanex-multisync-bluetooth-mac-keyboard-kanex-0-73kg/p/332386353",
+"mass_quote": "Kanex 0.73kg",
+"density": 842.9482376100989,
+"split": "train"
+},
+{
+"name": "gso_Kong_Puppy_Teething_Rubber_Small_Pink",
+"source": "gso",
+"id": "Kong_Puppy_Teething_Rubber_Small_Pink",
+"title": "Kong Puppy Teething Rubber Small Pink",
+"category": "toy",
+"extent": [
+0.044510999999999995,
+0.044455999999999996,
+0.071657
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0358285
+],
+"rxy": 0.02238445903411561,
+"volume": 6.671003772461758e-05,
+"n_coll": 13,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/vis0.obj",
+"texture": "assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col0.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col1.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col2.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col3.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col4.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col5.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col6.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col7.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col8.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col9.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col10.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col11.obj",
+"assets/gso_v4/Kong_Puppy_Teething_Rubber_Small_Pink/col12.obj"
+],
+"mass": 0.05,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.target.com/p/-/A-82017919",
+"mass_quote": "about 0.11 pounds",
+"density": 749.5123928186421,
+"split": "train"
+},
+{
+"name": "gso_LEGO_Bricks_More_Creative_Suitcase",
+"source": "gso",
+"id": "LEGO_Bricks_More_Creative_Suitcase",
+"title": "LEGO Bricks More Creative Suitcase",
+"category": "boxed_game_or_lego",
+"extent": [
+0.381096,
+0.147048,
+0.283806
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.141903
+],
+"rxy": 0.20221052823728045,
+"volume": 0.015283315293570554,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/LEGO_Bricks_More_Creative_Suitcase/vis0.obj",
+"texture": "assets/gso_v4/LEGO_Bricks_More_Creative_Suitcase/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/LEGO_Bricks_More_Creative_Suitcase/col0.obj"
+],
+"mass": 1.56,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.bricklink.com/v2/catalog/catalogitem.page?S=10682-1",
+"mass_quote": "Weight: 1560g",
+"density": 102.0720943090317,
+"split": "train"
+},
+{
+"name": "gso_LEGO_Creationary_Game_ZJa163wlWp2",
+"source": "gso",
+"id": "LEGO_Creationary_Game_ZJa163wlWp2",
+"title": "LEGO Creationary Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.435707,
+0.075403,
+0.27505
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.137525
+],
+"rxy": 0.21963840496711864,
+"volume": 0.00849263258125448,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/LEGO_Creationary_Game_ZJa163wlWp2/vis0.obj",
+"texture": "assets/gso_v4/LEGO_Creationary_Game_ZJa163wlWp2/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/LEGO_Creationary_Game_ZJa163wlWp2/col0.obj"
+],
+"mass": 0.871,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.bricklink.com/v2/catalog/catalogitem.page?S=3844-1",
+"mass_quote": "871g",
+"density": 102.55948219431167,
+"split": "test"
+},
+{
+"name": "gso_LEGO_Fusion_Set_Town_Master",
+"source": "gso",
+"id": "LEGO_Fusion_Set_Town_Master",
+"title": "LEGO Fusion Set Town Master",
+"category": "boxed_game_or_lego",
+"extent": [
+0.35358,
+0.061385,
+0.19458899999999998
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.09729449999999999
+],
+"rxy": 0.17870558113066867,
+"volume": 0.004060492248710597,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/LEGO_Fusion_Set_Town_Master/vis0.obj",
+"texture": "assets/gso_v4/LEGO_Fusion_Set_Town_Master/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/LEGO_Fusion_Set_Town_Master/col0.obj"
+],
+"mass": 0.43,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.toypro.com/us/product/11602/town-master",
+"mass_quote": "Weight: 430 gram",
+"density": 105.89849054299903,
+"split": "test"
+},
+{
+"name": "gso_Lenovo_Yoga_2_11",
+"source": "gso",
+"id": "Lenovo_Yoga_2_11",
+"title": "Lenovo Yoga 2 11",
+"category": "electronics",
+"extent": [
+0.29955200000000004,
+0.319921,
+0.185407
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0927035
+],
+"rxy": 0.21538461581842377,
+"volume": 0.0012788443267977932,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Lenovo_Yoga_2_11/vis0.obj",
+"texture": "assets/gso_v4/Lenovo_Yoga_2_11/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Lenovo_Yoga_2_11/col0.obj",
+"assets/gso_v4/Lenovo_Yoga_2_11/col1.obj"
+],
+"mass": 1.35,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.trustedreviews.com/lenovo-ideapad-yoga-2-11-review",
+"mass_quote": "1.35 kg (13-1)",
+"density": 1055.6406059057865,
+"split": "train"
+},
+{
+"name": "gso_Mad_Gab_Refresh_Card_Game",
+"source": "gso",
+"id": "Mad_Gab_Refresh_Card_Game",
+"title": "Mad Gab Refresh Card Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.155866,
+0.156004,
+0.155905
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0779525
+],
+"rxy": 0.10871418450689863,
+"volume": 0.0038112629051657598,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Mad_Gab_Refresh_Card_Game/vis0.obj",
+"texture": "assets/gso_v4/Mad_Gab_Refresh_Card_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Mad_Gab_Refresh_Card_Game/col0.obj"
+],
+"mass": 0.612,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.entertainmentearth.com/product/mad-gab-refresh-card-game/mtw5637",
+"mass_quote": "gives its weight as 1.35 lb",
+"density": 160.57669471463103,
+"split": "train"
+},
+{
+"name": "gso_Mario_Luigi_Dream_Team_Nintendo_3DS_Game",
+"source": "gso",
+"id": "Mario_Luigi_Dream_Team_Nintendo_3DS_Game",
+"title": "Mario Luigi Dream Team Nintendo 3DS Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.13748,
+0.12514,
+0.016286000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.008143000000000001
+],
+"rxy": 0.09165944300507176,
+"volume": 0.00025079500455256156,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Mario_Luigi_Dream_Team_Nintendo_3DS_Game/vis0.obj",
+"texture": "assets/gso_v4/Mario_Luigi_Dream_Team_Nintendo_3DS_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Mario_Luigi_Dream_Team_Nintendo_3DS_Game/col0.obj"
+],
+"mass": 0.059,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.gamestop.com/products/mario-and-luigi-dream-team---nintendo-3ds/922203.html",
+"mass_quote": "0.13 lbs",
+"density": 235.25189469088804,
+"split": "train"
+},
+{
+"name": "gso_Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH",
+"source": "gso",
+"id": "Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH",
+"title": "Mens Billfish 3Eye Boat Shoe in Dark Tan",
+"category": "shoe",
+"extent": [
+0.11069000000000001,
+0.29232199999999997,
+0.104941
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0524705
+],
+"rxy": 0.1471537136058754,
+"volume": 0.0012729527562961394,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/vis0.obj",
+"texture": "assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col0.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col1.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col2.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col3.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col4.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col5.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col6.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col7.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col8.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col9.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col10.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col11.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col12.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col13.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col14.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col15.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col16.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col17.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col18.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col19.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col20.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col21.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col22.obj",
+"assets/gso_v4/Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH/col23.obj"
+],
+"mass": 0.397,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.zappos.com/product/7342997",
+"mass_quote": "14 oz (from search summary; not confirmed on the page)",
+"density": 311.87331818592804,
+"split": "train"
+},
+{
+"name": "gso_Nightmare_Before_Christmas_Collectors_Edition_Operation",
+"source": "gso",
+"id": "Nightmare_Before_Christmas_Collectors_Edition_Operation",
+"title": "Nightmare Before Christmas Collectors Edition Operation",
+"category": "boxed_game_or_lego",
+"extent": [
+0.44450100000000003,
+0.071785,
+0.26678799999999997
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.13339399999999998
+],
+"rxy": 0.2243729727852711,
+"volume": 0.006868564813970725,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Nightmare_Before_Christmas_Collectors_Edition_Operation/vis0.obj",
+"texture": "assets/gso_v4/Nightmare_Before_Christmas_Collectors_Edition_Operation/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Nightmare_Before_Christmas_Collectors_Edition_Operation/col0.obj"
+],
+"mass": 0.64,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.entertainmentearth.com/product/nightmare-before-christmas-collectors-edition-operation/usop004261",
+"mass_quote": "Weight: 1.40 lb",
+"density": 93.17812633845051,
+"split": "train"
+},
+{
+"name": "gso_Nintendo_2DS_Crimson_Red",
+"source": "gso",
+"id": "Nintendo_2DS_Crimson_Red",
+"title": "Nintendo 2DS Crimson Red",
+"category": "electronics",
+"extent": [
+0.144277,
+0.127596,
+0.022394
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.011197
+],
+"rxy": 0.09200466477983603,
+"volume": 0.00028463727138160303,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Nintendo_2DS_Crimson_Red/vis0.obj",
+"texture": "assets/gso_v4/Nintendo_2DS_Crimson_Red/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Nintendo_2DS_Crimson_Red/col0.obj",
+"assets/gso_v4/Nintendo_2DS_Crimson_Red/col1.obj",
+"assets/gso_v4/Nintendo_2DS_Crimson_Red/col2.obj",
+"assets/gso_v4/Nintendo_2DS_Crimson_Red/col3.obj",
+"assets/gso_v4/Nintendo_2DS_Crimson_Red/col4.obj",
+"assets/gso_v4/Nintendo_2DS_Crimson_Red/col5.obj"
+],
+"mass": 0.26,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://en.wikipedia.com/wiki/2DS",
+"mass_quote": "Mass | 260 grams (9.2 oz)",
+"density": 913.4432702294539,
+"split": "train"
+},
+{
+"name": "gso_Nordic_Ware_Original_Bundt_Pan",
+"source": "gso",
+"id": "Nordic_Ware_Original_Bundt_Pan",
+"title": "Nordic Ware Original Bundt Pan",
+"category": "kitchenware",
+"extent": [
+0.26387099999999997,
+0.263432,
+0.099966
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.049983
+],
+"rxy": 0.13332146311547138,
+"volume": 0.001461589394542824,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/vis0.obj",
+"texture": "assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col0.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col1.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col2.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col3.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col4.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col5.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col6.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col7.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col8.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col9.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col10.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col11.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col12.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col13.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col14.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col15.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col16.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col17.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col18.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col19.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col20.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col21.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col22.obj",
+"assets/gso_v4/Nordic_Ware_Original_Bundt_Pan/col23.obj"
+],
+"mass": 0.789,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.surlatable.com/nordic-ware-original-bundt-pan/6703110.html",
+"mass_quote": "Weight: 1.74 lb.",
+"density": 539.8232930164318,
+"split": "test"
+},
+{
+"name": "gso_Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor",
+"source": "gso",
+"id": "Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor",
+"title": "Office Depot Canon CLI36 Remanufactured Ink Cartridge TriColor",
+"category": "office_supplies",
+"extent": [
+0.085723,
+0.049673999999999996,
+0.14718699999999998
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07359349999999999
+],
+"rxy": 0.048245959553624804,
+"volume": 0.00047640233163818735,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor/vis0.obj",
+"texture": "assets/gso_v4/Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor/col0.obj",
+"assets/gso_v4/Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor/col1.obj"
+],
+"mass": 0.041,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.ontimesupplies.com/cnm1511b002-cli36-cli-36-ink-100-page-yield-tri-color.html",
+"mass_quote": "item weight of 0.091 lbs",
+"density": 86.06171145093853,
+"split": "train"
+},
+{
+"name": "gso_Poppin_File_Sorter_White",
+"source": "gso",
+"id": "Poppin_File_Sorter_White",
+"title": "Poppin File Sorter White",
+"category": "office_supplies",
+"extent": [
+0.25064,
+0.17391600000000002,
+0.156062
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.078031
+],
+"rxy": 0.15100495694181698,
+"volume": 0.0008813578071227298,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Poppin_File_Sorter_White/vis0.obj",
+"texture": "assets/gso_v4/Poppin_File_Sorter_White/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Poppin_File_Sorter_White/col0.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col1.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col2.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col3.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col4.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col5.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col6.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col7.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col8.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col9.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col10.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col11.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col12.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col13.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col14.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col15.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col16.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col17.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col18.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col19.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col20.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col21.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col22.obj",
+"assets/gso_v4/Poppin_File_Sorter_White/col23.obj"
+],
+"mass": 0.408,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.quill.com/poppin-fin-3-compartment-plastic-file-organizer-white-102742/cbs/51820365.html",
+"mass_quote": "0.9 lbs.",
+"density": 462.9220921432034,
+"split": "train"
+},
+{
+"name": "gso_Razer_Abyssus_Ambidextrous_Gaming_Mouse",
+"source": "gso",
+"id": "Razer_Abyssus_Ambidextrous_Gaming_Mouse",
+"title": "Razer Abyssus Ambidextrous Gaming Mouse",
+"category": "electronics",
+"extent": [
+0.100977,
+0.145816,
+0.038438999999999994
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.019219499999999997
+],
+"rxy": 0.08266222436064735,
+"volume": 0.00020646972001800573,
+"n_coll": 16,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/vis0.obj",
+"texture": "assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col0.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col1.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col2.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col3.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col4.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col5.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col6.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col7.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col8.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col9.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col10.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col11.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col12.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col13.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col14.obj",
+"assets/gso_v4/Razer_Abyssus_Ambidextrous_Gaming_Mouse/col15.obj"
+],
+"mass": 0.08,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.wepc.com/reviews/razer-abyssus-v2-mouse-review/",
+"mass_quote": "The V2 weighs in at a slender 80g.",
+"density": 387.4660167748733,
+"split": "train"
+},
+{
+"name": "gso_Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh",
+"source": "gso",
+"id": "Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh",
+"title": "Razer BlackWidow Stealth 2014 Keyboard",
+"category": "electronics",
+"extent": [
+0.472086,
+0.24570799999999998,
+0.09354100000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.046770500000000007
+],
+"rxy": 0.2565214564904854,
+"volume": 0.0031667030656081932,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/vis0.obj",
+"texture": "assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/col0.obj",
+"assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/col1.obj",
+"assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/col2.obj",
+"assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/col3.obj",
+"assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/col4.obj",
+"assets/gso_v4/Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh/col5.obj"
+],
+"mass": 1.5,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://mysupport.razer.com/app/answers/detail/a_id/3168",
+"mass_quote": "about 1500 g, or roughly 3.31 lb",
+"density": 473.6787658718838,
+"split": "train"
+},
+{
+"name": "gso_Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard",
+"source": "gso",
+"id": "Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard",
+"title": "Razer BlackWidow Ultimate 2014 Mechanical Gaming Keyboard",
+"category": "electronics",
+"extent": [
+0.471283,
+0.299479,
+0.048541999999999995
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.024270999999999997
+],
+"rxy": 0.26756238654283976,
+"volume": 0.0028420957277470816,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/vis0.obj",
+"texture": "assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/col0.obj",
+"assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/col1.obj",
+"assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/col2.obj",
+"assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/col3.obj",
+"assets/gso_v4/Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard/col4.obj"
+],
+"mass": 1.5,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://lanoc.org/review/input-devices/razer-blackwidow-ultimate-2014",
+"mass_quote": "1500g/3.31lbs (quote as shown in search snippet, not verified on the page)",
+"density": 527.7795485055826,
+"split": "train"
+},
+{
+"name": "gso_Razer_Blackwidow_Tournament_Edition_Keyboard",
+"source": "gso",
+"id": "Razer_Blackwidow_Tournament_Edition_Keyboard",
+"title": "Razer Blackwidow Tournament Edition Keyboard",
+"category": "electronics",
+"extent": [
+0.365981,
+0.219758,
+0.046948000000000004
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.023474000000000002
+],
+"rxy": 0.20648696911245995,
+"volume": 0.0019210652532652755,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_Blackwidow_Tournament_Edition_Keyboard/vis0.obj",
+"texture": "assets/gso_v4/Razer_Blackwidow_Tournament_Edition_Keyboard/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_Blackwidow_Tournament_Edition_Keyboard/col0.obj",
+"assets/gso_v4/Razer_Blackwidow_Tournament_Edition_Keyboard/col1.obj",
+"assets/gso_v4/Razer_Blackwidow_Tournament_Edition_Keyboard/col2.obj"
+],
+"mass": 0.95,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.tomshardware.com/news/BlackWidow-Ultimate-Tournament_Edition-Mechanical_Keyboard,16451.html",
+"mass_quote": "approx. weight: 950 g / 2.09 lbs.",
+"density": 494.51729887116784,
+"split": "train"
+},
+{
+"name": "gso_Razer_Goliathus_Control_Edition_Small_Soft_Gaming_Mouse_Mat",
+"source": "gso",
+"id": "Razer_Goliathus_Control_Edition_Small_Soft_Gaming_Mouse_Mat",
+"title": "Razer Goliathus Control Edition Small Soft Gaming Mouse Mat",
+"category": "electronics",
+"extent": [
+0.272896,
+0.21959299999999998,
+0.010274
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.005137
+],
+"rxy": 0.1659416199096839,
+"volume": 0.0003394773426982724,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_Goliathus_Control_Edition_Small_Soft_Gaming_Mouse_Mat/vis0.obj",
+"texture": "assets/gso_v4/Razer_Goliathus_Control_Edition_Small_Soft_Gaming_Mouse_Mat/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_Goliathus_Control_Edition_Small_Soft_Gaming_Mouse_Mat/col0.obj"
+],
+"mass": 0.202,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.galaxus.fr/en/s1/product/razer-goliathus-small-control-gravity-s-mousepad-5993482",
+"mass_quote": "202 g",
+"density": 595.0323470616349,
+"split": "train"
+},
+{
+"name": "gso_Razer_Kraken_Pro_headset_Full_size_Black",
+"source": "gso",
+"id": "Razer_Kraken_Pro_headset_Full_size_Black",
+"title": "Razer Kraken Pro headset Full size Black",
+"category": "electronics",
+"extent": [
+0.1792,
+0.136346,
+0.290186
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.145093
+],
+"rxy": 0.09862336561383413,
+"volume": 0.0009944203323504356,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/vis0.obj",
+"texture": "assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col0.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col1.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col2.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col3.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col4.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col5.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col6.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col7.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col8.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col9.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col10.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col11.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col12.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col13.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col14.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col15.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col16.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col17.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col18.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col19.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col20.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col21.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col22.obj",
+"assets/gso_v4/Razer_Kraken_Pro_headset_Full_size_Black/col23.obj"
+],
+"mass": 0.293,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.productindetail.com/cs/comparison-razer-kraken-pro",
+"mass_quote": "Weight 293 g (as shown in search-result summary; exact wording not verified)",
+"density": 294.6440156824411,
+"split": "test"
+},
+{
+"name": "gso_Razer_Naga_MMO_Gaming_Mouse",
+"source": "gso",
+"id": "Razer_Naga_MMO_Gaming_Mouse",
+"title": "Razer Naga MMO Gaming Mouse",
+"category": "electronics",
+"extent": [
+0.074807,
+0.255208,
+0.043433
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0217165
+],
+"rxy": 0.12794763852549212,
+"volume": 0.00026390107618651427,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/vis0.obj",
+"texture": "assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/col0.obj",
+"assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/col1.obj",
+"assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/col2.obj",
+"assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/col3.obj",
+"assets/gso_v4/Razer_Naga_MMO_Gaming_Mouse/col4.obj"
+],
+"mass": 0.133,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.laptopmag.com/reviews/accessories/razer-naga-mmo-gaming-mouse",
+"mass_quote": "4.7 ounces",
+"density": 503.9767246193462,
+"split": "train"
+},
+{
+"name": "gso_Schleich_Bald_Eagle",
+"source": "gso",
+"id": "Schleich_Bald_Eagle",
+"title": "Schleich Bald Eagle",
+"category": "toy",
+"extent": [
+0.076232,
+0.071308,
+0.08989399999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.044946999999999994
+],
+"rxy": 0.0395283754535903,
+"volume": 4.141758697264525e-05,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Schleich_Bald_Eagle/vis0.obj",
+"texture": "assets/gso_v4/Schleich_Bald_Eagle/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Schleich_Bald_Eagle/col0.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col1.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col2.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col3.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col4.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col5.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col6.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col7.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col8.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col9.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col10.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col11.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col12.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col13.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col14.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col15.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col16.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col17.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col18.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col19.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col20.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col21.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col22.obj",
+"assets/gso_v4/Schleich_Bald_Eagle/col23.obj"
+],
+"mass": 0.0318,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.colorlandtoys.com/schleich-bald-eagle-figure.html",
+"mass_quote": "Item Weight: 31.8 g",
+"density": 767.7897802448679,
+"split": "train"
+},
+{
+"name": "gso_Schleich_Spinosaurus_Action_Figure",
+"source": "gso",
+"id": "Schleich_Spinosaurus_Action_Figure",
+"title": "Schleich Spinosaurus Action Figure",
+"category": "toy",
+"extent": [
+0.076861,
+0.26408,
+0.133532
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.066766
+],
+"rxy": 0.13656024597316013,
+"volume": 0.0002556048100718717,
+"n_coll": 14,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Schleich_Spinosaurus_Action_Figure/vis0.obj",
+"texture": "assets/gso_v4/Schleich_Spinosaurus_Action_Figure/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col0.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col1.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col2.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col3.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col4.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col5.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col6.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col7.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col8.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col9.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col10.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col11.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col12.obj",
+"assets/gso_v4/Schleich_Spinosaurus_Action_Figure/col13.obj"
+],
+"mass": 0.328,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.everythingdinosaur.com/?p=146436",
+"mass_quote": "Weight | 328 g",
+"density": 1283.230937272941,
+"split": "train"
+},
+{
+"name": "gso_Sea_to_Summit_Xl_Bowl",
+"source": "gso",
+"id": "Sea_to_Summit_Xl_Bowl",
+"title": "Sea to Summit Xl Bowl",
+"category": "kitchenware",
+"extent": [
+0.18022,
+0.180311,
+0.035502
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.017751
+],
+"rxy": 0.09088955287187851,
+"volume": 0.0002443901971588107,
+"n_coll": 19,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Sea_to_Summit_Xl_Bowl/vis0.obj",
+"texture": "assets/gso_v4/Sea_to_Summit_Xl_Bowl/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col0.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col1.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col2.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col3.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col4.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col5.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col6.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col7.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col8.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col9.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col10.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col11.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col12.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col13.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col14.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col15.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col16.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col17.obj",
+"assets/gso_v4/Sea_to_Summit_Xl_Bowl/col18.obj"
+],
+"mass": 0.11,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.evo.com/dishes/sea-to-summit-xl-bowl",
+"mass_quote": "3.9 oz / 110 g",
+"density": 450.0998864881611,
+"split": "train"
+},
+{
+"name": "gso_Seagate_1TB_Backup_Plus_portable_drive_Blue",
+"source": "gso",
+"id": "Seagate_1TB_Backup_Plus_portable_drive_Blue",
+"title": "Seagate 1TB Backup Plus portable drive Blue",
+"category": "electronics",
+"extent": [
+0.015727,
+0.081792,
+0.123977
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0619885
+],
+"rxy": 0.041158686534557926,
+"volume": 0.00015297046129376989,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Seagate_1TB_Backup_Plus_portable_drive_Blue/vis0.obj",
+"texture": "assets/gso_v4/Seagate_1TB_Backup_Plus_portable_drive_Blue/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Seagate_1TB_Backup_Plus_portable_drive_Blue/col0.obj"
+],
+"mass": 0.224,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.seagate.com/support/external-hard-drives/portable-hard-drives/backup-plus-usm/",
+"mass_quote": "Typical Weight: 0.224kg",
+"density": 1464.334997132698,
+"split": "test"
+},
+{
+"name": "gso_Seagate_1TB_Backup_Plus_portable_drive_Silver",
+"source": "gso",
+"id": "Seagate_1TB_Backup_Plus_portable_drive_Silver",
+"title": "Seagate 1TB Backup Plus portable drive Silver",
+"category": "electronics",
+"extent": [
+0.016574,
+0.081929,
+0.124209
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0621045
+],
+"rxy": 0.04122460914611563,
+"volume": 0.000154544237578737,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Seagate_1TB_Backup_Plus_portable_drive_Silver/vis0.obj",
+"texture": "assets/gso_v4/Seagate_1TB_Backup_Plus_portable_drive_Silver/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Seagate_1TB_Backup_Plus_portable_drive_Silver/col0.obj"
+],
+"mass": 0.224,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.seagate.com/support/external-hard-drives/portable-hard-drives/backup-plus-usm/",
+"mass_quote": "0.224 kg (from search summary; not verified verbatim on page)",
+"density": 1449.423178174966,
+"split": "test"
+},
+{
+"name": "gso_Seagate_1TB_Wireless_Plus_mobile_device_storage",
+"source": "gso",
+"id": "Seagate_1TB_Wireless_Plus_mobile_device_storage",
+"title": "Seagate 1TB Wireless Plus mobile device storage",
+"category": "electronics",
+"extent": [
+0.021094,
+0.08952,
+0.128279
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0641395
+],
+"rxy": 0.04525939575381006,
+"volume": 0.000228381060689165,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Seagate_1TB_Wireless_Plus_mobile_device_storage/vis0.obj",
+"texture": "assets/gso_v4/Seagate_1TB_Wireless_Plus_mobile_device_storage/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Seagate_1TB_Wireless_Plus_mobile_device_storage/col0.obj"
+],
+"mass": 0.256,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.itpro.com/storage/19351/seagate-wireless-plus-1tb-review",
+"mass_quote": "256g",
+"density": 1120.9335801641862,
+"split": "train"
+},
+{
+"name": "gso_Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002",
+"source": "gso",
+"id": "Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002",
+"title": "Seagate Archive HDD 8 TB Internal hard drive SATA 6Gbs 35 ST8000AS0002",
+"category": "electronics",
+"extent": [
+0.103634,
+0.028062999999999998,
+0.14834
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07417
+],
+"rxy": 0.05320709027234999,
+"volume": 0.00039015075369056685,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002/vis0.obj",
+"texture": "assets/gso_v4/Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002/col0.obj"
+],
+"mass": 0.78,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.businessdirect.bt.com/products/seagate-archive-hard-drive-8tb-internal-3-5--sata-6gb-s-st8000as0002-B35T.html",
+"mass_quote": "Weight 780 g",
+"density": 1999.2272028740645,
+"split": "train"
+},
+{
+"name": "gso_Sorry_Sliders_Board_Game",
+"source": "gso",
+"id": "Sorry_Sliders_Board_Game",
+"title": "Sorry Sliders Board Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.404539,
+0.06970799999999999,
+0.273828
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.136914
+],
+"rxy": 0.2042707165534257,
+"volume": 0.0073232784337297005,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Sorry_Sliders_Board_Game/vis0.obj",
+"texture": "assets/gso_v4/Sorry_Sliders_Board_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Sorry_Sliders_Board_Game/col0.obj"
+],
+"mass": 0.907,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://oia.unram.ac.id/products/sorry-sliders/224152877/",
+"mass_quote": "Item Weight 2 Pounds",
+"density": 123.85163396526363,
+"split": "train"
+},
+{
+"name": "gso_Super_Mario_Kart_Super_Nintendo_Entertainment_System",
+"source": "gso",
+"id": "Super_Mario_Kart_Super_Nintendo_Entertainment_System",
+"title": "Super Mario Kart Super Nintendo Entertainment System",
+"category": "boxed_game_or_lego",
+"extent": [
+0.136577,
+0.026216999999999997,
+0.088535
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0442675
+],
+"rxy": 0.0685536863086151,
+"volume": 0.0002140097625807593,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/vis0.obj",
+"texture": "assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col0.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col1.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col2.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col3.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col4.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col5.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col6.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col7.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col8.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col9.obj",
+"assets/gso_v4/Super_Mario_Kart_Super_Nintendo_Entertainment_System/col10.obj"
+],
+"mass": 0.0907,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.gamestop.com/products/super-mario-kart---super-nintendo-snes/942022.html",
+"mass_quote": "product weight of 0.2 lbs (from search summary; exact page text not verified)",
+"density": 423.81244157388943,
+"split": "train"
+},
+{
+"name": "gso_Supernatural_Ouija_Board_Game",
+"source": "gso",
+"id": "Supernatural_Ouija_Board_Game",
+"title": "Supernatural Ouija Board Game",
+"category": "boxed_game_or_lego",
+"extent": [
+0.406508,
+0.057235999999999995,
+0.274949
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1374745
+],
+"rxy": 0.20409763830088773,
+"volume": 0.005924840902260575,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Supernatural_Ouija_Board_Game/vis0.obj",
+"texture": "assets/gso_v4/Supernatural_Ouija_Board_Game/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Supernatural_Ouija_Board_Game/col0.obj"
+],
+"mass": 0.522,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.entertainmentearth.com/product/supernatural-ouija-board-game/us010361",
+"mass_quote": "about 1.15 lb",
+"density": 88.10363157613821,
+"split": "train"
+},
+{
+"name": "gso_TERREX_FAST_X_GTX",
+"source": "gso",
+"id": "TERREX_FAST_X_GTX",
+"title": "TERREX FAST X GTX",
+"category": "shoe",
+"extent": [
+0.116395,
+0.30735999999999997,
+0.154723
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0773615
+],
+"rxy": 0.15411079540788178,
+"volume": 0.0018596264850282915,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/TERREX_FAST_X_GTX/vis0.obj",
+"texture": "assets/gso_v4/TERREX_FAST_X_GTX/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/TERREX_FAST_X_GTX/col0.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col1.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col2.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col3.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col4.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col5.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col6.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col7.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col8.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col9.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col10.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col11.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col12.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col13.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col14.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col15.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col16.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col17.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col18.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col19.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col20.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col21.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col22.obj",
+"assets/gso_v4/TERREX_FAST_X_GTX/col23.obj"
+],
+"mass": 0.425,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.backcountry.com/adidas-terrex-terrex-fast-x-gtx-hiking-shoe-womens",
+"mass_quote": "Claimed Weight 15 oz (from search summary; not verified verbatim on the page)",
+"density": 228.54051790595693,
+"split": "train"
+},
+{
+"name": "gso_Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White",
+"source": "gso",
+"id": "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White",
+"title": "Threshold Porcelain Coffee Mug All Over Bead White",
+"category": "kitchenware",
+"extent": [
+0.13074000000000002,
+0.096522,
+0.114624
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.057312
+],
+"rxy": 0.06539854374525476,
+"volume": 0.00030570631393866596,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/vis0.obj",
+"texture": "assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col0.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col1.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col2.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col3.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col4.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col5.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col6.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col7.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col8.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col9.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col10.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col11.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col12.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col13.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col14.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col15.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col16.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col17.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col18.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col19.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col20.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col21.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col22.obj",
+"assets/gso_v4/Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White/col23.obj"
+],
+"mass": 0.422,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.target.com/p/beaded-porcelain-coffee-mug-white-threshold/-/A-14762436",
+"mass_quote": "This beautiful mug weighs 0.93 lbs.",
+"density": 1380.4098272064675,
+"split": "train"
+},
+{
+"name": "gso_Timberland_Mens_Earthkeepers_Stormbuck_Chukka",
+"source": "gso",
+"id": "Timberland_Mens_Earthkeepers_Stormbuck_Chukka",
+"title": "Timberland Mens Earthkeepers Stormbuck Chukka",
+"category": "shoe",
+"extent": [
+0.112934,
+0.30681,
+0.115765
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0578825
+],
+"rxy": 0.15380584709301529,
+"volume": 0.0016004217592443344,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/vis0.obj",
+"texture": "assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col0.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col1.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col2.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col3.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col4.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col5.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col6.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col7.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col8.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col9.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col10.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col11.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col12.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col13.obj",
+"assets/gso_v4/Timberland_Mens_Earthkeepers_Stormbuck_Chukka/col14.obj"
+],
+"mass": 0.69581,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.timberland.com/en-us/p/men/footwear-10039/mens-stormbucks-waterproof-chukka-boot-TB0A5SRXEM6",
+"mass_quote": "1.53 lbs, or 695.81 grams (men's size 9)",
+"density": 434.76664571752525,
+"split": "train"
+},
+{
+"name": "gso_Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe",
+"source": "gso",
+"id": "Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe",
+"title": "Timberland Womens Classic Amherst 2Eye Boat Shoe",
+"category": "shoe",
+"extent": [
+0.093893,
+0.26674200000000003,
+0.0938
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0469
+],
+"rxy": 0.13400186792074956,
+"volume": 0.0009382188936097418,
+"n_coll": 19,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/vis0.obj",
+"texture": "assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col0.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col1.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col2.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col3.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col4.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col5.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col6.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col7.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col8.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col9.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col10.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col11.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col12.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col13.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col14.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col15.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col16.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col17.obj",
+"assets/gso_v4/Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe/col18.obj"
+],
+"mass": 0.38272,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://boutiqueretailer.com.au/timberland-womens-classic-amherst-2-eye-boat-shoes",
+"mass_quote": "weight of a single shoe (size 7): 13.5 ounces",
+"density": 407.9218640838786,
+"split": "test"
+},
+{
+"name": "gso_Timberland_Womens_Waterproof_Nellie_Chukka_Double",
+"source": "gso",
+"id": "Timberland_Womens_Waterproof_Nellie_Chukka_Double",
+"title": "Timberland Womens Waterproof Nellie Chukka Double",
+"category": "shoe",
+"extent": [
+0.10472200000000001,
+0.279106,
+0.149654
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.074827
+],
+"rxy": 0.13993996573531095,
+"volume": 0.0017352682190353008,
+"n_coll": 18,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/vis0.obj",
+"texture": "assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col0.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col1.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col2.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col3.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col4.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col5.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col6.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col7.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col8.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col9.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col10.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col11.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col12.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col13.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col14.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col15.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col16.obj",
+"assets/gso_v4/Timberland_Womens_Waterproof_Nellie_Chukka_Double/col17.obj"
+],
+"mass": 0.639,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.timberland.com/en-ca/p/women/footwear-10096/womens-nellie-waterproof-chukka-TB123399713",
+"mass_quote": "639.11 grams (1.41 lbs)",
+"density": 368.24278402058417,
+"split": "train"
+},
+{
+"name": "gso_adistar_boost_m",
+"source": "gso",
+"id": "adistar_boost_m",
+"title": "adistar boost m",
+"category": "shoe",
+"extent": [
+0.112569,
+0.30469199999999996,
+0.123323
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0616615
+],
+"rxy": 0.15246803569027184,
+"volume": 0.0015805432983038359,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/adistar_boost_m/vis0.obj",
+"texture": "assets/gso_v4/adistar_boost_m/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/adistar_boost_m/col0.obj",
+"assets/gso_v4/adistar_boost_m/col1.obj",
+"assets/gso_v4/adistar_boost_m/col2.obj",
+"assets/gso_v4/adistar_boost_m/col3.obj",
+"assets/gso_v4/adistar_boost_m/col4.obj",
+"assets/gso_v4/adistar_boost_m/col5.obj",
+"assets/gso_v4/adistar_boost_m/col6.obj",
+"assets/gso_v4/adistar_boost_m/col7.obj",
+"assets/gso_v4/adistar_boost_m/col8.obj",
+"assets/gso_v4/adistar_boost_m/col9.obj",
+"assets/gso_v4/adistar_boost_m/col10.obj",
+"assets/gso_v4/adistar_boost_m/col11.obj",
+"assets/gso_v4/adistar_boost_m/col12.obj",
+"assets/gso_v4/adistar_boost_m/col13.obj",
+"assets/gso_v4/adistar_boost_m/col14.obj",
+"assets/gso_v4/adistar_boost_m/col15.obj",
+"assets/gso_v4/adistar_boost_m/col16.obj",
+"assets/gso_v4/adistar_boost_m/col17.obj",
+"assets/gso_v4/adistar_boost_m/col18.obj",
+"assets/gso_v4/adistar_boost_m/col19.obj",
+"assets/gso_v4/adistar_boost_m/col20.obj",
+"assets/gso_v4/adistar_boost_m/col21.obj",
+"assets/gso_v4/adistar_boost_m/col22.obj",
+"assets/gso_v4/adistar_boost_m/col23.obj"
+],
+"mass": 0.312,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.runnea.co.uk/running-shoes/adidas/adistar-boost/1006280/",
+"mass_quote": "Weight: 312 g (size 42-43)",
+"density": 197.4004763645663,
+"split": "train"
+},
+{
+"name": "gso_adizero_F50_TRX_FG_LEA",
+"source": "gso",
+"id": "adizero_F50_TRX_FG_LEA",
+"title": "adizero F50 TRX FG LEA",
+"category": "shoe",
+"extent": [
+0.09754299999999999,
+0.281507,
+0.10919000000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.054595000000000005
+],
+"rxy": 0.14098997896481863,
+"volume": 0.0011508683103107775,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/gso_v4/adizero_F50_TRX_FG_LEA/vis0.obj",
+"texture": "assets/gso_v4/adizero_F50_TRX_FG_LEA/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col0.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col1.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col2.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col3.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col4.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col5.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col6.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col7.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col8.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col9.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col10.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col11.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col12.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col13.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col14.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col15.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col16.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col17.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col18.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col19.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col20.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col21.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col22.obj",
+"assets/gso_v4/adizero_F50_TRX_FG_LEA/col23.obj"
+],
+"mass": 0.173,
+"mass_source": "web lookup, reviewed (GSO; runs/mass_lookup_gso_all)",
+"mass_url": "https://www.complex.com/sneakers/a/julian-patterson/good-luck-catching-me-in-the-adidas-f50-adizero-trx-leather-fg",
+"mass_quote": "Weight: 6.1 oz.",
+"density": 150.32128215719445,
+"split": "train"
+}
+]

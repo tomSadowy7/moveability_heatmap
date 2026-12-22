@@ -1,0 +1,10 @@
+{
+    "source_point_stride": 10,
+    "caption_save_name": "info",
+    "caption_load_name": "info",
+    "mats_save_name": "info",
+    "mats_load_name": "info",
+    "feature_load_name": "2d_patch",
+    "feature_save_name": "2d_patch",
+    "overwrite": true
+}

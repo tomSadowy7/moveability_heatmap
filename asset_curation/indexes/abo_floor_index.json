@@ -1,0 +1,671 @@
+[
+{
+"name": "abo_B07DBFSLH1",
+"source": "abo",
+"id": "B07DBFSLH1",
+"title": "Amazon Brand \u2013 Ravenna Home Sherman Curved Faux Leather Accent Chair, 30.5\"W, Brown",
+"product_type": "CHAIR",
+"extent": [
+0.7923415899276733,
+0.7270283401012421,
+0.75623619556427
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.378118097782135
+],
+"rxy": 0.5173118367891509,
+"volume": 0.22807573477687798,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DBFSLH1/vis0.obj",
+"texture": "assets/abo/B07DBFSLH1/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DBFSLH1/col0.obj",
+"assets/abo/B07DBFSLH1/col1.obj",
+"assets/abo/B07DBFSLH1/col2.obj",
+"assets/abo/B07DBFSLH1/col3.obj",
+"assets/abo/B07DBFSLH1/col4.obj",
+"assets/abo/B07DBFSLH1/col5.obj",
+"assets/abo/B07DBFSLH1/col6.obj",
+"assets/abo/B07DBFSLH1/col7.obj",
+"assets/abo/B07DBFSLH1/col8.obj",
+"assets/abo/B07DBFSLH1/col9.obj",
+"assets/abo/B07DBFSLH1/col10.obj",
+"assets/abo/B07DBFSLH1/col11.obj",
+"assets/abo/B07DBFSLH1/col12.obj",
+"assets/abo/B07DBFSLH1/col13.obj",
+"assets/abo/B07DBFSLH1/col14.obj",
+"assets/abo/B07DBFSLH1/col15.obj",
+"assets/abo/B07DBFSLH1/col16.obj",
+"assets/abo/B07DBFSLH1/col17.obj",
+"assets/abo/B07DBFSLH1/col18.obj",
+"assets/abo/B07DBFSLH1/col19.obj",
+"assets/abo/B07DBFSLH1/col20.obj",
+"assets/abo/B07DBFSLH1/col21.obj",
+"assets/abo/B07DBFSLH1/col22.obj",
+"assets/abo/B07DBFSLH1/col23.obj"
+],
+"mass": 12.70058636,
+"mass_source": "measured",
+"density": 55.685828974418236,
+"material_class": "leather",
+"material_from": "listing",
+"friction": 0.55,
+"split": "train",
+"placement": "floor",
+"kind": "chair"
+},
+{
+"name": "abo_B07Q3WM678",
+"source": "abo",
+"id": "B07Q3WM678",
+"title": "Amazonbasics Swivel Compact Adjustable Foam Floor Chair, Blue/White/Grey",
+"product_type": "CHAIR",
+"extent": [
+0.4200420677661896,
+0.6613226681947708,
+0.6412146687507629
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.32060733437538147
+],
+"rxy": 0.37234385091222955,
+"volume": 0.0620083332380593,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07Q3WM678/vis0.obj",
+"texture": "assets/abo/B07Q3WM678/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07Q3WM678/col0.obj",
+"assets/abo/B07Q3WM678/col1.obj",
+"assets/abo/B07Q3WM678/col2.obj",
+"assets/abo/B07Q3WM678/col3.obj",
+"assets/abo/B07Q3WM678/col4.obj",
+"assets/abo/B07Q3WM678/col5.obj",
+"assets/abo/B07Q3WM678/col6.obj"
+],
+"mass": 5.669904625,
+"mass_source": "measured",
+"density": 91.43778471245768,
+"material_class": "metal",
+"material_from": "listing",
+"friction": 0.3,
+"split": "train",
+"placement": "floor",
+"kind": "chair"
+},
+{
+"name": "abo_B0857JM2NC",
+"source": "abo",
+"id": "B0857JM2NC",
+"title": "Amazon Brand \u2013 Stone & Beam Mid-Century Beech and Rattan Dining Chair with Arms, 21.9\"W, Natural",
+"product_type": "CHAIR",
+"extent": [
+0.5562599897384644,
+0.4953000247478485,
+0.7619999647140503
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.38099998235702515
+],
+"rxy": 0.36297411599126866,
+"volume": 0.019210766594427983,
+"n_coll": 15,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0857JM2NC/vis0.obj",
+"texture": "assets/abo/B0857JM2NC/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0857JM2NC/col0.obj",
+"assets/abo/B0857JM2NC/col1.obj",
+"assets/abo/B0857JM2NC/col2.obj",
+"assets/abo/B0857JM2NC/col3.obj",
+"assets/abo/B0857JM2NC/col4.obj",
+"assets/abo/B0857JM2NC/col5.obj",
+"assets/abo/B0857JM2NC/col6.obj",
+"assets/abo/B0857JM2NC/col7.obj",
+"assets/abo/B0857JM2NC/col8.obj",
+"assets/abo/B0857JM2NC/col9.obj",
+"assets/abo/B0857JM2NC/col10.obj",
+"assets/abo/B0857JM2NC/col11.obj",
+"assets/abo/B0857JM2NC/col12.obj",
+"assets/abo/B0857JM2NC/col13.obj",
+"assets/abo/B0857JM2NC/col14.obj"
+],
+"mass": 5.2798151868000005,
+"mass_source": "measured",
+"density": 274.83625709821456,
+"material_class": "wood",
+"material_from": "name",
+"friction": 0.45,
+"split": "train",
+"placement": "floor",
+"kind": "chair"
+},
+{
+"name": "abo_B07B4MK6YP",
+"source": "abo",
+"id": "B07B4MK6YP",
+"title": "Amazon Brand \u2013 Rivet Kaden Mid-Century Modern Leather Ottoman, 31\"W, Light Grey",
+"product_type": "OTTOMAN",
+"extent": [
+0.77243772149086,
+0.5681959390640259,
+0.41992926597595215
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.20996463298797607
+],
+"rxy": 0.4521621179531491,
+"volume": 0.11264505362361202,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07B4MK6YP/vis0.obj",
+"texture": "assets/abo/B07B4MK6YP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07B4MK6YP/col0.obj",
+"assets/abo/B07B4MK6YP/col1.obj",
+"assets/abo/B07B4MK6YP/col2.obj",
+"assets/abo/B07B4MK6YP/col3.obj",
+"assets/abo/B07B4MK6YP/col4.obj",
+"assets/abo/B07B4MK6YP/col5.obj",
+"assets/abo/B07B4MK6YP/col6.obj",
+"assets/abo/B07B4MK6YP/col7.obj",
+"assets/abo/B07B4MK6YP/col8.obj",
+"assets/abo/B07B4MK6YP/col9.obj"
+],
+"mass": 12.473790175000001,
+"mass_source": "measured",
+"density": 110.73535653575574,
+"material_class": "leather",
+"material_from": "name",
+"friction": 0.55,
+"split": "train",
+"placement": "floor",
+"kind": "ottoman"
+},
+{
+"name": "abo_B07CPH1V4Q",
+"source": "abo",
+"id": "B07CPH1V4Q",
+"title": "First Hill Damara Square-Shaped Large Faux-Leather Storage Ottoman - Bittersweet Chocolate",
+"product_type": "OTTOMAN",
+"extent": [
+0.78764498323957,
+0.78739994764328,
+0.45985094920420266
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.22992547460210133
+],
+"rxy": 0.5437027233209599,
+"volume": 0.254536051904781,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07CPH1V4Q/vis0.obj",
+"texture": "assets/abo/B07CPH1V4Q/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07CPH1V4Q/col0.obj",
+"assets/abo/B07CPH1V4Q/col1.obj",
+"assets/abo/B07CPH1V4Q/col2.obj",
+"assets/abo/B07CPH1V4Q/col3.obj",
+"assets/abo/B07CPH1V4Q/col4.obj",
+"assets/abo/B07CPH1V4Q/col5.obj",
+"assets/abo/B07CPH1V4Q/col6.obj",
+"assets/abo/B07CPH1V4Q/col7.obj",
+"assets/abo/B07CPH1V4Q/col8.obj",
+"assets/abo/B07CPH1V4Q/col9.obj"
+],
+"mass": 10.43262451,
+"mass_source": "measured",
+"density": 40.986824585079695,
+"material_class": "leather",
+"material_from": "listing",
+"friction": 0.55,
+"split": "train",
+"placement": "floor",
+"kind": "ottoman"
+},
+{
+"name": "abo_B0853NLYDD",
+"source": "abo",
+"id": "B0853NLYDD",
+"title": "Amazon Brand \u2013 Rivet Olander Mid-Century Modern Ottoman with Self-Centering Swivel Base, 20.5\"W, Stucco",
+"product_type": "OTTOMAN",
+"extent": [
+0.5200247466564178,
+0.39355552196502686,
+0.39099255204200745
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.19549627602100372
+],
+"rxy": 0.31272787053886697,
+"volume": 0.02652211468589449,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0853NLYDD/vis0.obj",
+"texture": "assets/abo/B0853NLYDD/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0853NLYDD/col0.obj",
+"assets/abo/B0853NLYDD/col1.obj",
+"assets/abo/B0853NLYDD/col2.obj",
+"assets/abo/B0853NLYDD/col3.obj",
+"assets/abo/B0853NLYDD/col4.obj",
+"assets/abo/B0853NLYDD/col5.obj",
+"assets/abo/B0853NLYDD/col6.obj"
+],
+"mass": 9.979032140000001,
+"mass_source": "measured",
+"density": 376.25326103077464,
+"material_class": "plastic",
+"material_from": "default",
+"friction": 0.35,
+"split": "train",
+"placement": "floor",
+"kind": "ottoman"
+},
+{
+"name": "abo_B0728NWFGY",
+"source": "abo",
+"id": "B0728NWFGY",
+"title": "Amazon Brand \u2013 Rivet Madison Modern Round Lift-Top Storage Tray Ottoman Pouf, 19.7\"W, Caviar",
+"product_type": "OTTOMAN",
+"extent": [
+0.5199310779571533,
+0.5199311971664429,
+0.42968398332595825
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.21484199166297913
+],
+"rxy": 0.2599657592881592,
+"volume": 0.09035299616210832,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B0728NWFGY/vis0.obj",
+"texture": "assets/abo/B0728NWFGY/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B0728NWFGY/col0.obj",
+"assets/abo/B0728NWFGY/col1.obj",
+"assets/abo/B0728NWFGY/col2.obj"
+],
+"mass": 6.0781377580000004,
+"mass_source": "measured",
+"density": 67.2710149765793,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "train",
+"placement": "floor",
+"kind": "pouf"
+},
+{
+"name": "abo_B07DB8XJZH",
+"source": "abo",
+"id": "B07DB8XJZH",
+"title": "Amazon Brand \u2013 Ravenna Home Justin Round Tufted Storage Pouf Ottoman Bench, 24\"W, Beige",
+"product_type": "OTTOMAN",
+"extent": [
+0.5996499955654144,
+0.5996499061584473,
+0.4529740810394287
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.22648704051971436
+],
+"rxy": 0.3001752064423407,
+"volume": 0.12785441158656533,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DB8XJZH/vis0.obj",
+"texture": "assets/abo/B07DB8XJZH/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DB8XJZH/col0.obj"
+],
+"mass": 9.52543977,
+"mass_source": "measured",
+"density": 74.50223775462523,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "train",
+"placement": "floor",
+"kind": "pouf"
+},
+{
+"name": "abo_B082QCPZDP",
+"source": "abo",
+"id": "B082QCPZDP",
+"title": "Amazon Brand \u2013 Rivet Ross Modern Fabric Lift-Top Storage Ottoman Pouf, 17.7\"W, Marshmallow",
+"product_type": "OTTOMAN",
+"extent": [
+0.45068359375,
+0.449699729681015,
+0.45968055725097656
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.22984027862548828
+],
+"rxy": 0.30826542937762413,
+"volume": 0.08628243537118263,
+"n_coll": 9,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B082QCPZDP/vis0.obj",
+"texture": "assets/abo/B082QCPZDP/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B082QCPZDP/col0.obj",
+"assets/abo/B082QCPZDP/col1.obj",
+"assets/abo/B082QCPZDP/col2.obj",
+"assets/abo/B082QCPZDP/col3.obj",
+"assets/abo/B082QCPZDP/col4.obj",
+"assets/abo/B082QCPZDP/col5.obj",
+"assets/abo/B082QCPZDP/col6.obj",
+"assets/abo/B082QCPZDP/col7.obj",
+"assets/abo/B082QCPZDP/col8.obj"
+],
+"mass": 9.897385513400001,
+"mass_source": "measured",
+"density": 114.7091580206557,
+"material_class": "fabric",
+"material_from": "name",
+"friction": 0.6,
+"split": "test",
+"placement": "floor",
+"kind": "pouf"
+},
+{
+"name": "abo_B072ZMHBKQ",
+"source": "abo",
+"id": "B072ZMHBKQ",
+"title": "Amazon Brand \u2013 Rivet Mid-Century Modern Lacquer Side End Table Nightstand, Grey and Walnut",
+"product_type": "TABLE",
+"extent": [
+0.3700000047683716,
+0.28813834488391876,
+0.5077966451644897
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2538983225822449
+],
+"rxy": 0.2337688580747436,
+"volume": 0.018655642329418638,
+"n_coll": 9,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B072ZMHBKQ/vis0.obj",
+"texture": "assets/abo/B072ZMHBKQ/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B072ZMHBKQ/col0.obj",
+"assets/abo/B072ZMHBKQ/col1.obj",
+"assets/abo/B072ZMHBKQ/col2.obj",
+"assets/abo/B072ZMHBKQ/col3.obj",
+"assets/abo/B072ZMHBKQ/col4.obj",
+"assets/abo/B072ZMHBKQ/col5.obj",
+"assets/abo/B072ZMHBKQ/col6.obj",
+"assets/abo/B072ZMHBKQ/col7.obj",
+"assets/abo/B072ZMHBKQ/col8.obj"
+],
+"mass": 12.3739998536,
+"mass_source": "measured",
+"density": 663.2845782043684,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "train",
+"placement": "floor",
+"kind": "side_table"
+},
+{
+"name": "abo_B075Z96L53",
+"source": "abo",
+"id": "B075Z96L53",
+"title": "Amazon Brand \u2013 Stone & Beam Coastal Breeze Accent Side End Table, 27.5\"W, Natural and White",
+"product_type": "TABLE",
+"extent": [
+0.7000240087509155,
+0.7000240087509155,
+0.5323475003242493
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.26617375016212463
+],
+"rxy": 0.4941085363706177,
+"volume": 0.039254361812436134,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B075Z96L53/vis0.obj",
+"texture": "assets/abo/B075Z96L53/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B075Z96L53/col0.obj",
+"assets/abo/B075Z96L53/col1.obj",
+"assets/abo/B075Z96L53/col2.obj",
+"assets/abo/B075Z96L53/col3.obj",
+"assets/abo/B075Z96L53/col4.obj",
+"assets/abo/B075Z96L53/col5.obj",
+"assets/abo/B075Z96L53/col6.obj",
+"assets/abo/B075Z96L53/col7.obj",
+"assets/abo/B075Z96L53/col8.obj",
+"assets/abo/B075Z96L53/col9.obj",
+"assets/abo/B075Z96L53/col10.obj",
+"assets/abo/B075Z96L53/col11.obj",
+"assets/abo/B075Z96L53/col12.obj",
+"assets/abo/B075Z96L53/col13.obj",
+"assets/abo/B075Z96L53/col14.obj",
+"assets/abo/B075Z96L53/col15.obj",
+"assets/abo/B075Z96L53/col16.obj",
+"assets/abo/B075Z96L53/col17.obj",
+"assets/abo/B075Z96L53/col18.obj",
+"assets/abo/B075Z96L53/col19.obj",
+"assets/abo/B075Z96L53/col20.obj",
+"assets/abo/B075Z96L53/col21.obj",
+"assets/abo/B075Z96L53/col22.obj",
+"assets/abo/B075Z96L53/col23.obj"
+],
+"mass": 11.33980925,
+"mass_source": "measured",
+"density": 288.8802346140155,
+"material_class": "wood",
+"material_from": "listing",
+"friction": 0.45,
+"split": "train",
+"placement": "floor",
+"kind": "side_table"
+},
+{
+"name": "abo_B07DBG25XB",
+"source": "abo",
+"id": "B07DBG25XB",
+"title": "Amazon Brand \u2013 Ravenna Home Justin Rustic Side End Table, 20\"W, Wood Grain",
+"product_type": "TABLE",
+"extent": [
+0.5073596239089966,
+0.5034589171409607,
+0.5889795422554016
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.2944897711277008
+],
+"rxy": 0.3572055366732026,
+"volume": 0.024396479083793596,
+"n_coll": 10,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/abo/B07DBG25XB/vis0.obj",
+"texture": "assets/abo/B07DBG25XB/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/abo/B07DBG25XB/col0.obj",
+"assets/abo/B07DBG25XB/col1.obj",
+"assets/abo/B07DBG25XB/col2.obj",
+"assets/abo/B07DBG25XB/col3.obj",
+"assets/abo/B07DBG25XB/col4.obj",
+"assets/abo/B07DBG25XB/col5.obj",
+"assets/abo/B07DBG25XB/col6.obj",
+"assets/abo/B07DBG25XB/col7.obj",
+"assets/abo/B07DBG25XB/col8.obj",
+"assets/abo/B07DBG25XB/col9.obj"
+],
+"mass": 6.486370891000001,
+"mass_source": "measured",
+"density": 265.873238048881,
+"material_class": "metal",
+"material_from": "listing",
+"friction": 0.3,
+"split": "train",
+"placement": "floor",
+"kind": "side_table"
+}
+]

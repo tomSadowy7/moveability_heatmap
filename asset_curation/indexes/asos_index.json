@@ -1,0 +1,2293 @@
+[
+{
+"name": "asos_Alcohol_Wipes",
+"source": "asos",
+"id": "Alcohol_Wipes",
+"title": "Alcohol Wipes",
+"extent": [
+0.06670994457191776,
+0.035607403507114964,
+0.10699999999999998
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05349999999999999
+],
+"rxy": 0.03634102327813464,
+"volume": 0.00021551472643035094,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Alcohol_Wipes/vis0.obj",
+"texture": "assets/asos/Alcohol_Wipes/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Alcohol_Wipes/col0.obj"
+],
+"mass": 0.045,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 208.8024365914637,
+"published_dims": [
+0.107,
+0.066,
+0.03
+],
+"scale_residual": 0.18691345023716543,
+"split": "train"
+},
+{
+"name": "asos_Aluminum_Foil",
+"source": "asos",
+"id": "Aluminum_Foil",
+"title": "Aluminum Foil",
+"extent": [
+0.31199999999999994,
+0.07108207405715108,
+0.06973587773869189
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.034867938869345944
+],
+"rxy": 0.1573524608395956,
+"volume": 0.0009527223423597426,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Aluminum_Foil/vis0.obj",
+"texture": "assets/asos/Aluminum_Foil/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Aluminum_Foil/col0.obj"
+],
+"mass": 0.162,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 170.03904789169908,
+"published_dims": [
+0.312,
+0.052,
+0.051
+],
+"scale_residual": 0.36737015173905707,
+"split": "train"
+},
+{
+"name": "asos_BBQ_Sauce",
+"source": "asos",
+"id": "BBQ_Sauce",
+"title": "BBQ Sauce",
+"extent": [
+0.0718515820780287,
+0.06917029113784727,
+0.22500000000000003
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.11250000000000002
+],
+"rxy": 0.03940548366354716,
+"volume": 0.0005885359908498796,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/BBQ_Sauce/vis0.obj",
+"texture": "assets/asos/BBQ_Sauce/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/BBQ_Sauce/col0.obj",
+"assets/asos/BBQ_Sauce/col1.obj",
+"assets/asos/BBQ_Sauce/col2.obj"
+],
+"mass": 0.632,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1073.8510640400357,
+"published_dims": [
+0.225,
+0.068,
+0.068
+],
+"scale_residual": 0.05664091291218676,
+"split": "train"
+},
+{
+"name": "asos_Baked_Beans",
+"source": "asos",
+"id": "Baked_Beans",
+"title": "Baked Beans",
+"extent": [
+0.07678517723085507,
+0.07515998568265282,
+0.10899999999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05449999999999999
+],
+"rxy": 0.039009454151783494,
+"volume": 0.0004446319590436922,
+"n_coll": 8,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Baked_Beans/vis0.obj",
+"texture": "assets/asos/Baked_Beans/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Baked_Beans/col0.obj",
+"assets/asos/Baked_Beans/col1.obj",
+"assets/asos/Baked_Beans/col2.obj",
+"assets/asos/Baked_Beans/col3.obj",
+"assets/asos/Baked_Beans/col4.obj",
+"assets/asos/Baked_Beans/col5.obj",
+"assets/asos/Baked_Beans/col6.obj",
+"assets/asos/Baked_Beans/col7.obj"
+],
+"mass": 0.485,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1090.789787227915,
+"published_dims": [
+0.109,
+0.075,
+0.075
+],
+"scale_residual": 0.023802363078067712,
+"split": "train"
+},
+{
+"name": "asos_Bathroom_Cleaner",
+"source": "asos",
+"id": "Bathroom_Cleaner",
+"title": "Bathroom Cleaner",
+"extent": [
+0.11393528938413203,
+0.07002765486288923,
+0.258
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.129
+],
+"rxy": 0.05707310344353008,
+"volume": 0.001013999367208036,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Bathroom_Cleaner/vis0.obj",
+"texture": "assets/asos/Bathroom_Cleaner/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Bathroom_Cleaner/col0.obj",
+"assets/asos/Bathroom_Cleaner/col1.obj",
+"assets/asos/Bathroom_Cleaner/col2.obj",
+"assets/asos/Bathroom_Cleaner/col3.obj",
+"assets/asos/Bathroom_Cleaner/col4.obj",
+"assets/asos/Bathroom_Cleaner/col5.obj"
+],
+"mass": 0.654,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 644.9708166985699,
+"published_dims": [
+0.258,
+0.112,
+0.053
+],
+"scale_residual": 0.3212765068469665,
+"split": "train"
+},
+{
+"name": "asos_Bubbles",
+"source": "asos",
+"id": "Bubbles",
+"title": "Bubbles",
+"extent": [
+0.045246621617837664,
+0.04310886427811988,
+0.102
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.051
+],
+"rxy": 0.023608931753363184,
+"volume": 0.00013956169972459515,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Bubbles/vis0.obj",
+"texture": "assets/asos/Bubbles/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Bubbles/col0.obj",
+"assets/asos/Bubbles/col1.obj"
+],
+"mass": 0.121,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 867.000045419166,
+"published_dims": [
+0.102,
+0.042,
+0.042
+],
+"scale_residual": 0.07730051471042043,
+"split": "test"
+},
+{
+"name": "asos_Burger_Sauce",
+"source": "asos",
+"id": "Burger_Sauce",
+"title": "Burger Sauce",
+"extent": [
+0.07500314870320086,
+0.07351054721397288,
+0.15600000000000003
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07800000000000001
+],
+"rxy": 0.04067676554417145,
+"volume": 0.0004588701560017831,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Burger_Sauce/vis0.obj",
+"texture": "assets/asos/Burger_Sauce/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Burger_Sauce/col0.obj",
+"assets/asos/Burger_Sauce/col1.obj",
+"assets/asos/Burger_Sauce/col2.obj",
+"assets/asos/Burger_Sauce/col3.obj"
+],
+"mass": 0.477,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1039.5097474984764,
+"published_dims": [
+0.156,
+0.078,
+0.058
+],
+"scale_residual": 0.26742322782711825,
+"split": "train"
+},
+{
+"name": "asos_Chest_Rub_Ointment",
+"source": "asos",
+"id": "Chest_Rub_Ointment",
+"title": "Chest Rub Ointment",
+"extent": [
+0.06140092515535875,
+0.051875105166682034,
+0.068
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.034
+],
+"rxy": 0.03095391718930288,
+"volume": 0.0001066582825350574,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Chest_Rub_Ointment/vis0.obj",
+"texture": "assets/asos/Chest_Rub_Ointment/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Chest_Rub_Ointment/col0.obj",
+"assets/asos/Chest_Rub_Ointment/col1.obj",
+"assets/asos/Chest_Rub_Ointment/col2.obj",
+"assets/asos/Chest_Rub_Ointment/col3.obj",
+"assets/asos/Chest_Rub_Ointment/col4.obj",
+"assets/asos/Chest_Rub_Ointment/col5.obj",
+"assets/asos/Chest_Rub_Ointment/col6.obj"
+],
+"mass": 0.123,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1153.215644172512,
+"published_dims": [
+0.068,
+0.06,
+0.06
+],
+"scale_residual": 0.1354149138886327,
+"split": "train"
+},
+{
+"name": "asos_Condensed_Milk",
+"source": "asos",
+"id": "Condensed_Milk",
+"title": "Condensed Milk",
+"extent": [
+0.07354620835780076,
+0.07148676495581978,
+0.08400000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04200000000000001
+],
+"rxy": 0.038424059638234344,
+"volume": 0.00026641934065083095,
+"n_coll": 17,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Condensed_Milk/vis0.obj",
+"texture": "assets/asos/Condensed_Milk/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Condensed_Milk/col0.obj",
+"assets/asos/Condensed_Milk/col1.obj",
+"assets/asos/Condensed_Milk/col2.obj",
+"assets/asos/Condensed_Milk/col3.obj",
+"assets/asos/Condensed_Milk/col4.obj",
+"assets/asos/Condensed_Milk/col5.obj",
+"assets/asos/Condensed_Milk/col6.obj",
+"assets/asos/Condensed_Milk/col7.obj",
+"assets/asos/Condensed_Milk/col8.obj",
+"assets/asos/Condensed_Milk/col9.obj",
+"assets/asos/Condensed_Milk/col10.obj",
+"assets/asos/Condensed_Milk/col11.obj",
+"assets/asos/Condensed_Milk/col12.obj",
+"assets/asos/Condensed_Milk/col13.obj",
+"assets/asos/Condensed_Milk/col14.obj",
+"assets/asos/Condensed_Milk/col15.obj",
+"assets/asos/Condensed_Milk/col16.obj"
+],
+"mass": 0.445,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1670.29915663374,
+"published_dims": [
+0.084,
+0.075,
+0.075
+],
+"scale_residual": 0.04684313392240291,
+"split": "train"
+},
+{
+"name": "asos_Cookies",
+"source": "asos",
+"id": "Cookies",
+"title": "Cookies",
+"extent": [
+0.14803801388491128,
+0.09720969770821618,
+0.21100000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10550000000000001
+],
+"rxy": 0.08410941161174612,
+"volume": 0.0021297439974423044,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Cookies/vis0.obj",
+"texture": "assets/asos/Cookies/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Cookies/col0.obj"
+],
+"mass": 0.474,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 222.56196076582242,
+"published_dims": [
+0.211,
+0.149,
+0.068
+],
+"scale_residual": 0.4295543780620028,
+"split": "train"
+},
+{
+"name": "asos_Crackers",
+"source": "asos",
+"id": "Crackers",
+"title": "Crackers",
+"extent": [
+0.2569077034550866,
+0.06268921908816176,
+0.08597736595289548
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04298868297644774
+],
+"rxy": 0.13098285954092426,
+"volume": 0.0010083887062403126,
+"n_coll": 7,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Crackers/vis0.obj",
+"texture": "assets/asos/Crackers/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Crackers/col0.obj",
+"assets/asos/Crackers/col1.obj",
+"assets/asos/Crackers/col2.obj",
+"assets/asos/Crackers/col3.obj",
+"assets/asos/Crackers/col4.obj",
+"assets/asos/Crackers/col5.obj",
+"assets/asos/Crackers/col6.obj"
+],
+"mass": 0.128,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 126.93517807952907,
+"published_dims": [
+0.265,
+0.077,
+0.048
+],
+"scale_residual": 0.31424398493339845,
+"split": "train"
+},
+{
+"name": "asos_Crisp_Bread",
+"source": "asos",
+"id": "Crisp_Bread",
+"title": "Crisp Bread",
+"extent": [
+0.162,
+0.06230105259253685,
+0.15088582600074035
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07544291300037018
+],
+"rxy": 0.08308805206778425,
+"volume": 0.0009268279952693501,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Crisp_Bread/vis0.obj",
+"texture": "assets/asos/Crisp_Bread/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Crisp_Bread/col0.obj",
+"assets/asos/Crisp_Bread/col1.obj"
+],
+"mass": 0.158,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 170.47391836074485,
+"published_dims": [
+0.162,
+0.135,
+0.066
+],
+"scale_residual": 0.11767278519066893,
+"split": "train"
+},
+{
+"name": "asos_Diced_Tomatoes_Can",
+"source": "asos",
+"id": "Diced_Tomatoes_Can",
+"title": "Diced Tomatoes Can",
+"extent": [
+0.07624973658914608,
+0.07192992474620319,
+0.109
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0545
+],
+"rxy": 0.03857773152174541,
+"volume": 0.00041318551912528415,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Diced_Tomatoes_Can/vis0.obj",
+"texture": "assets/asos/Diced_Tomatoes_Can/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Diced_Tomatoes_Can/col0.obj",
+"assets/asos/Diced_Tomatoes_Can/col1.obj",
+"assets/asos/Diced_Tomatoes_Can/col2.obj",
+"assets/asos/Diced_Tomatoes_Can/col3.obj",
+"assets/asos/Diced_Tomatoes_Can/col4.obj",
+"assets/asos/Diced_Tomatoes_Can/col5.obj",
+"assets/asos/Diced_Tomatoes_Can/col6.obj",
+"assets/asos/Diced_Tomatoes_Can/col7.obj",
+"assets/asos/Diced_Tomatoes_Can/col8.obj",
+"assets/asos/Diced_Tomatoes_Can/col9.obj",
+"assets/asos/Diced_Tomatoes_Can/col10.obj"
+],
+"mass": 0.471,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1139.923782898078,
+"published_dims": [
+0.109,
+0.075,
+0.075
+],
+"scale_residual": 0.04093433671729074,
+"split": "train"
+},
+{
+"name": "asos_Dishwasher_Powder",
+"source": "asos",
+"id": "Dishwasher_Powder",
+"title": "Dishwasher Powder",
+"extent": [
+0.14322380581053784,
+0.07153827798736376,
+0.21999999999999997
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10999999999999999
+],
+"rxy": 0.07296755899126393,
+"volume": 0.0011847484065843166,
+"n_coll": 9,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Dishwasher_Powder/vis0.obj",
+"texture": "assets/asos/Dishwasher_Powder/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Dishwasher_Powder/col0.obj",
+"assets/asos/Dishwasher_Powder/col1.obj",
+"assets/asos/Dishwasher_Powder/col2.obj",
+"assets/asos/Dishwasher_Powder/col3.obj",
+"assets/asos/Dishwasher_Powder/col4.obj",
+"assets/asos/Dishwasher_Powder/col5.obj",
+"assets/asos/Dishwasher_Powder/col6.obj",
+"assets/asos/Dishwasher_Powder/col7.obj",
+"assets/asos/Dishwasher_Powder/col8.obj"
+],
+"mass": 1.128,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 952.1008795884985,
+"published_dims": [
+0.22,
+0.14,
+0.065
+],
+"scale_residual": 0.1005888921132887,
+"split": "train"
+},
+{
+"name": "asos_Dishwashing_Liquid",
+"source": "asos",
+"id": "Dishwashing_Liquid",
+"title": "Dishwashing Liquid",
+"extent": [
+0.0932337268280304,
+0.050091881194882885,
+0.20899999999999996
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10449999999999998
+],
+"rxy": 0.04714419141334329,
+"volume": 0.0006057896389354874,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Dishwashing_Liquid/vis0.obj",
+"texture": "assets/asos/Dishwashing_Liquid/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Dishwashing_Liquid/col0.obj",
+"assets/asos/Dishwashing_Liquid/col1.obj"
+],
+"mass": 0.51,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 841.8763993656082,
+"published_dims": [
+0.209,
+0.091,
+0.043
+],
+"scale_residual": 0.1649274696484393,
+"split": "train"
+},
+{
+"name": "asos_Disinfectant_Bleach_Cleaner",
+"source": "asos",
+"id": "Disinfectant_Bleach_Cleaner",
+"title": "Disinfectant Bleach Cleaner",
+"extent": [
+0.09507267482880447,
+0.0942030383292858,
+0.293
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1465
+],
+"rxy": 0.04966026236693681,
+"volume": 0.0015407277806966891,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Disinfectant_Bleach_Cleaner/vis0.obj",
+"texture": "assets/asos/Disinfectant_Bleach_Cleaner/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Disinfectant_Bleach_Cleaner/col0.obj",
+"assets/asos/Disinfectant_Bleach_Cleaner/col1.obj",
+"assets/asos/Disinfectant_Bleach_Cleaner/col2.obj"
+],
+"mass": 1.458,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 946.3060368397581,
+"published_dims": [
+0.293,
+0.085,
+0.085
+],
+"scale_residual": 0.11850205680946435,
+"split": "train"
+},
+{
+"name": "asos_Disposable_Gloves",
+"source": "asos",
+"id": "Disposable_Gloves",
+"title": "Disposable Gloves",
+"extent": [
+0.22,
+0.060108059397677854,
+0.10699105129323462
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05349552564661731
+],
+"rxy": 0.11295142550704185,
+"volume": 0.0010525537433095393,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Disposable_Gloves/vis0.obj",
+"texture": "assets/asos/Disposable_Gloves/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Disposable_Gloves/col0.obj"
+],
+"mass": 0.373,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 354.3762039429721,
+"published_dims": [
+0.22,
+0.097,
+0.049
+],
+"scale_residual": 0.2266950897485278,
+"split": "train"
+},
+{
+"name": "asos_Electrolyte_Tablets",
+"source": "asos",
+"id": "Electrolyte_Tablets",
+"title": "Electrolyte Tablets",
+"extent": [
+0.15087083427050627,
+0.05086835485862887,
+0.05130607137053056
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.02565303568526528
+],
+"rxy": 0.07833128728909099,
+"volume": 0.00022915392500201079,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Electrolyte_Tablets/vis0.obj",
+"texture": "assets/asos/Electrolyte_Tablets/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Electrolyte_Tablets/col0.obj"
+],
+"mass": 0.094,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 410.2046255553998,
+"published_dims": [
+0.151,
+0.038,
+0.038
+],
+"scale_residual": 0.3476836640303378,
+"split": "train"
+},
+{
+"name": "asos_Fish_Flakes",
+"source": "asos",
+"id": "Fish_Flakes",
+"title": "Fish Flakes",
+"extent": [
+0.06480505181103835,
+0.059528827842452385,
+0.11500000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05750000000000001
+],
+"rxy": 0.03339681109855633,
+"volume": 0.0002681407991774051,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Fish_Flakes/vis0.obj",
+"texture": "assets/asos/Fish_Flakes/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Fish_Flakes/col0.obj",
+"assets/asos/Fish_Flakes/col1.obj",
+"assets/asos/Fish_Flakes/col2.obj",
+"assets/asos/Fish_Flakes/col3.obj",
+"assets/asos/Fish_Flakes/col4.obj",
+"assets/asos/Fish_Flakes/col5.obj",
+"assets/asos/Fish_Flakes/col6.obj",
+"assets/asos/Fish_Flakes/col7.obj",
+"assets/asos/Fish_Flakes/col8.obj",
+"assets/asos/Fish_Flakes/col9.obj",
+"assets/asos/Fish_Flakes/col10.obj",
+"assets/asos/Fish_Flakes/col11.obj"
+],
+"mass": 0.07,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 261.05687838159673,
+"published_dims": [
+0.115,
+0.06,
+0.06
+],
+"scale_residual": 0.08008419685063894,
+"split": "train"
+},
+{
+"name": "asos_Glow_Sticks",
+"source": "asos",
+"id": "Glow_Sticks",
+"title": "Glow Sticks",
+"extent": [
+0.04101045674217775,
+0.03446092024524795,
+0.22000000000000003
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.11000000000000001
+],
+"rxy": 0.020904131466486283,
+"volume": 0.00019465902717572155,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Glow_Sticks/vis0.obj",
+"texture": "assets/asos/Glow_Sticks/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Glow_Sticks/col0.obj"
+],
+"mass": 0.096,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 493.17003887695074,
+"published_dims": [
+0.22,
+0.03,
+0.03
+],
+"scale_residual": 0.3670152247392582,
+"split": "train"
+},
+{
+"name": "asos_Gravy_Mix",
+"source": "asos",
+"id": "Gravy_Mix",
+"title": "Gravy Mix",
+"extent": [
+0.08270778406982388,
+0.057869158186288,
+0.19100000000000006
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.09550000000000003
+],
+"rxy": 0.04714306624499616,
+"volume": 0.0007008144937566489,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Gravy_Mix/vis0.obj",
+"texture": "assets/asos/Gravy_Mix/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Gravy_Mix/col0.obj"
+],
+"mass": 0.45,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 642.1100077251801,
+"published_dims": [
+0.191,
+0.08,
+0.043
+],
+"scale_residual": 0.3457943764253024,
+"split": "train"
+},
+{
+"name": "asos_Hazelnut_Spread",
+"source": "asos",
+"id": "Hazelnut_Spread",
+"title": "Hazelnut Spread",
+"extent": [
+0.07935853238211768,
+0.06872573713333065,
+0.1
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.05
+],
+"rxy": 0.040284733316527564,
+"volume": 0.0003312463058111837,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Hazelnut_Spread/vis0.obj",
+"texture": "assets/asos/Hazelnut_Spread/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Hazelnut_Spread/col0.obj",
+"assets/asos/Hazelnut_Spread/col1.obj",
+"assets/asos/Hazelnut_Spread/col2.obj",
+"assets/asos/Hazelnut_Spread/col3.obj",
+"assets/asos/Hazelnut_Spread/col4.obj",
+"assets/asos/Hazelnut_Spread/col5.obj",
+"assets/asos/Hazelnut_Spread/col6.obj",
+"assets/asos/Hazelnut_Spread/col7.obj",
+"assets/asos/Hazelnut_Spread/col8.obj",
+"assets/asos/Hazelnut_Spread/col9.obj",
+"assets/asos/Hazelnut_Spread/col10.obj"
+],
+"mass": 0.441,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1331.33560212858,
+"published_dims": [
+0.1,
+0.082,
+0.065
+],
+"scale_residual": 0.05731903282047135,
+"split": "train"
+},
+{
+"name": "asos_Ibuprofen",
+"source": "asos",
+"id": "Ibuprofen",
+"title": "Ibuprofen",
+"extent": [
+0.12505781550524772,
+0.020750777886540707,
+0.05061018124331129
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.025305090621655646
+],
+"rxy": 0.06296302520390952,
+"volume": 0.00012511194555134587,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Ibuprofen/vis0.obj",
+"texture": "assets/asos/Ibuprofen/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Ibuprofen/col0.obj"
+],
+"mass": 0.018,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 143.87115411463895,
+"published_dims": [
+0.125,
+0.049,
+0.019
+],
+"scale_residual": 0.10189806003153712,
+"split": "test"
+},
+{
+"name": "asos_Intimate_Wash",
+"source": "asos",
+"id": "Intimate_Wash",
+"title": "Intimate Wash",
+"extent": [
+0.07480619773192651,
+0.045910082606359245,
+0.179
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0895
+],
+"rxy": 0.03814709526549243,
+"volume": 0.0003593431303359837,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Intimate_Wash/vis0.obj",
+"texture": "assets/asos/Intimate_Wash/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Intimate_Wash/col0.obj",
+"assets/asos/Intimate_Wash/col1.obj",
+"assets/asos/Intimate_Wash/col2.obj"
+],
+"mass": 0.289,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 804.2452341576328,
+"published_dims": [
+0.179,
+0.067,
+0.04
+],
+"scale_residual": 0.1477520651589812,
+"split": "train"
+},
+{
+"name": "asos_Jelly",
+"source": "asos",
+"id": "Jelly",
+"title": "Jelly",
+"extent": [
+0.0939779882833962,
+0.03492794060586754,
+0.07045527513742501
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.03522763756871251
+],
+"rxy": 0.04931042711215012,
+"volume": 0.00018398366552576802,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Jelly/vis0.obj",
+"texture": "assets/asos/Jelly/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Jelly/col0.obj"
+],
+"mass": 0.097,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 527.2207167022367,
+"published_dims": [
+0.094,
+0.066,
+0.029
+],
+"scale_residual": 0.20617802833887744,
+"split": "train"
+},
+{
+"name": "asos_Medistrips",
+"source": "asos",
+"id": "Medistrips",
+"title": "Medistrips",
+"extent": [
+0.07908996646642458,
+0.023105427827997342,
+0.09606816099655094
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04803408049827547
+],
+"rxy": 0.03992679446612781,
+"volume": 0.0001418175118926396,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Medistrips/vis0.obj",
+"texture": "assets/asos/Medistrips/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Medistrips/col0.obj",
+"assets/asos/Medistrips/col1.obj"
+],
+"mass": 0.013,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 91.6670996868244,
+"published_dims": [
+0.096,
+0.074,
+0.022
+],
+"scale_residual": 0.06187206194293693,
+"split": "train"
+},
+{
+"name": "asos_Milk",
+"source": "asos",
+"id": "Milk",
+"title": "Milk",
+"extent": [
+0.09140984184997628,
+0.06612758005102527,
+0.197
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0985
+],
+"rxy": 0.052516224097600005,
+"volume": 0.0009138322875232762,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Milk/vis0.obj",
+"texture": "assets/asos/Milk/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Milk/col0.obj",
+"assets/asos/Milk/col1.obj",
+"assets/asos/Milk/col2.obj",
+"assets/asos/Milk/col3.obj"
+],
+"mass": 1.074,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1175.270358317958,
+"published_dims": [
+0.197,
+0.092,
+0.058
+],
+"scale_residual": 0.14013069053491845,
+"split": "train"
+},
+{
+"name": "asos_Milk_Biscuits",
+"source": "asos",
+"id": "Milk_Biscuits",
+"title": "Milk Biscuits",
+"extent": [
+0.17499999999999996,
+0.059323265792201915,
+0.07410894508985046
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.03705447254492523
+],
+"rxy": 0.09028623213565788,
+"volume": 0.0004986329510489821,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Milk_Biscuits/vis0.obj",
+"texture": "assets/asos/Milk_Biscuits/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Milk_Biscuits/col0.obj",
+"assets/asos/Milk_Biscuits/col1.obj",
+"assets/asos/Milk_Biscuits/col2.obj",
+"assets/asos/Milk_Biscuits/col3.obj"
+],
+"mass": 0.221,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 443.21178440991264,
+"published_dims": [
+0.175,
+0.064,
+0.045
+],
+"scale_residual": 0.318294795382265,
+"split": "train"
+},
+{
+"name": "asos_Nail_Polish_Remover",
+"source": "asos",
+"id": "Nail_Polish_Remover",
+"title": "Nail Polish Remover",
+"extent": [
+0.05314985872745867,
+0.04701202261478618,
+0.14599999999999996
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07299999999999998
+],
+"rxy": 0.0291476139752155,
+"volume": 0.0001682821012771994,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Nail_Polish_Remover/vis0.obj",
+"texture": "assets/asos/Nail_Polish_Remover/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Nail_Polish_Remover/col0.obj",
+"assets/asos/Nail_Polish_Remover/col1.obj"
+],
+"mass": 0.134,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 796.2819514552598,
+"published_dims": [
+0.146,
+0.058,
+0.038
+],
+"scale_residual": 0.2371584898627941,
+"split": "test"
+},
+{
+"name": "asos_Noodle_Cup",
+"source": "asos",
+"id": "Noodle_Cup",
+"title": "Noodle Cup",
+"extent": [
+0.0925136217669576,
+0.09161482249937962,
+0.106
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.053
+],
+"rxy": 0.046410195347213835,
+"volume": 0.00048288618147250377,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Noodle_Cup/vis0.obj",
+"texture": "assets/asos/Noodle_Cup/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Noodle_Cup/col0.obj",
+"assets/asos/Noodle_Cup/col1.obj",
+"assets/asos/Noodle_Cup/col2.obj",
+"assets/asos/Noodle_Cup/col3.obj"
+],
+"mass": 0.094,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 194.66284935584244,
+"published_dims": [
+0.106,
+0.095,
+0.095
+],
+"scale_residual": 0.03563344737495133,
+"split": "test"
+},
+{
+"name": "asos_Resealable_Bags",
+"source": "asos",
+"id": "Resealable_Bags",
+"title": "Resealable Bags",
+"extent": [
+0.237,
+0.05105105318106797,
+0.10040657132146519
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.050203285660732594
+],
+"rxy": 0.1193579421882275,
+"volume": 0.0010392362952993423,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Resealable_Bags/vis0.obj",
+"texture": "assets/asos/Resealable_Bags/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Resealable_Bags/col0.obj"
+],
+"mass": 0.196,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 188.60003339620084,
+"published_dims": [
+0.237,
+0.091,
+0.046
+],
+"scale_residual": 0.10980550393626043,
+"split": "train"
+},
+{
+"name": "asos_Rice_Bars",
+"source": "asos",
+"id": "Rice_Bars",
+"title": "Rice Bars",
+"extent": [
+0.1555775200147735,
+0.04862164249541201,
+0.15600000000000003
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07800000000000001
+],
+"rxy": 0.07916046233476143,
+"volume": 0.0009683059318189059,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Rice_Bars/vis0.obj",
+"texture": "assets/asos/Rice_Bars/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Rice_Bars/col0.obj"
+],
+"mass": 0.17,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 175.5643484292872,
+"published_dims": [
+0.156,
+0.156,
+0.039
+],
+"scale_residual": 0.2467087819336411,
+"split": "test"
+},
+{
+"name": "asos_Rubbish_Bags",
+"source": "asos",
+"id": "Rubbish_Bags",
+"title": "Rubbish Bags",
+"extent": [
+0.07531170688059276,
+0.07258361518177936,
+0.131
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0655
+],
+"rxy": 0.039416323103732984,
+"volume": 0.000473356092210812,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Rubbish_Bags/vis0.obj",
+"texture": "assets/asos/Rubbish_Bags/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Rubbish_Bags/col0.obj"
+],
+"mass": 0.262,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 553.4945135623536,
+"published_dims": [
+0.131,
+0.056,
+0.056
+],
+"scale_residual": 0.3448519085820134,
+"split": "train"
+},
+{
+"name": "asos_Salt",
+"source": "asos",
+"id": "Salt",
+"title": "Salt",
+"extent": [
+0.0836955145727577,
+0.08358559320175304,
+0.20499999999999996
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10249999999999998
+],
+"rxy": 0.04207122726724121,
+"volume": 0.000820827532566233,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Salt/vis0.obj",
+"texture": "assets/asos/Salt/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Salt/col0.obj"
+],
+"mass": 0.829,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1009.9563758640218,
+"published_dims": [
+0.205,
+0.083,
+0.083
+],
+"scale_residual": 0.008379693647682984,
+"split": "train"
+},
+{
+"name": "asos_Scotch_Finger_Biscuits",
+"source": "asos",
+"id": "Scotch_Finger_Biscuits",
+"title": "Scotch Finger Biscuits",
+"extent": [
+0.16999999999999998,
+0.05633228610973186,
+0.08375709023073377
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.041878545115366886
+],
+"rxy": 0.08773500506187887,
+"volume": 0.0005118593525553327,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Scotch_Finger_Biscuits/vis0.obj",
+"texture": "assets/asos/Scotch_Finger_Biscuits/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Scotch_Finger_Biscuits/col0.obj"
+],
+"mass": 0.257,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 502.0910504360042,
+"published_dims": [
+0.17,
+0.075,
+0.044
+],
+"scale_residual": 0.2802792297666332,
+"split": "train"
+},
+{
+"name": "asos_Soap_Box",
+"source": "asos",
+"id": "Soap_Box",
+"title": "Soap Box",
+"extent": [
+0.184,
+0.06196444721778864,
+0.06560946451613907
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.032804732258069534
+],
+"rxy": 0.09510514260801786,
+"volume": 0.0006115592677832833,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Soap_Box/vis0.obj",
+"texture": "assets/asos/Soap_Box/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Soap_Box/col0.obj"
+],
+"mass": 0.505,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 825.7580689284159,
+"published_dims": [
+0.184,
+0.062,
+0.054
+],
+"scale_residual": 0.14748976329238217,
+"split": "train"
+},
+{
+"name": "asos_Soup_Box",
+"source": "asos",
+"id": "Soup_Box",
+"title": "Soup Box",
+"extent": [
+0.11806180408217981,
+0.03362894428042185,
+0.14900000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.07450000000000001
+],
+"rxy": 0.059643942831596033,
+"volume": 0.0004496341876989421,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Soup_Box/vis0.obj",
+"texture": "assets/asos/Soup_Box/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Soup_Box/col0.obj"
+],
+"mass": 0.089,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 197.93868534656667,
+"published_dims": [
+0.149,
+0.11,
+0.03
+],
+"scale_residual": 0.12096480934739517,
+"split": "train"
+},
+{
+"name": "asos_Stacked_Chips",
+"source": "asos",
+"id": "Stacked_Chips",
+"title": "Stacked Chips",
+"extent": [
+0.0947780410349097,
+0.09409105214235494,
+0.23299999999999998
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.11649999999999999
+],
+"rxy": 0.052345760370903986,
+"volume": 0.0010584035599935585,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Stacked_Chips/vis0.obj",
+"texture": "assets/asos/Stacked_Chips/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Stacked_Chips/col0.obj"
+],
+"mass": 0.183,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 172.90191276483776,
+"published_dims": [
+0.233,
+0.072,
+0.072
+],
+"scale_residual": 0.3163616810404124,
+"split": "train"
+},
+{
+"name": "asos_Sunscreen_Roll_On",
+"source": "asos",
+"id": "Sunscreen_Roll_On",
+"title": "Sunscreen Roll On",
+"extent": [
+0.04660590368349761,
+0.04477269879827599,
+0.10700000000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.053500000000000006
+],
+"rxy": 0.024828352455097926,
+"volume": 0.00015785630926813568,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Sunscreen_Roll_On/vis0.obj",
+"texture": "assets/asos/Sunscreen_Roll_On/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Sunscreen_Roll_On/col0.obj",
+"assets/asos/Sunscreen_Roll_On/col1.obj",
+"assets/asos/Sunscreen_Roll_On/col2.obj",
+"assets/asos/Sunscreen_Roll_On/col3.obj"
+],
+"mass": 0.105,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 665.1618835307138,
+"published_dims": [
+0.107,
+0.045,
+0.045
+],
+"scale_residual": 0.03568674852216924,
+"split": "train"
+},
+{
+"name": "asos_Tampons",
+"source": "asos",
+"id": "Tampons",
+"title": "Tampons",
+"extent": [
+0.10658906629005446,
+0.07219164435790695,
+0.07227450250907226
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.03613725125453613
+],
+"rxy": 0.06253082025597013,
+"volume": 0.0003041010151612294,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Tampons/vis0.obj",
+"texture": "assets/asos/Tampons/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Tampons/col0.obj"
+],
+"mass": 0.095,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 312.3961948947541,
+"published_dims": [
+0.107,
+0.054,
+0.054
+],
+"scale_residual": 0.33709043642712677,
+"split": "train"
+},
+{
+"name": "asos_Tea",
+"source": "asos",
+"id": "Tea",
+"title": "Tea",
+"extent": [
+0.159,
+0.06595968070954891,
+0.0963846058093953
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04819230290469765
+],
+"rxy": 0.0850461054027313,
+"volume": 0.0007551433931750751,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Tea/vis0.obj",
+"texture": "assets/asos/Tea/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Tea/col0.obj"
+],
+"mass": 0.129,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 170.82848259799604,
+"published_dims": [
+0.159,
+0.083,
+0.061
+],
+"scale_residual": 0.16126031095656979,
+"split": "train"
+},
+{
+"name": "asos_Toilet_Cleaner",
+"source": "asos",
+"id": "Toilet_Cleaner",
+"title": "Toilet Cleaner",
+"extent": [
+0.09465568385178597,
+0.0669461821691,
+0.246
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.123
+],
+"rxy": 0.0485924322616269,
+"volume": 0.0008836045764865248,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Toilet_Cleaner/vis0.obj",
+"texture": "assets/asos/Toilet_Cleaner/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Toilet_Cleaner/col0.obj",
+"assets/asos/Toilet_Cleaner/col1.obj"
+],
+"mass": 0.761,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 861.2449734313994,
+"published_dims": [
+0.246,
+0.091,
+0.055
+],
+"scale_residual": 0.21720331216545463,
+"split": "train"
+},
+{
+"name": "asos_Toothbrush_Case",
+"source": "asos",
+"id": "Toothbrush_Case",
+"title": "Toothbrush Case",
+"extent": [
+0.029519520108350423,
+0.02811293056595733,
+0.20799999999999996
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.10399999999999998
+],
+"rxy": 0.017079154732600844,
+"volume": 0.00012467643183721743,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Toothbrush_Case/vis0.obj",
+"texture": "assets/asos/Toothbrush_Case/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Toothbrush_Case/col0.obj"
+],
+"mass": 0.024,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 192.49829054568522,
+"published_dims": [
+0.208,
+0.03,
+0.02
+],
+"scale_residual": 0.4056465282978665,
+"split": "train"
+},
+{
+"name": "asos_Toothpaste",
+"source": "asos",
+"id": "Toothpaste",
+"title": "Toothpaste",
+"extent": [
+0.206,
+0.062497302238511965,
+0.0540463411985019
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.02702317059925095
+],
+"rxy": 0.10612392719261325,
+"volume": 0.0004667141776828607,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Toothpaste/vis0.obj",
+"texture": "assets/asos/Toothpaste/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Toothpaste/col0.obj"
+],
+"mass": 0.169,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 362.1059913779565,
+"published_dims": [
+0.206,
+0.052,
+0.04
+],
+"scale_residual": 0.3511585299625475,
+"split": "train"
+},
+{
+"name": "asos_Tuna_Can",
+"source": "asos",
+"id": "Tuna_Can",
+"title": "Tuna Can",
+"extent": [
+0.068,
+0.0671801968517726,
+0.046480017008473
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0232400085042365
+],
+"rxy": 0.03473357174804756,
+"volume": 0.00012070067743383232,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Tuna_Can/vis0.obj",
+"texture": "assets/asos/Tuna_Can/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Tuna_Can/col0.obj",
+"assets/asos/Tuna_Can/col1.obj",
+"assets/asos/Tuna_Can/col2.obj",
+"assets/asos/Tuna_Can/col3.obj",
+"assets/asos/Tuna_Can/col4.obj",
+"assets/asos/Tuna_Can/col5.obj",
+"assets/asos/Tuna_Can/col6.obj",
+"assets/asos/Tuna_Can/col7.obj",
+"assets/asos/Tuna_Can/col8.obj",
+"assets/asos/Tuna_Can/col9.obj",
+"assets/asos/Tuna_Can/col10.obj",
+"assets/asos/Tuna_Can/col11.obj",
+"assets/asos/Tuna_Can/col12.obj",
+"assets/asos/Tuna_Can/col13.obj",
+"assets/asos/Tuna_Can/col14.obj",
+"assets/asos/Tuna_Can/col15.obj",
+"assets/asos/Tuna_Can/col16.obj",
+"assets/asos/Tuna_Can/col17.obj",
+"assets/asos/Tuna_Can/col18.obj",
+"assets/asos/Tuna_Can/col19.obj",
+"assets/asos/Tuna_Can/col20.obj",
+"assets/asos/Tuna_Can/col21.obj",
+"assets/asos/Tuna_Can/col22.obj",
+"assets/asos/Tuna_Can/col23.obj"
+],
+"mass": 0.126,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 1043.904662996384,
+"published_dims": [
+0.068,
+0.068,
+0.039
+],
+"scale_residual": 0.191795307909564,
+"split": "test"
+},
+{
+"name": "asos_Wafers",
+"source": "asos",
+"id": "Wafers",
+"title": "Wafers",
+"extent": [
+0.21699999999999997,
+0.023973268259326944,
+0.08537489927026366
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.04268744963513183
+],
+"rxy": 0.10885110192161211,
+"volume": 0.000384921634641355,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Wafers/vis0.obj",
+"texture": "assets/asos/Wafers/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Wafers/col0.obj"
+],
+"mass": 0.14,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 363.7103955729662,
+"published_dims": [
+0.217,
+0.079,
+0.023
+],
+"scale_residual": 0.08069492747169194,
+"split": "train"
+},
+{
+"name": "asos_Water_Crackers",
+"source": "asos",
+"id": "Water_Crackers",
+"title": "Water Crackers",
+"extent": [
+0.23000000000000004,
+0.08758776083475078,
+0.09426536262014891
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.047132681310074455
+],
+"rxy": 0.12001329240540365,
+"volume": 0.0009794947456849945,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/asos/Water_Crackers/vis0.obj",
+"texture": "assets/asos/Water_Crackers/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/asos/Water_Crackers/col0.obj"
+],
+"mass": 0.161,
+"mass_source": "measured (ASOS, Chumbley et al. 2025)",
+"density": 164.37045804406756,
+"published_dims": [
+0.23,
+0.06,
+0.06
+],
+"scale_residual": 0.5710893770024819,
+"split": "train"
+}
+]

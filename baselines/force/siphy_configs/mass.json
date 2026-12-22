@@ -1,0 +1,17 @@
+{
+    "surface_cell_size": 0.01,
+    "depth_method": "depth_map",
+    "overwrite": true,
+    "patch_size": 56,
+    "source_point_stride": 10,
+    "dense_point_stride": 0,
+    "k":1,
+    "correction_factor": 60,
+    "split": "test",
+    "mats_load_name": "combine_detail_llm",
+    "testing": true,
+    "model": "mlp_attention",
+    "mlp_checkpoint": "checkpoints/mlp_attention_contrastive_stride10_one_mask_combined_L2_100.0_blip2_s0_e-1_train_bs8_contrastive_20250624_045722_1.pth",
+    "predict": true,
+    "evaluate": true
+}

@@ -1,0 +1,28 @@
+# downloaded / generated data (see README)
+assets/
+data/
+runs/
+logs/
+export/
+third_party/
+
+# environments / caches
+.venv/
+.uv_cache/
+.torch_cache/
+__pycache__/
+*.pyc
+*.tmp.npz
+MUJOCO_LOG.TXT
+
+# local-only (not part of the public code)
+figures/
+viz/
+scripts/
+*/checks/
+legacy/
+cond_branch/
+note.txt
+reach_net/demo.py
+reach_data/extra_labels.py
+baselines/reach/table_100.py

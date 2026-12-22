@@ -1,0 +1,2483 @@
+[
+{
+"name": "ycb_002_master_chef_can",
+"source": "ycb",
+"id": "002_master_chef_can",
+"title": "master chef can",
+"extent": [
+0.10252900000000001,
+0.102377,
+0.140177
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0700885
+],
+"rxy": 0.051416919613100125,
+"volume": 0.0011450760381164684,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/002_master_chef_can/vis0.obj",
+"texture": "assets/ycb/002_master_chef_can/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/002_master_chef_can/col0.obj",
+"assets/ycb/002_master_chef_can/col1.obj",
+"assets/ycb/002_master_chef_can/col2.obj",
+"assets/ycb/002_master_chef_can/col3.obj"
+],
+"mass": 0.414,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 361.54804241732904,
+"published_dims": [
+0.139,
+0.102,
+0.102
+],
+"split": "test"
+},
+{
+"name": "ycb_003_cracker_box",
+"source": "ycb",
+"id": "003_cracker_box",
+"title": "cracker box",
+"extent": [
+0.0718,
+0.16403600000000002,
+0.213437
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1067185
+],
+"rxy": 0.08681277594916545,
+"volume": 0.0022310314569093394,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/003_cracker_box/vis0.obj",
+"texture": "assets/ycb/003_cracker_box/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/003_cracker_box/col0.obj",
+"assets/ycb/003_cracker_box/col1.obj"
+],
+"mass": 0.411,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 184.2197243464064,
+"published_dims": [
+0.21,
+0.158,
+0.06
+],
+"split": "train"
+},
+{
+"name": "ycb_004_sugar_box",
+"source": "ycb",
+"id": "004_sugar_box",
+"title": "sugar box",
+"extent": [
+0.049496,
+0.094162,
+0.176015
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0880075
+],
+"rxy": 0.050575996332252314,
+"volume": 0.0006608954366008375,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/004_sugar_box/vis0.obj",
+"texture": "assets/ycb/004_sugar_box/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/004_sugar_box/col0.obj"
+],
+"mass": 0.514,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 777.7327116126568,
+"published_dims": [
+0.175,
+0.089,
+0.038
+],
+"split": "train"
+},
+{
+"name": "ycb_005_tomato_soup_can",
+"source": "ycb",
+"id": "005_tomato_soup_can",
+"title": "tomato soup can",
+"extent": [
+0.067911,
+0.067743,
+0.101855
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0509275
+],
+"rxy": 0.0344510759265948,
+"volume": 0.0003547997740080524,
+"n_coll": 16,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/005_tomato_soup_can/vis0.obj",
+"texture": "assets/ycb/005_tomato_soup_can/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/005_tomato_soup_can/col0.obj",
+"assets/ycb/005_tomato_soup_can/col1.obj",
+"assets/ycb/005_tomato_soup_can/col2.obj",
+"assets/ycb/005_tomato_soup_can/col3.obj",
+"assets/ycb/005_tomato_soup_can/col4.obj",
+"assets/ycb/005_tomato_soup_can/col5.obj",
+"assets/ycb/005_tomato_soup_can/col6.obj",
+"assets/ycb/005_tomato_soup_can/col7.obj",
+"assets/ycb/005_tomato_soup_can/col8.obj",
+"assets/ycb/005_tomato_soup_can/col9.obj",
+"assets/ycb/005_tomato_soup_can/col10.obj",
+"assets/ycb/005_tomato_soup_can/col11.obj",
+"assets/ycb/005_tomato_soup_can/col12.obj",
+"assets/ycb/005_tomato_soup_can/col13.obj",
+"assets/ycb/005_tomato_soup_can/col14.obj",
+"assets/ycb/005_tomato_soup_can/col15.obj"
+],
+"mass": 0.349,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 983.6533886633175,
+"published_dims": [
+0.101,
+0.066,
+0.066
+],
+"split": "train"
+},
+{
+"name": "ycb_006_mustard_bottle",
+"source": "ycb",
+"id": "006_mustard_bottle",
+"title": "mustard bottle",
+"extent": [
+0.09719799999999999,
+0.066621,
+0.191301
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0956505
+],
+"rxy": 0.04906724169188645,
+"volume": 0.0007031073534427404,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/006_mustard_bottle/vis0.obj",
+"texture": "assets/ycb/006_mustard_bottle/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/006_mustard_bottle/col0.obj",
+"assets/ycb/006_mustard_bottle/col1.obj"
+],
+"mass": 0.603,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 857.62152400687,
+"published_dims": [
+0.19,
+0.095,
+0.058
+],
+"split": "train"
+},
+{
+"name": "ycb_007_tuna_fish_can",
+"source": "ycb",
+"id": "007_tuna_fish_can",
+"title": "tuna fish can",
+"extent": [
+0.085559,
+0.08554,
+0.033538
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.016769
+],
+"rxy": 0.04295838089651424,
+"volume": 0.00018257580443660373,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/007_tuna_fish_can/vis0.obj",
+"texture": "assets/ycb/007_tuna_fish_can/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/007_tuna_fish_can/col0.obj",
+"assets/ycb/007_tuna_fish_can/col1.obj",
+"assets/ycb/007_tuna_fish_can/col2.obj",
+"assets/ycb/007_tuna_fish_can/col3.obj",
+"assets/ycb/007_tuna_fish_can/col4.obj"
+],
+"mass": 0.171,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 936.5972699815039,
+"published_dims": [
+0.085,
+0.085,
+0.033
+],
+"split": "train"
+},
+{
+"name": "ycb_008_pudding_box",
+"source": "ycb",
+"id": "008_pudding_box",
+"title": "pudding box",
+"extent": [
+0.137938,
+0.128756,
+0.038889
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0194445
+],
+"rxy": 0.07034057042703024,
+"volume": 0.00035199111256763535,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/008_pudding_box/vis0.obj",
+"texture": "assets/ycb/008_pudding_box/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/008_pudding_box/col0.obj"
+],
+"mass": 0.187,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 531.2634135444764,
+"published_dims": [
+0.11,
+0.089,
+0.035
+],
+"split": "test"
+},
+{
+"name": "ycb_009_gelatin_box",
+"source": "ycb",
+"id": "009_gelatin_box",
+"title": "gelatin box",
+"extent": [
+0.089404,
+0.101108,
+0.030074
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.015037
+],
+"rxy": 0.05658699576757897,
+"volume": 0.00018951205280873685,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/009_gelatin_box/vis0.obj",
+"texture": "assets/ycb/009_gelatin_box/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/009_gelatin_box/col0.obj"
+],
+"mass": 0.097,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 511.8407962046419,
+"published_dims": [
+0.085,
+0.073,
+0.028
+],
+"split": "train"
+},
+{
+"name": "ycb_010_potted_meat_can",
+"source": "ycb",
+"id": "010_potted_meat_can",
+"title": "potted meat can",
+"extent": [
+0.102085,
+0.060103000000000004,
+0.08354299999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.041771499999999996
+],
+"rxy": 0.05215875763953739,
+"volume": 0.0003810737595340867,
+"n_coll": 8,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/010_potted_meat_can/vis0.obj",
+"texture": "assets/ycb/010_potted_meat_can/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/010_potted_meat_can/col0.obj",
+"assets/ycb/010_potted_meat_can/col1.obj",
+"assets/ycb/010_potted_meat_can/col2.obj",
+"assets/ycb/010_potted_meat_can/col3.obj",
+"assets/ycb/010_potted_meat_can/col4.obj",
+"assets/ycb/010_potted_meat_can/col5.obj",
+"assets/ycb/010_potted_meat_can/col6.obj",
+"assets/ycb/010_potted_meat_can/col7.obj"
+],
+"mass": 0.37,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 970.9406400807395,
+"published_dims": [
+0.097,
+0.082,
+0.05
+],
+"split": "train"
+},
+{
+"name": "ycb_019_pitcher_base",
+"source": "ycb",
+"id": "019_pitcher_base",
+"title": "pitcher base",
+"extent": [
+0.149134,
+0.14482899999999999,
+0.242387
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1211935
+],
+"rxy": 0.09507140527650783,
+"volume": 0.002709296450843784,
+"n_coll": 21,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/019_pitcher_base/vis0.obj",
+"texture": "assets/ycb/019_pitcher_base/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/019_pitcher_base/col0.obj",
+"assets/ycb/019_pitcher_base/col1.obj",
+"assets/ycb/019_pitcher_base/col2.obj",
+"assets/ycb/019_pitcher_base/col3.obj",
+"assets/ycb/019_pitcher_base/col4.obj",
+"assets/ycb/019_pitcher_base/col5.obj",
+"assets/ycb/019_pitcher_base/col6.obj",
+"assets/ycb/019_pitcher_base/col7.obj",
+"assets/ycb/019_pitcher_base/col8.obj",
+"assets/ycb/019_pitcher_base/col9.obj",
+"assets/ycb/019_pitcher_base/col10.obj",
+"assets/ycb/019_pitcher_base/col11.obj",
+"assets/ycb/019_pitcher_base/col12.obj",
+"assets/ycb/019_pitcher_base/col13.obj",
+"assets/ycb/019_pitcher_base/col14.obj",
+"assets/ycb/019_pitcher_base/col15.obj",
+"assets/ycb/019_pitcher_base/col16.obj",
+"assets/ycb/019_pitcher_base/col17.obj",
+"assets/ycb/019_pitcher_base/col18.obj",
+"assets/ycb/019_pitcher_base/col19.obj",
+"assets/ycb/019_pitcher_base/col20.obj"
+],
+"mass": 0.178,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 65.69971327595532,
+"published_dims": [
+0.235,
+0.108,
+0.108
+],
+"split": "train"
+},
+{
+"name": "ycb_021_bleach_cleanser",
+"source": "ycb",
+"id": "021_bleach_cleanser",
+"title": "bleach cleanser",
+"extent": [
+0.102433,
+0.06769900000000001,
+0.25058
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.12529
+],
+"rxy": 0.05222581201379256,
+"volume": 0.0010122633250871443,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/021_bleach_cleanser/vis0.obj",
+"texture": "assets/ycb/021_bleach_cleanser/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/021_bleach_cleanser/col0.obj",
+"assets/ycb/021_bleach_cleanser/col1.obj",
+"assets/ycb/021_bleach_cleanser/col2.obj"
+],
+"mass": 1.131,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1117.298208845642,
+"published_dims": [
+0.25,
+0.098,
+0.065
+],
+"split": "train"
+},
+{
+"name": "ycb_022_windex_bottle",
+"source": "ycb",
+"id": "022_windex_bottle",
+"title": "windex bottle",
+"extent": [
+0.082727,
+0.095428,
+0.269801
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1349005
+],
+"rxy": 0.053172662273484106,
+"volume": 0.0009101868135814223,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/022_windex_bottle/vis0.obj",
+"texture": "assets/ycb/022_windex_bottle/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/022_windex_bottle/col0.obj",
+"assets/ycb/022_windex_bottle/col1.obj",
+"assets/ycb/022_windex_bottle/col2.obj",
+"assets/ycb/022_windex_bottle/col3.obj",
+"assets/ycb/022_windex_bottle/col4.obj",
+"assets/ycb/022_windex_bottle/col5.obj"
+],
+"mass": 1.022,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1122.8464143296176,
+"published_dims": [
+0.27,
+0.105,
+0.08
+],
+"split": "test"
+},
+{
+"name": "ycb_024_bowl",
+"source": "ycb",
+"id": "024_bowl",
+"title": "bowl",
+"extent": [
+0.16146300000000002,
+0.161164,
+0.055009
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0275045
+],
+"rxy": 0.08109751168346659,
+"volume": 0.00022081698555016942,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/024_bowl/vis0.obj",
+"texture": "assets/ycb/024_bowl/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/024_bowl/col0.obj",
+"assets/ycb/024_bowl/col1.obj",
+"assets/ycb/024_bowl/col2.obj",
+"assets/ycb/024_bowl/col3.obj",
+"assets/ycb/024_bowl/col4.obj",
+"assets/ycb/024_bowl/col5.obj",
+"assets/ycb/024_bowl/col6.obj",
+"assets/ycb/024_bowl/col7.obj",
+"assets/ycb/024_bowl/col8.obj",
+"assets/ycb/024_bowl/col9.obj",
+"assets/ycb/024_bowl/col10.obj",
+"assets/ycb/024_bowl/col11.obj",
+"assets/ycb/024_bowl/col12.obj",
+"assets/ycb/024_bowl/col13.obj",
+"assets/ycb/024_bowl/col14.obj",
+"assets/ycb/024_bowl/col15.obj",
+"assets/ycb/024_bowl/col16.obj",
+"assets/ycb/024_bowl/col17.obj",
+"assets/ycb/024_bowl/col18.obj",
+"assets/ycb/024_bowl/col19.obj",
+"assets/ycb/024_bowl/col20.obj",
+"assets/ycb/024_bowl/col21.obj",
+"assets/ycb/024_bowl/col22.obj",
+"assets/ycb/024_bowl/col23.obj"
+],
+"mass": 0.147,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 665.7096583115963,
+"published_dims": [
+0.159,
+0.159,
+0.053
+],
+"split": "train"
+},
+{
+"name": "ycb_025_mug",
+"source": "ycb",
+"id": "025_mug",
+"title": "mug",
+"extent": [
+0.116984,
+0.093131,
+0.081303
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0406515
+],
+"rxy": 0.058521804656469716,
+"volume": 0.00024697793657461203,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/025_mug/vis0.obj",
+"texture": "assets/ycb/025_mug/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/025_mug/col0.obj",
+"assets/ycb/025_mug/col1.obj",
+"assets/ycb/025_mug/col2.obj",
+"assets/ycb/025_mug/col3.obj",
+"assets/ycb/025_mug/col4.obj",
+"assets/ycb/025_mug/col5.obj",
+"assets/ycb/025_mug/col6.obj",
+"assets/ycb/025_mug/col7.obj",
+"assets/ycb/025_mug/col8.obj",
+"assets/ycb/025_mug/col9.obj",
+"assets/ycb/025_mug/col10.obj",
+"assets/ycb/025_mug/col11.obj",
+"assets/ycb/025_mug/col12.obj",
+"assets/ycb/025_mug/col13.obj",
+"assets/ycb/025_mug/col14.obj",
+"assets/ycb/025_mug/col15.obj",
+"assets/ycb/025_mug/col16.obj",
+"assets/ycb/025_mug/col17.obj",
+"assets/ycb/025_mug/col18.obj",
+"assets/ycb/025_mug/col19.obj",
+"assets/ycb/025_mug/col20.obj",
+"assets/ycb/025_mug/col21.obj",
+"assets/ycb/025_mug/col22.obj",
+"assets/ycb/025_mug/col23.obj"
+],
+"mass": 0.118,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 477.77547110712135,
+"published_dims": [
+0.082,
+0.08,
+0.08
+],
+"split": "train"
+},
+{
+"name": "ycb_026_sponge",
+"source": "ycb",
+"id": "026_sponge",
+"title": "sponge",
+"extent": [
+0.079147,
+0.112113,
+0.019007
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0095035
+],
+"rxy": 0.06622698275250052,
+"volume": 0.00013823539043929093,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/026_sponge/vis0.obj",
+"texture": "assets/ycb/026_sponge/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/026_sponge/col0.obj"
+],
+"mass": 0.0062,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 44.85103257781779,
+"published_dims": [
+0.114,
+0.072,
+0.014
+],
+"split": "test"
+},
+{
+"name": "ycb_028_skillet_lid",
+"source": "ycb",
+"id": "028_skillet_lid",
+"title": "skillet lid",
+"extent": [
+0.268264,
+0.269153,
+0.076055
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0380275
+],
+"rxy": 0.13482853293071906,
+"volume": 0.00017522994674442672,
+"n_coll": 12,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/028_skillet_lid/vis0.obj",
+"texture": "assets/ycb/028_skillet_lid/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/028_skillet_lid/col0.obj",
+"assets/ycb/028_skillet_lid/col1.obj",
+"assets/ycb/028_skillet_lid/col2.obj",
+"assets/ycb/028_skillet_lid/col3.obj",
+"assets/ycb/028_skillet_lid/col4.obj",
+"assets/ycb/028_skillet_lid/col5.obj",
+"assets/ycb/028_skillet_lid/col6.obj",
+"assets/ycb/028_skillet_lid/col7.obj",
+"assets/ycb/028_skillet_lid/col8.obj",
+"assets/ycb/028_skillet_lid/col9.obj",
+"assets/ycb/028_skillet_lid/col10.obj",
+"assets/ycb/028_skillet_lid/col11.obj"
+],
+"mass": 0.652,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 3720.825190633331,
+"published_dims": [
+0.27,
+0.022,
+0.01
+],
+"split": "test"
+},
+{
+"name": "ycb_029_plate",
+"source": "ycb",
+"id": "029_plate",
+"title": "plate",
+"extent": [
+0.26015,
+0.261102,
+0.026723
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0133615
+],
+"rxy": 0.13081238504056106,
+"volume": 0.0005399405774622122,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/029_plate/vis0.obj",
+"texture": "assets/ycb/029_plate/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/029_plate/col0.obj",
+"assets/ycb/029_plate/col1.obj",
+"assets/ycb/029_plate/col2.obj",
+"assets/ycb/029_plate/col3.obj",
+"assets/ycb/029_plate/col4.obj",
+"assets/ycb/029_plate/col5.obj",
+"assets/ycb/029_plate/col6.obj",
+"assets/ycb/029_plate/col7.obj",
+"assets/ycb/029_plate/col8.obj",
+"assets/ycb/029_plate/col9.obj",
+"assets/ycb/029_plate/col10.obj"
+],
+"mass": 0.279,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 516.723527821033,
+"published_dims": [
+0.258,
+0.258,
+0.024
+],
+"split": "train"
+},
+{
+"name": "ycb_030_fork",
+"source": "ycb",
+"id": "030_fork",
+"title": "fork",
+"extent": [
+0.197556,
+0.027110000000000002,
+0.015884000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.007942000000000001
+],
+"rxy": 0.0992934242535728,
+"volume": 2.6910932716816195e-05,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/030_fork/vis0.obj",
+"texture": "assets/ycb/030_fork/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/030_fork/col0.obj",
+"assets/ycb/030_fork/col1.obj"
+],
+"mass": 0.034,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1263.4270375457468,
+"published_dims": [
+0.198,
+0.02,
+0.014
+],
+"split": "test"
+},
+{
+"name": "ycb_031_spoon",
+"source": "ycb",
+"id": "031_spoon",
+"title": "spoon",
+"extent": [
+0.18596000000000001,
+0.082929,
+0.020891999999999997
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.010445999999999999
+],
+"rxy": 0.09893558987164326,
+"volume": 4.2085459369172205e-05,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/031_spoon/vis0.obj",
+"texture": "assets/ycb/031_spoon/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/031_spoon/col0.obj",
+"assets/ycb/031_spoon/col1.obj",
+"assets/ycb/031_spoon/col2.obj"
+],
+"mass": 0.03,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 712.8352749304939,
+"published_dims": [
+0.195,
+0.02,
+0.014
+],
+"split": "train"
+},
+{
+"name": "ycb_032_knife",
+"source": "ycb",
+"id": "032_knife",
+"title": "knife",
+"extent": [
+0.21483000000000002,
+0.020605000000000002,
+0.022614000000000002
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.011307000000000001
+],
+"rxy": 0.10745396487449871,
+"volume": 3.972465402619053e-05,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/032_knife/vis0.obj",
+"texture": "assets/ycb/032_knife/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/032_knife/col0.obj"
+],
+"mass": 0.031,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 780.3718058705217,
+"published_dims": [
+0.215,
+0.02,
+0.014
+],
+"split": "train"
+},
+{
+"name": "ycb_033_spatula",
+"source": "ycb",
+"id": "033_spatula",
+"title": "spatula",
+"extent": [
+0.30552199999999996,
+0.12459399999999998,
+0.032933000000000004
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.016466500000000002
+],
+"rxy": 0.16186897061512437,
+"volume": 9.686888175967836e-05,
+"n_coll": 3,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/033_spatula/vis0.obj",
+"texture": "assets/ycb/033_spatula/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/033_spatula/col0.obj",
+"assets/ycb/033_spatula/col1.obj",
+"assets/ycb/033_spatula/col2.obj"
+],
+"mass": 0.0515,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 531.6464799063765,
+"published_dims": [
+0.35,
+0.083,
+0.035
+],
+"split": "train"
+},
+{
+"name": "ycb_035_power_drill",
+"source": "ycb",
+"id": "035_power_drill",
+"title": "power drill",
+"extent": [
+0.18420699999999998,
+0.187515,
+0.057293000000000004
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.028646500000000002
+],
+"rxy": 0.1219538538238952,
+"volume": 0.0006958854106890615,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/035_power_drill/vis0.obj",
+"texture": "assets/ycb/035_power_drill/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/035_power_drill/col0.obj",
+"assets/ycb/035_power_drill/col1.obj",
+"assets/ycb/035_power_drill/col2.obj",
+"assets/ycb/035_power_drill/col3.obj",
+"assets/ycb/035_power_drill/col4.obj"
+],
+"mass": 0.895,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1286.1312886467565,
+"published_dims": [
+0.184,
+0.046,
+0.035
+],
+"split": "train"
+},
+{
+"name": "ycb_036_wood_block",
+"source": "ycb",
+"id": "036_wood_block",
+"title": "wood block",
+"extent": [
+0.103917,
+0.103464,
+0.206003
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.1030015
+],
+"rxy": 0.06080444787390146,
+"volume": 0.0016047320064440243,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/036_wood_block/vis0.obj",
+"texture": "assets/ycb/036_wood_block/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/036_wood_block/col0.obj"
+],
+"mass": 0.729,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 454.2814607502058,
+"published_dims": [
+0.2,
+0.085,
+0.085
+],
+"split": "train"
+},
+{
+"name": "ycb_037_scissors",
+"source": "ycb",
+"id": "037_scissors",
+"title": "scissors",
+"extent": [
+0.09608,
+0.20152399999999998,
+0.015671
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0078355
+],
+"rxy": 0.1104946215749889,
+"volume": 7.290822067630203e-05,
+"n_coll": 8,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/037_scissors/vis0.obj",
+"texture": "assets/ycb/037_scissors/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/037_scissors/col0.obj",
+"assets/ycb/037_scissors/col1.obj",
+"assets/ycb/037_scissors/col2.obj",
+"assets/ycb/037_scissors/col3.obj",
+"assets/ycb/037_scissors/col4.obj",
+"assets/ycb/037_scissors/col5.obj",
+"assets/ycb/037_scissors/col6.obj",
+"assets/ycb/037_scissors/col7.obj"
+],
+"mass": 0.082,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1124.7017035851643,
+"published_dims": [
+0.2,
+0.087,
+0.014
+],
+"split": "test"
+},
+{
+"name": "ycb_038_padlock",
+"source": "ycb",
+"id": "038_padlock",
+"title": "padlock",
+"extent": [
+0.066973,
+0.068055,
+0.029140999999999997
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.014570499999999998
+],
+"rxy": 0.046877254532448884,
+"volume": 4.915700872573389e-05,
+"n_coll": 11,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/038_padlock/vis0.obj",
+"texture": "assets/ycb/038_padlock/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/038_padlock/col0.obj",
+"assets/ycb/038_padlock/col1.obj",
+"assets/ycb/038_padlock/col2.obj",
+"assets/ycb/038_padlock/col3.obj",
+"assets/ycb/038_padlock/col4.obj",
+"assets/ycb/038_padlock/col5.obj",
+"assets/ycb/038_padlock/col6.obj",
+"assets/ycb/038_padlock/col7.obj",
+"assets/ycb/038_padlock/col8.obj",
+"assets/ycb/038_padlock/col9.obj",
+"assets/ycb/038_padlock/col10.obj"
+],
+"mass": 0.304,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 6184.265639435761,
+"published_dims": [
+0.065,
+0.047,
+0.024
+],
+"split": "train"
+},
+{
+"name": "ycb_040_large_marker",
+"source": "ycb",
+"id": "040_large_marker",
+"title": "large marker",
+"extent": [
+0.021022,
+0.120969,
+0.018895
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0094475
+],
+"rxy": 0.06091520418787086,
+"volume": 2.964166095374538e-05,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/040_large_marker/vis0.obj",
+"texture": "assets/ycb/040_large_marker/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/040_large_marker/col0.obj",
+"assets/ycb/040_large_marker/col1.obj",
+"assets/ycb/040_large_marker/col2.obj",
+"assets/ycb/040_large_marker/col3.obj"
+],
+"mass": 0.0158,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 533.0335578918896,
+"published_dims": [
+0.121,
+0.018,
+0.018
+],
+"split": "test"
+},
+{
+"name": "ycb_042_adjustable_wrench",
+"source": "ycb",
+"id": "042_adjustable_wrench",
+"title": "adjustable wrench",
+"extent": [
+0.124799,
+0.181093,
+0.014654
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.007327
+],
+"rxy": 0.10551031409535278,
+"volume": 4.4917981069146946e-05,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/042_adjustable_wrench/vis0.obj",
+"texture": "assets/ycb/042_adjustable_wrench/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/042_adjustable_wrench/col0.obj",
+"assets/ycb/042_adjustable_wrench/col1.obj",
+"assets/ycb/042_adjustable_wrench/col2.obj",
+"assets/ycb/042_adjustable_wrench/col3.obj"
+],
+"mass": 0.252,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 5610.225437605267,
+"published_dims": [
+0.205,
+0.055,
+0.005
+],
+"split": "train"
+},
+{
+"name": "ycb_043_phillips_screwdriver",
+"source": "ycb",
+"id": "043_phillips_screwdriver",
+"title": "phillips screwdriver",
+"extent": [
+0.194858,
+0.106967,
+0.035515
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0177575
+],
+"rxy": 0.1107415729807465,
+"volume": 8.09378748341316e-05,
+"n_coll": 6,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/043_phillips_screwdriver/vis0.obj",
+"texture": "assets/ycb/043_phillips_screwdriver/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/043_phillips_screwdriver/col0.obj",
+"assets/ycb/043_phillips_screwdriver/col1.obj",
+"assets/ycb/043_phillips_screwdriver/col2.obj",
+"assets/ycb/043_phillips_screwdriver/col3.obj",
+"assets/ycb/043_phillips_screwdriver/col4.obj",
+"assets/ycb/043_phillips_screwdriver/col5.obj"
+],
+"mass": 0.097,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1198.4500482473131,
+"published_dims": [
+0.215,
+0.031,
+0.031
+],
+"split": "train"
+},
+{
+"name": "ycb_044_flat_screwdriver",
+"source": "ycb",
+"id": "044_flat_screwdriver",
+"title": "flat screwdriver",
+"extent": [
+0.161871,
+0.156885,
+0.035040999999999996
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.017520499999999998
+],
+"rxy": 0.11027729589765974,
+"volume": 8.391908248059072e-05,
+"n_coll": 5,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/044_flat_screwdriver/vis0.obj",
+"texture": "assets/ycb/044_flat_screwdriver/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/044_flat_screwdriver/col0.obj",
+"assets/ycb/044_flat_screwdriver/col1.obj",
+"assets/ycb/044_flat_screwdriver/col2.obj",
+"assets/ycb/044_flat_screwdriver/col3.obj",
+"assets/ycb/044_flat_screwdriver/col4.obj"
+],
+"mass": 0.0984,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1172.558101106009,
+"published_dims": [
+0.215,
+0.031,
+0.031
+],
+"split": "train"
+},
+{
+"name": "ycb_048_hammer",
+"source": "ycb",
+"id": "048_hammer",
+"title": "hammer",
+"extent": [
+0.1822,
+0.33272199999999996,
+0.032862
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.016431
+],
+"rxy": 0.17925424437094925,
+"volume": 0.0003072845981297629,
+"n_coll": 4,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/048_hammer/vis0.obj",
+"texture": "assets/ycb/048_hammer/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/048_hammer/col0.obj",
+"assets/ycb/048_hammer/col1.obj",
+"assets/ycb/048_hammer/col2.obj",
+"assets/ycb/048_hammer/col3.obj"
+],
+"mass": 0.665,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 2164.1175771496946,
+"published_dims": [
+0.135,
+0.032,
+0.024
+],
+"split": "train"
+},
+{
+"name": "ycb_050_medium_clamp",
+"source": "ycb",
+"id": "050_medium_clamp",
+"title": "medium clamp",
+"extent": [
+0.088926,
+0.07678399999999999,
+0.026056
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.013028
+],
+"rxy": 0.057212110955635956,
+"volume": 2.9174201127406497e-05,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/050_medium_clamp/vis0.obj",
+"texture": "assets/ycb/050_medium_clamp/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/050_medium_clamp/col0.obj",
+"assets/ycb/050_medium_clamp/col1.obj",
+"assets/ycb/050_medium_clamp/col2.obj",
+"assets/ycb/050_medium_clamp/col3.obj",
+"assets/ycb/050_medium_clamp/col4.obj",
+"assets/ycb/050_medium_clamp/col5.obj",
+"assets/ycb/050_medium_clamp/col6.obj",
+"assets/ycb/050_medium_clamp/col7.obj",
+"assets/ycb/050_medium_clamp/col8.obj",
+"assets/ycb/050_medium_clamp/col9.obj",
+"assets/ycb/050_medium_clamp/col10.obj",
+"assets/ycb/050_medium_clamp/col11.obj",
+"assets/ycb/050_medium_clamp/col12.obj",
+"assets/ycb/050_medium_clamp/col13.obj",
+"assets/ycb/050_medium_clamp/col14.obj",
+"assets/ycb/050_medium_clamp/col15.obj",
+"assets/ycb/050_medium_clamp/col16.obj",
+"assets/ycb/050_medium_clamp/col17.obj",
+"assets/ycb/050_medium_clamp/col18.obj",
+"assets/ycb/050_medium_clamp/col19.obj",
+"assets/ycb/050_medium_clamp/col20.obj",
+"assets/ycb/050_medium_clamp/col21.obj",
+"assets/ycb/050_medium_clamp/col22.obj",
+"assets/ycb/050_medium_clamp/col23.obj"
+],
+"mass": 0.059,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 2022.334724517097,
+"published_dims": [
+0.115,
+0.09,
+0.027
+],
+"split": "train"
+},
+{
+"name": "ycb_051_large_clamp",
+"source": "ycb",
+"id": "051_large_clamp",
+"title": "large clamp",
+"extent": [
+0.12004100000000001,
+0.171074,
+0.039172
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.019586
+],
+"rxy": 0.09952793933991601,
+"volume": 0.0001845344151033218,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/051_large_clamp/vis0.obj",
+"texture": "assets/ycb/051_large_clamp/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/051_large_clamp/col0.obj",
+"assets/ycb/051_large_clamp/col1.obj",
+"assets/ycb/051_large_clamp/col2.obj",
+"assets/ycb/051_large_clamp/col3.obj",
+"assets/ycb/051_large_clamp/col4.obj",
+"assets/ycb/051_large_clamp/col5.obj",
+"assets/ycb/051_large_clamp/col6.obj",
+"assets/ycb/051_large_clamp/col7.obj",
+"assets/ycb/051_large_clamp/col8.obj",
+"assets/ycb/051_large_clamp/col9.obj",
+"assets/ycb/051_large_clamp/col10.obj",
+"assets/ycb/051_large_clamp/col11.obj",
+"assets/ycb/051_large_clamp/col12.obj",
+"assets/ycb/051_large_clamp/col13.obj",
+"assets/ycb/051_large_clamp/col14.obj",
+"assets/ycb/051_large_clamp/col15.obj",
+"assets/ycb/051_large_clamp/col16.obj",
+"assets/ycb/051_large_clamp/col17.obj",
+"assets/ycb/051_large_clamp/col18.obj",
+"assets/ycb/051_large_clamp/col19.obj",
+"assets/ycb/051_large_clamp/col20.obj",
+"assets/ycb/051_large_clamp/col21.obj",
+"assets/ycb/051_large_clamp/col22.obj",
+"assets/ycb/051_large_clamp/col23.obj"
+],
+"mass": 0.125,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 677.380422128912,
+"published_dims": [
+0.165,
+0.125,
+0.032
+],
+"split": "train"
+},
+{
+"name": "ycb_052_extra_large_clamp",
+"source": "ycb",
+"id": "052_extra_large_clamp",
+"title": "extra large clamp",
+"extent": [
+0.209954,
+0.164344,
+0.036316999999999995
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.018158499999999998
+],
+"rxy": 0.12866500621769697,
+"volume": 0.00022550913736282973,
+"n_coll": 20,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/052_extra_large_clamp/vis0.obj",
+"texture": "assets/ycb/052_extra_large_clamp/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/052_extra_large_clamp/col0.obj",
+"assets/ycb/052_extra_large_clamp/col1.obj",
+"assets/ycb/052_extra_large_clamp/col2.obj",
+"assets/ycb/052_extra_large_clamp/col3.obj",
+"assets/ycb/052_extra_large_clamp/col4.obj",
+"assets/ycb/052_extra_large_clamp/col5.obj",
+"assets/ycb/052_extra_large_clamp/col6.obj",
+"assets/ycb/052_extra_large_clamp/col7.obj",
+"assets/ycb/052_extra_large_clamp/col8.obj",
+"assets/ycb/052_extra_large_clamp/col9.obj",
+"assets/ycb/052_extra_large_clamp/col10.obj",
+"assets/ycb/052_extra_large_clamp/col11.obj",
+"assets/ycb/052_extra_large_clamp/col12.obj",
+"assets/ycb/052_extra_large_clamp/col13.obj",
+"assets/ycb/052_extra_large_clamp/col14.obj",
+"assets/ycb/052_extra_large_clamp/col15.obj",
+"assets/ycb/052_extra_large_clamp/col16.obj",
+"assets/ycb/052_extra_large_clamp/col17.obj",
+"assets/ycb/052_extra_large_clamp/col18.obj",
+"assets/ycb/052_extra_large_clamp/col19.obj"
+],
+"mass": 0.202,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 895.7508434569327,
+"published_dims": [
+0.213,
+0.165,
+0.037
+],
+"split": "test"
+},
+{
+"name": "ycb_053_mini_soccer_ball",
+"source": "ycb",
+"id": "053_mini_soccer_ball",
+"title": "mini soccer ball",
+"extent": [
+0.128057,
+0.127837,
+0.125587
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0627935
+],
+"rxy": 0.06508305813727563,
+"volume": 0.0010865117225591352,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/053_mini_soccer_ball/vis0.obj",
+"texture": "assets/ycb/053_mini_soccer_ball/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/053_mini_soccer_ball/col0.obj"
+],
+"mass": 0.123,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 113.20632575439656,
+"published_dims": [
+0.14,
+0.14,
+0.14
+],
+"split": "train"
+},
+{
+"name": "ycb_054_softball",
+"source": "ycb",
+"id": "054_softball",
+"title": "softball",
+"extent": [
+0.09537,
+0.09617400000000001,
+0.09459100000000001
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.047295500000000004
+],
+"rxy": 0.04934399067769043,
+"volume": 0.0004653919349453628,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/054_softball/vis0.obj",
+"texture": "assets/ycb/054_softball/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/054_softball/col0.obj"
+],
+"mass": 0.191,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 410.4067682703257,
+"published_dims": [
+0.096,
+0.096,
+0.096
+],
+"split": "train"
+},
+{
+"name": "ycb_055_baseball",
+"source": "ycb",
+"id": "055_baseball",
+"title": "baseball",
+"extent": [
+0.073078,
+0.073712,
+0.072563
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0362815
+],
+"rxy": 0.03732176042203797,
+"volume": 0.0002036824453737448,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/055_baseball/vis0.obj",
+"texture": "assets/ycb/055_baseball/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/055_baseball/col0.obj"
+],
+"mass": 0.148,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 726.6212840700584,
+"published_dims": [
+0.075,
+0.075,
+0.075
+],
+"split": "train"
+},
+{
+"name": "ycb_056_tennis_ball",
+"source": "ycb",
+"id": "056_tennis_ball",
+"title": "tennis ball",
+"extent": [
+0.066975,
+0.06703,
+0.066457
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0332285
+],
+"rxy": 0.033769164977091155,
+"volume": 0.00015668234605253976,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/056_tennis_ball/vis0.obj",
+"texture": "assets/ycb/056_tennis_ball/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/056_tennis_ball/col0.obj"
+],
+"mass": 0.058,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 370.17571833237076,
+"published_dims": [
+0.06470000000000001,
+0.06470000000000001,
+0.06470000000000001
+],
+"split": "train"
+},
+{
+"name": "ycb_057_racquetball",
+"source": "ycb",
+"id": "057_racquetball",
+"title": "racquetball",
+"extent": [
+0.055778,
+0.05605600000000001,
+0.055574
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.027787
+],
+"rxy": 0.028069849483030714,
+"volume": 9.40364048051926e-05,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/057_racquetball/vis0.obj",
+"texture": "assets/ycb/057_racquetball/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/057_racquetball/col0.obj"
+],
+"mass": 0.041,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 436.0013559103657,
+"published_dims": [
+0.055299999999999995,
+0.055299999999999995,
+0.055299999999999995
+],
+"split": "train"
+},
+{
+"name": "ycb_058_golf_ball",
+"source": "ycb",
+"id": "058_golf_ball",
+"title": "golf ball",
+"extent": [
+0.042679,
+0.042720999999999995,
+0.042375
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0211875
+],
+"rxy": 0.021426714832190212,
+"volume": 4.037319865225411e-05,
+"n_coll": 1,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/058_golf_ball/vis0.obj",
+"texture": "assets/ycb/058_golf_ball/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/058_golf_ball/col0.obj"
+],
+"mass": 0.046,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1139.3697189120717,
+"published_dims": [
+0.0427,
+0.0427,
+0.0427
+],
+"split": "train"
+},
+{
+"name": "ycb_061_foam_brick",
+"source": "ycb",
+"id": "061_foam_brick",
+"title": "foam brick",
+"extent": [
+0.052559999999999996,
+0.077874,
+0.051193
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0255965
+],
+"rxy": 0.04605658858404517,
+"volume": 0.00019008467822744884,
+"n_coll": 17,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/061_foam_brick/vis0.obj",
+"texture": "assets/ycb/061_foam_brick/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/061_foam_brick/col0.obj",
+"assets/ycb/061_foam_brick/col1.obj",
+"assets/ycb/061_foam_brick/col2.obj",
+"assets/ycb/061_foam_brick/col3.obj",
+"assets/ycb/061_foam_brick/col4.obj",
+"assets/ycb/061_foam_brick/col5.obj",
+"assets/ycb/061_foam_brick/col6.obj",
+"assets/ycb/061_foam_brick/col7.obj",
+"assets/ycb/061_foam_brick/col8.obj",
+"assets/ycb/061_foam_brick/col9.obj",
+"assets/ycb/061_foam_brick/col10.obj",
+"assets/ycb/061_foam_brick/col11.obj",
+"assets/ycb/061_foam_brick/col12.obj",
+"assets/ycb/061_foam_brick/col13.obj",
+"assets/ycb/061_foam_brick/col14.obj",
+"assets/ycb/061_foam_brick/col15.obj",
+"assets/ycb/061_foam_brick/col16.obj"
+],
+"mass": 0.028,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 147.30277190724522,
+"published_dims": [
+0.075,
+0.05,
+0.05
+],
+"split": "train"
+},
+{
+"name": "ycb_062_dice",
+"source": "ycb",
+"id": "062_dice",
+"title": "dice",
+"extent": [
+0.017158,
+0.017079,
+0.017554
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.008777
+],
+"rxy": 0.010932650787892201,
+"volume": 4.370809969881358e-06,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/062_dice/vis0.obj",
+"texture": "assets/ycb/062_dice/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/062_dice/col0.obj",
+"assets/ycb/062_dice/col1.obj"
+],
+"mass": 0.0052,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 1189.7108398288817,
+"published_dims": [
+0.0162,
+0.0162,
+0.0162
+],
+"split": "train"
+},
+{
+"name": "ycb_065-a_cups",
+"source": "ycb",
+"id": "065-a_cups",
+"title": "a cups",
+"extent": [
+0.057086000000000005,
+0.057425,
+0.061515999999999994
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.030757999999999997
+],
+"rxy": 0.02884620628869592,
+"volume": 4.140158731479509e-05,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/065-a_cups/vis0.obj",
+"texture": "assets/ycb/065-a_cups/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/065-a_cups/col0.obj",
+"assets/ycb/065-a_cups/col1.obj",
+"assets/ycb/065-a_cups/col2.obj",
+"assets/ycb/065-a_cups/col3.obj",
+"assets/ycb/065-a_cups/col4.obj",
+"assets/ycb/065-a_cups/col5.obj",
+"assets/ycb/065-a_cups/col6.obj",
+"assets/ycb/065-a_cups/col7.obj",
+"assets/ycb/065-a_cups/col8.obj",
+"assets/ycb/065-a_cups/col9.obj",
+"assets/ycb/065-a_cups/col10.obj",
+"assets/ycb/065-a_cups/col11.obj",
+"assets/ycb/065-a_cups/col12.obj",
+"assets/ycb/065-a_cups/col13.obj",
+"assets/ycb/065-a_cups/col14.obj",
+"assets/ycb/065-a_cups/col15.obj",
+"assets/ycb/065-a_cups/col16.obj",
+"assets/ycb/065-a_cups/col17.obj",
+"assets/ycb/065-a_cups/col18.obj",
+"assets/ycb/065-a_cups/col19.obj",
+"assets/ycb/065-a_cups/col20.obj",
+"assets/ycb/065-a_cups/col21.obj",
+"assets/ycb/065-a_cups/col22.obj",
+"assets/ycb/065-a_cups/col23.obj"
+],
+"mass": 0.013,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 313.9976228726471,
+"published_dims": [
+0.06,
+0.055,
+0.055
+],
+"split": "train"
+},
+{
+"name": "ycb_065-d_cups",
+"source": "ycb",
+"id": "065-d_cups",
+"title": "d cups",
+"extent": [
+0.070689,
+0.07070299999999999,
+0.06892999999999999
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.034464999999999996
+],
+"rxy": 0.035414029373964206,
+"volume": 8.380055283097435e-05,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/065-d_cups/vis0.obj",
+"texture": "assets/ycb/065-d_cups/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/065-d_cups/col0.obj",
+"assets/ycb/065-d_cups/col1.obj",
+"assets/ycb/065-d_cups/col2.obj",
+"assets/ycb/065-d_cups/col3.obj",
+"assets/ycb/065-d_cups/col4.obj",
+"assets/ycb/065-d_cups/col5.obj",
+"assets/ycb/065-d_cups/col6.obj",
+"assets/ycb/065-d_cups/col7.obj",
+"assets/ycb/065-d_cups/col8.obj",
+"assets/ycb/065-d_cups/col9.obj",
+"assets/ycb/065-d_cups/col10.obj",
+"assets/ycb/065-d_cups/col11.obj",
+"assets/ycb/065-d_cups/col12.obj",
+"assets/ycb/065-d_cups/col13.obj",
+"assets/ycb/065-d_cups/col14.obj",
+"assets/ycb/065-d_cups/col15.obj",
+"assets/ycb/065-d_cups/col16.obj",
+"assets/ycb/065-d_cups/col17.obj",
+"assets/ycb/065-d_cups/col18.obj",
+"assets/ycb/065-d_cups/col19.obj",
+"assets/ycb/065-d_cups/col20.obj",
+"assets/ycb/065-d_cups/col21.obj",
+"assets/ycb/065-d_cups/col22.obj",
+"assets/ycb/065-d_cups/col23.obj"
+],
+"mass": 0.019,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 226.72881452611637,
+"published_dims": [
+0.07,
+0.07,
+0.066
+],
+"split": "train"
+},
+{
+"name": "ycb_065-g_cups",
+"source": "ycb",
+"id": "065-g_cups",
+"title": "g cups",
+"extent": [
+0.086818,
+0.087671,
+0.073964
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.036982
+],
+"rxy": 0.043892899155216436,
+"volume": 0.00012295183496600505,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/065-g_cups/vis0.obj",
+"texture": "assets/ycb/065-g_cups/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/065-g_cups/col0.obj",
+"assets/ycb/065-g_cups/col1.obj",
+"assets/ycb/065-g_cups/col2.obj",
+"assets/ycb/065-g_cups/col3.obj",
+"assets/ycb/065-g_cups/col4.obj",
+"assets/ycb/065-g_cups/col5.obj",
+"assets/ycb/065-g_cups/col6.obj",
+"assets/ycb/065-g_cups/col7.obj",
+"assets/ycb/065-g_cups/col8.obj",
+"assets/ycb/065-g_cups/col9.obj",
+"assets/ycb/065-g_cups/col10.obj",
+"assets/ycb/065-g_cups/col11.obj",
+"assets/ycb/065-g_cups/col12.obj",
+"assets/ycb/065-g_cups/col13.obj",
+"assets/ycb/065-g_cups/col14.obj",
+"assets/ycb/065-g_cups/col15.obj",
+"assets/ycb/065-g_cups/col16.obj",
+"assets/ycb/065-g_cups/col17.obj",
+"assets/ycb/065-g_cups/col18.obj",
+"assets/ycb/065-g_cups/col19.obj",
+"assets/ycb/065-g_cups/col20.obj",
+"assets/ycb/065-g_cups/col21.obj",
+"assets/ycb/065-g_cups/col22.obj",
+"assets/ycb/065-g_cups/col23.obj"
+],
+"mass": 0.028,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 227.7314527899622,
+"published_dims": [
+0.085,
+0.085,
+0.072
+],
+"split": "train"
+},
+{
+"name": "ycb_065-j_cups",
+"source": "ycb",
+"id": "065-j_cups",
+"title": "j cups",
+"extent": [
+0.10240300000000001,
+0.102995,
+0.075489
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0377445
+],
+"rxy": 0.05159065173556156,
+"volume": 0.00016285863062065042,
+"n_coll": 24,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/065-j_cups/vis0.obj",
+"texture": "assets/ycb/065-j_cups/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/065-j_cups/col0.obj",
+"assets/ycb/065-j_cups/col1.obj",
+"assets/ycb/065-j_cups/col2.obj",
+"assets/ycb/065-j_cups/col3.obj",
+"assets/ycb/065-j_cups/col4.obj",
+"assets/ycb/065-j_cups/col5.obj",
+"assets/ycb/065-j_cups/col6.obj",
+"assets/ycb/065-j_cups/col7.obj",
+"assets/ycb/065-j_cups/col8.obj",
+"assets/ycb/065-j_cups/col9.obj",
+"assets/ycb/065-j_cups/col10.obj",
+"assets/ycb/065-j_cups/col11.obj",
+"assets/ycb/065-j_cups/col12.obj",
+"assets/ycb/065-j_cups/col13.obj",
+"assets/ycb/065-j_cups/col14.obj",
+"assets/ycb/065-j_cups/col15.obj",
+"assets/ycb/065-j_cups/col16.obj",
+"assets/ycb/065-j_cups/col17.obj",
+"assets/ycb/065-j_cups/col18.obj",
+"assets/ycb/065-j_cups/col19.obj",
+"assets/ycb/065-j_cups/col20.obj",
+"assets/ycb/065-j_cups/col21.obj",
+"assets/ycb/065-j_cups/col22.obj",
+"assets/ycb/065-j_cups/col23.obj"
+],
+"mass": 0.038,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 233.3312017618157,
+"published_dims": [
+0.1,
+0.1,
+0.078
+],
+"split": "train"
+},
+{
+"name": "ycb_070-b_colored_wood_blocks",
+"source": "ycb",
+"id": "070-b_colored_wood_blocks",
+"title": "b colored wood blocks",
+"extent": [
+0.034929,
+0.034932,
+0.025847
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.0129235
+],
+"rxy": 0.017828275189989636,
+"volume": 1.676397667182246e-05,
+"n_coll": 2,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/070-b_colored_wood_blocks/vis0.obj",
+"texture": "assets/ycb/070-b_colored_wood_blocks/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/070-b_colored_wood_blocks/col0.obj",
+"assets/ycb/070-b_colored_wood_blocks/col1.obj"
+],
+"mass": 0.0108,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 644.2385486107875,
+"published_dims": [
+0.026,
+0.026,
+0.026
+],
+"split": "test"
+},
+{
+"name": "ycb_077_rubiks_cube",
+"source": "ycb",
+"id": "077_rubiks_cube",
+"title": "rubiks cube",
+"extent": [
+0.075745,
+0.07611699999999999,
+0.057939000000000004
+],
+"zmin": 0.0,
+"center": [
+0.0,
+0.0,
+0.028969500000000002
+],
+"rxy": 0.04000308356239554,
+"volume": 0.0001856603701208288,
+"n_coll": 23,
+"has_tex": true,
+"visuals": [
+{
+"mesh": "assets/ycb/077_rubiks_cube/vis0.obj",
+"texture": "assets/ycb/077_rubiks_cube/vis0.png",
+"rgba": [
+1,
+1,
+1,
+1
+]
+}
+],
+"collision": [
+"assets/ycb/077_rubiks_cube/col0.obj",
+"assets/ycb/077_rubiks_cube/col1.obj",
+"assets/ycb/077_rubiks_cube/col2.obj",
+"assets/ycb/077_rubiks_cube/col3.obj",
+"assets/ycb/077_rubiks_cube/col4.obj",
+"assets/ycb/077_rubiks_cube/col5.obj",
+"assets/ycb/077_rubiks_cube/col6.obj",
+"assets/ycb/077_rubiks_cube/col7.obj",
+"assets/ycb/077_rubiks_cube/col8.obj",
+"assets/ycb/077_rubiks_cube/col9.obj",
+"assets/ycb/077_rubiks_cube/col10.obj",
+"assets/ycb/077_rubiks_cube/col11.obj",
+"assets/ycb/077_rubiks_cube/col12.obj",
+"assets/ycb/077_rubiks_cube/col13.obj",
+"assets/ycb/077_rubiks_cube/col14.obj",
+"assets/ycb/077_rubiks_cube/col15.obj",
+"assets/ycb/077_rubiks_cube/col16.obj",
+"assets/ycb/077_rubiks_cube/col17.obj",
+"assets/ycb/077_rubiks_cube/col18.obj",
+"assets/ycb/077_rubiks_cube/col19.obj",
+"assets/ycb/077_rubiks_cube/col20.obj",
+"assets/ycb/077_rubiks_cube/col21.obj",
+"assets/ycb/077_rubiks_cube/col22.obj"
+],
+"mass": 0.094,
+"mass_source": "measured (YCB, Calli et al. 2015)",
+"density": 506.300832745428,
+"published_dims": [
+0.057,
+0.057,
+0.057
+],
+"split": "train"
+}
+]
